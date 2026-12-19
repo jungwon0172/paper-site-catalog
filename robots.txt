@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /search.html
 
 Sitemap: https://paper-site-catalog.vercel.app/sitemap.xml

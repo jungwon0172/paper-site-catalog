@@ -3,231 +3,91 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>네이버 학술정보 활용 가이드 | 논문 사이트 카탈로그</title>
-<meta name="description" content="여러 학술 DB의 서지정보를 한 번에 모아 보여주는 네이버 학술정보 활용법을 정리했습니다.">
+<title>네이버 학술정보 종료 안내와 대체 서비스 | 논문 사이트 카탈로그</title>
+<meta name="description" content="네이버 학술정보는 2025년 9월 25일 종료되었습니다. 국내 논문을 한 번에 찾던 용도별로 RISS, KCI, Google Scholar 등 대체 서비스를 정리했습니다.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://paper-site-catalog.vercel.app/guides/naver-academic.html">
 <meta property="og:type" content="article">
-<meta property="og:site_name" content="논문 사이트 카탈로그">
-<meta property="og:locale" content="ko_KR">
-<meta property="og:title" content="네이버 학술정보 활용 가이드">
-<meta property="og:description" content="여러 학술 DB의 서지정보를 한 번에 모아 보여주는 네이버 학술정보 활용법을 정리했습니다.">
+<meta property="og:title" content="네이버 학술정보 종료 안내와 대체 서비스 | 논문 사이트 카탈로그">
+<meta property="og:description" content="네이버 학술정보는 2025년 9월 25일 종료되었습니다. 국내 논문을 한 번에 찾던 용도별로 RISS, KCI, Google Scholar 등 대체 서비스를 정리했습니다.">
 <meta property="og:url" content="https://paper-site-catalog.vercel.app/guides/naver-academic.html">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="논문 사이트 카탈로그">
 <meta property="og:image" content="https://paper-site-catalog.vercel.app/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="네이버 학술정보 활용 가이드">
-<meta name="twitter:description" content="여러 학술 DB의 서지정보를 한 번에 모아 보여주는 네이버 학술정보 활용법을 정리했습니다.">
+<meta name="twitter:title" content="네이버 학술정보 종료 안내와 대체 서비스 | 논문 사이트 카탈로그">
+<meta name="twitter:description" content="네이버 학술정보는 2025년 9월 25일 종료되었습니다. 국내 논문을 한 번에 찾던 용도별로 RISS, KCI, Google Scholar 등 대체 서비스를 정리했습니다.">
 <meta name="twitter:image" content="https://paper-site-catalog.vercel.app/og-image.png">
+<meta name="theme-color" content="#221f1a">
+<script>(function(){try{var t=localStorage.getItem('psTheme');if(!t){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600;700;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
-<style>
-  :root{
-    --paper:#e9e3d3; --card:#f7f3e6; --ink:#221f1a; --ink-soft:#5c5646;
-    --stamp:#a4382b; --teal:#2c5a4d; --line:#c5bb9e; --gold:#a9822f;
-  }
-  *{box-sizing:border-box; margin:0; padding:0;}
-  body{
-    background:var(--paper);
-    background-image:repeating-linear-gradient(0deg, rgba(0,0,0,0.015) 0px, rgba(0,0,0,0.015) 1px, transparent 1px, transparent 3px);
-    color:var(--ink); font-family:'Pretendard', sans-serif; line-height:1.75;
-    -webkit-font-smoothing:antialiased;
-  }
-  .mono{font-family:'IBM Plex Mono', monospace; letter-spacing:0.02em;}
-  .serif{font-family:'Noto Serif KR', serif;}
-  .sitenav{background:var(--ink); color:var(--paper);}
-  .sitenav-inner{max-width:1040px; margin:0 auto; padding:14px 28px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; font-size:12px;}
-  .sitenav-inner .brand{color:var(--paper); text-decoration:none; letter-spacing:0.06em; font-weight:600;}
-  .sitenav-links{display:flex; gap:18px;}
-  .sitenav-links a{color:#cfc7ac; text-decoration:none; transition:color .12s ease;}
-  .sitenav-links a:hover{color:var(--paper);}
-
-  .page{max-width:720px; margin:0 auto; padding:56px 28px 80px;}
-  .drawer-tab{display:inline-flex; align-items:center; gap:10px; background:var(--ink); color:var(--paper); padding:7px 16px 7px 14px; font-size:12.5px; letter-spacing:0.14em; border-radius:2px 2px 0 0;}
-  .drawer-tab .dot{width:6px;height:6px;border-radius:50%;background:var(--stamp);}
-  .tags{margin:14px 0 0; display:flex; gap:6px; flex-wrap:wrap;}
-  .tag{font-family:'IBM Plex Mono', monospace; font-size:10.5px; padding:2px 7px; border-radius:2px; border:1px solid currentColor;}
-  .tag.free{color:var(--teal);}
-  .tag.paid{color:var(--stamp);}
-  .tag.region{color:var(--ink-soft); border-color:var(--line);}
-  h1{
-    font-family:'Noto Serif KR', serif; font-size:clamp(28px,5vw,42px); font-weight:900;
-    margin-top:16px; border-top:3px solid var(--ink); border-bottom:1px solid var(--ink); padding:18px 0 20px;
-  }
-  h2{font-family:'Noto Serif KR', serif; font-size:19px; font-weight:700; margin:34px 0 12px;}
-  p{color:var(--ink-soft); font-size:14.5px; margin-bottom:14px;}
-  ol, ul{margin:0 0 16px 20px;}
-  li{color:var(--ink-soft); font-size:14.5px; margin-bottom:8px;}
-  li b{color:var(--ink);}
-  .callout{background:var(--card); border:1px solid var(--line); border-left:3px solid var(--gold); padding:14px 18px; font-size:13.5px; color:var(--ink-soft); margin:18px 0;}
-  .callout b{color:var(--ink);}
-  .backlink{
-    display:inline-block; margin-top:36px; font-family:'IBM Plex Mono', monospace; font-size:12px;
-    color:var(--ink-soft); text-decoration:none; border-bottom:1px solid var(--line); padding-bottom:2px;
-  }
-  .backlink:hover{color:var(--stamp); border-color:var(--stamp);}
-  a.inline{color:var(--stamp); text-decoration:none; border-bottom:1px solid currentColor;}
-  footer{max-width:1040px; margin:20px auto 0; padding:20px 28px 60px; border-top:1px solid var(--line); font-family:'IBM Plex Mono', monospace; font-size:11.5px; color:var(--ink-soft); display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px;}
-  footer a{color:inherit;}
-  @media (max-width:560px){ .page{padding:44px 18px 60px;} }
-
-  .extra{margin-top:8px;}
-  .extra h2{font-family:'Noto Serif KR', serif; font-size:19px; font-weight:700; margin:34px 0 12px; color:var(--ink);}
-  .extra p, .extra li{font-size:14.5px; color:var(--ink-soft); line-height:1.8;}
-  .extra ol, .extra ul{margin:0 0 16px 20px;}
-  .extra li{margin-bottom:10px;}
-  .extra li b{color:var(--ink);}
-  .extra table{width:100%; border-collapse:collapse; margin:14px 0 18px; font-size:13.5px;}
-  .extra th{text-align:left; font-family:'IBM Plex Mono', monospace; font-size:11px; letter-spacing:0.05em; color:var(--ink-soft); padding:8px 10px; border-bottom:1px solid var(--line);}
-  .extra td{padding:10px; border-bottom:1px solid var(--line); color:var(--ink-soft); vertical-align:top;}
-  .extra td a, .extra li a{color:var(--stamp); text-decoration:none; border-bottom:1px solid currentColor;}
-  @media (max-width:560px){ .extra table{font-size:12.5px;} }
-
-  .crumbs{font-family:'IBM Plex Mono', monospace; font-size:11.5px; color:var(--ink-soft); margin-bottom:16px;}
-  .crumbs a{color:var(--ink-soft); text-decoration:none; border-bottom:1px solid var(--line);}
-  .crumbs a:hover{color:var(--stamp); border-color:var(--stamp);}
-  .answer-box{background:var(--card); border:1px solid var(--line); border-left:3px solid var(--teal); padding:16px 18px; margin:22px 0 18px;}
-  .answer-q{font-family:'Noto Serif KR', serif; font-weight:700; font-size:15.5px; color:var(--ink); margin-bottom:8px;}
-  .answer-a{font-size:14.5px; color:var(--ink); line-height:1.8; margin:0;}
-  .answer-meta{margin-top:12px; padding-top:10px; border-top:1px dashed var(--line); font-family:'IBM Plex Mono', monospace; font-size:11px; color:var(--ink-soft); line-height:1.7;}
-  .answer-meta a{color:inherit;}
-  .answer-wrap{max-width:1040px; margin:0 auto 28px; padding:0 28px;}
-  @media (max-width:560px){ .answer-wrap{padding:0 18px;} }
-</style>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2557338953436433" crossorigin="anonymous"></script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Article",
-      "headline": "네이버 학술정보 활용 가이드",
-      "description": "여러 학술 DB의 서지정보를 한 번에 모아 보여주는 네이버 학술정보 활용법을 정리했습니다.",
-      "inLanguage": "ko",
-      "datePublished": "2026-07-23",
-      "dateModified": "2026-10-24",
-      "mainEntityOfPage": "https://paper-site-catalog.vercel.app/guides/naver-academic.html",
-      "author": {
-        "@type": "Organization",
-        "name": "논문 사이트 카탈로그",
-        "url": "https://paper-site-catalog.vercel.app/"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "논문 사이트 카탈로그",
-        "url": "https://paper-site-catalog.vercel.app/"
-      }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "홈",
-          "item": "https://paper-site-catalog.vercel.app/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "네이버 학술정보 가이드",
-          "item": "https://paper-site-catalog.vercel.app/guides/naver-academic.html"
-        }
-      ]
-    }
-  ]
-}
-</script>
+<link rel="stylesheet" href="/assets/site.css">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2557338953436433" crossorigin="anonymous"></script>
+<meta name="naver-site-verification" content="5bc42d00440c7d9f6a1455c8e5e72f6d15322397" />
+<meta name="naver-site-verification" content="3a4fc406ed6d85d32c9e0fa7ed8bb852d6d746f3" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "네이버 학술정보 종료 안내와 대체 서비스", "description": "네이버 학술정보는 2025년 9월 25일 종료되었습니다. 국내 논문을 한 번에 찾던 용도별로 RISS, KCI, Google Scholar 등 대체 서비스를 정리했습니다.", "inLanguage": "ko", "datePublished": "2026-10-24", "dateModified": "2026-12-19", "articleSection": "사이트 가이드", "mainEntityOfPage": "https://paper-site-catalog.vercel.app/guides/naver-academic.html", "image": "https://paper-site-catalog.vercel.app/og-image.png", "author": {"@type": "Organization", "name": "논문 사이트 카탈로그 편집", "url": "https://paper-site-catalog.vercel.app/about.html"}, "publisher": {"@type": "Organization", "name": "논문 사이트 카탈로그", "url": "https://paper-site-catalog.vercel.app/", "logo": {"@type": "ImageObject", "url": "https://paper-site-catalog.vercel.app/apple-touch-icon.png"}}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://paper-site-catalog.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "사이트 가이드", "item": "https://paper-site-catalog.vercel.app/#catalog"}, {"@type": "ListItem", "position": 3, "name": "네이버 학술정보", "item": "https://paper-site-catalog.vercel.app/guides/naver-academic.html"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "네이버에서 논문 원문을 볼 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네이버는 원래 원문을 직접 제공하지 않고 제공처로 연결하는 방식이었습니다. 지금도 통합검색 결과에서 학술 자료를 찾은 뒤 원 제공처에서 열람해야 합니다."}}, {"@type": "Question", "name": "예전에 저장해 둔 네이버 학술정보 링크는?", "acceptedAnswer": {"@type": "Answer", "text": "서비스가 종료되어 예전 링크는 더 이상 학술정보 화면으로 연결되지 않을 수 있습니다. 논문 제목으로 RISS나 Google Scholar에서 다시 찾으세요."}}]}</script>
+
 </head>
 <body>
-
-  <nav class="sitenav mono">
-    <div class="sitenav-inner">
-      <a href="/" class="brand">논문 사이트 카탈로그</a>
-      <div class="sitenav-links">
-        <a href="/">홈</a>
-        <a href="../about.html">사이트 소개</a>
-        <a href="../privacy.html">개인정보처리방침</a>
-      </div>
+<a class="skip" href="#main">본문 바로가기</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<nav class="sitenav mono" aria-label="주 메뉴">
+  <div class="sitenav-inner">
+    <a href="/" class="brand">논문 사이트 카탈로그</a>
+    <div class="sitenav-links"><a href="/">홈</a><a href="/fields/">전공별</a><a href="/articles/">실전 가이드</a><a href="/glossary.html">용어 사전</a><a href="/tools/citation.html">인용 생성기</a><a href="/about.html">사이트 소개</a></div>
+    <div class="nav-tools">
+      <form class="nav-search" action="/search.html" role="search"><label class="sr" for="navq">사이트 검색</label><input id="navq" name="q" type="search" placeholder="사이트·가이드 검색"><button type="submit" aria-label="검색">⌕</button></form>
+      <button class="theme-btn" id="themeBtn" type="button" aria-label="다크모드 전환"><span class="t-light">☾</span><span class="t-dark">☀</span></button>
     </div>
-  </nav>
-
-  <div class="page">
-    <nav class="crumbs" aria-label="breadcrumb"><a href="/">홈</a> › 네이버 학술정보 가이드</nav>
-    <div class="drawer-tab mono"><span class="dot"></span>GUIDE · KR·FREE-04</div>
-    <div class="tags"><span class="tag region">국내</span><span class="tag free">무료</span><span class="tag region">전분야</span></div>
-    <h1>네이버 학술정보 활용 가이드</h1>
-    <div class="answer-box">
-      <div class="answer-q">Q. 네이버 학술정보는 무엇을 해주나요?</div>
-      <p class="answer-a">여러 학술 DB의 서지정보를 한 번에 보여줘서, 찾는 논문이 어느 사이트에 있는지 파악하는 출발점으로 쓰기 좋습니다. 원문은 검색 결과에 표시된 제공 기관에서 열어야 하며, 그곳의 열람 조건을 따릅니다.</p>
-      <div class="answer-meta">최종 수정 <time datetime="2026-10-24">2026-10-24</time> · 논문 사이트 카탈로그 운영 · 정보가 다르면 <a href="mailto:yjw2172@naver.com">yjw2172@naver.com</a>로 알려주세요.</div>
-    </div>
-
-    <p>네이버 학술정보는 네이버가 운영하는 학술 자료 검색 서비스입니다. 직접 원문을 제공하기보다는 RISS, DBpia, KISS 등 여러 학술 DB에 흩어진 서지정보를 한 화면에 모아 보여주는 <b>검색 관문(포털)</b> 역할을 합니다.</p>
-
-    <h2>왜 먼저 검색해볼 만한가</h2>
-    <p>논문을 찾을 때 가장 번거로운 점은 "이 논문이 어느 사이트에 있는지" 모른 채 여러 사이트를 하나씩 검색해야 한다는 것입니다. 네이버 학술정보는 익숙한 네이버 검색 인터페이스로 여러 DB의 검색 결과를 한 번에 보여주기 때문에, 본격적으로 RISS나 DBpia에서 찾아보기 전에 <b>어디에 원하는 논문이 있는지 먼저 파악</b>하는 용도로 유용합니다.</p>
-
-    <h2>활용 팁</h2>
-    <ol>
-      <li><b>서지정보 확인 후 원출처로 이동한다.</b> 네이버 학술정보 자체에서는 원문을 볼 수 없는 경우가 많으므로, 검색 결과에서 원문이 있는 사이트(RISS, DBpia 등)로 연결되는 링크를 따라가야 합니다.</li>
-      <li><b>일반 키워드로 넓게 검색해본다.</b> 정확한 논문 제목을 모를 때, 네이버 특유의 자연어 검색이 관련 논문을 폭넓게 찾아주는 데 도움이 됩니다.</li>
-      <li><b>피인용 정보로 우선순위를 정한다.</b> 검색 결과에 인용 횟수가 함께 표시되는 경우가 많아, 여러 후보 논문 중 무엇을 먼저 읽을지 정하는 기준으로 삼을 수 있습니다.</li>
-    </ol>
-
-    <h2>한계</h2>
-    <p>서지정보 통합 검색이 강점인 만큼, 결국 원문 열람은 각 원출처 사이트의 정책(무료/유료, 기관 구독 여부)을 따르게 됩니다. 즉 네이버 학술정보에서 검색이 됐다고 해서 무조건 무료로 볼 수 있는 것은 아니라는 점을 감안해야 합니다.</p>
-
-    <div class="callout"><b>참고 —</b> 본격적인 학위논문 원문이 필요하다면 처음부터 RISS에서 검색하는 것이 더 빠를 수 있습니다. 네이버 학술정보는 "어디서 찾아야 할지 감이 안 잡힐 때" 시작점으로 활용하는 것을 추천합니다.</div>
-
-    
-    <section class="extra">
-      <h2>네이버 학술정보 이용 순서</h2>
-      <ol>
-      <li>익숙한 검색창처럼 키워드를 넣어 검색합니다. 논문 제목을 정확히 몰라도 주제어만으로 시작할 수 있습니다.</li>
-      <li>결과에 표시된 <b>제공 기관</b>(어느 DB에 있는 자료인지)을 확인합니다.</li>
-      <li>제공 기관 링크로 이동해 원문 열람 여부와 접속 조건을 확인합니다.</li>
-      <li>원문이 막혀 있으면 학교 도서관 경유로 같은 제공 기관에 다시 접속해 봅니다.</li>
-      </ol>
-
-      <h2>자주 막히는 상황과 해결</h2>
-      <ul>
-      <li><b>결과를 눌렀더니 결제 안내가 나올 때</b> — 제공 기관의 정책입니다. 학교 도서관 경유 접속으로 무료 열람이 되는지 먼저 확인하세요.</li>
-      <li><b>같은 논문이 여러 곳에 중복될 때</b> — 제공 기관 중 기관 인증이나 무료 열람이 가능한 곳을 골라 이동하면 됩니다.</li>
-      <li><b>상세 정보가 부족해 보일 때</b> — 논문 제목을 복사해 RISS나 DBpia에서 다시 검색하면 더 자세한 서지정보와 원문 여부를 볼 수 있습니다.</li>
-      </ul>
-
-      <h2>비슷한 사이트와 비교</h2>
-      <table>
-        <thead><tr><th>사이트</th><th>네이버 학술정보와 다른 점</th><th>이럴 땐</th></tr></thead>
-        <tbody>
-        <tr><td><a href="riss.html">RISS</a></td><td>학위논문과 학술지 원문을 직접 제공합니다.</td><td>원문을 바로 보고 싶을 때</td></tr>
-        <tr><td><a href="dbpia.html">DBpia</a></td><td>학술지 논문 열람 중심 플랫폼입니다.</td><td>찾은 논문을 열람할 때</td></tr>
-        <tr><td><a href="google-scholar.html">Google Scholar</a></td><td>해외 자료와 인용 정보까지 포함합니다.</td><td>국내외를 함께 볼 때</td></tr>
-        </tbody>
-      </table>
-
-      <h2>함께 읽으면 좋은 글</h2>
-      <ul>
-      <li><a href="riss.html">RISS 가이드</a></li>
-      <li><a href="../articles/literature-review-guide.html">졸업논문 참고문헌, 어디서부터 찾아야 할까</a></li>
-      </ul>
-    </section>
-
-    <a class="backlink" href="/">← 전체 카탈로그로 돌아가기</a>
   </div>
-
-  <footer class="mono">
-    <span>PAPER SITE CATALOG · GUIDE</span>
-    <span><a href="/">홈으로</a> · <a href="../about.html">사이트 소개</a></span>
-  </footer>
-
+</nav>
+<main id="main" class="doc-layout">
+  <div class="doc-head">
+    <nav class="crumbs mono" aria-label="현재 위치"><a href="/">홈</a> › <a href="/#catalog">사이트 가이드</a> › <span aria-current="page">네이버 학술정보</span></nav>
+    <div class="drawer-tab mono"><span class="dot"></span>GUIDE · 서비스 종료</div>
+    <h1 class="doc-title serif">네이버 학술정보 종료 안내와 대체 서비스</h1>
+    <p class="lead">네이버 학술정보가 2025년 9월 종료되면서, 국내 논문을 한 번에 찾던 사람들이 무엇을 대신 써야 할지 정리했습니다.</p>
+    <div class="byline mono">글·검수 <a href="/about.html#editor">논문 사이트 카탈로그 편집</a> · 처음 게시 2026-10-24 · 최종 수정 <b>2026-12-19</b> · 정보 확인 <b>2026-12-19</b> · 읽는 시간 약 3분</div>
+  </div>
+  <aside class="toc" aria-label="목차"><div class="toc-in"><div class="toc-title mono">목차</div><ol><li><a href="#s1">네이버 학술정보는 종료되었습니다</a></li><li><a href="#s2">네이버 학술정보를 어떻게 쓰고 있었나요</a></li><li><a href="#s3">용도별 대체 서비스</a></li><li><a href="#s4">추천 검색 순서</a></li><li><a href="#s5">출처</a></li><li><a href="#faq">자주 묻는 질문</a></li></ol></div></aside>
+  <article class="prose">
+    
+    <h2 id="s1">네이버 학술정보는 종료되었습니다</h2>
+<p>네이버가 별도로 운영하던 &quot;학술정보&quot; 검색 서비스는 2025년 9월 25일 종료되었습니다. 이 페이지는 예전에 네이버 학술정보 이용법을 안내하던 곳인데, 서비스 종료에 맞춰 대체 방법을 안내하는 페이지로 바꿨습니다.</p>
+<p>보도에 따르면 종료 이후 학위논문과 학술논문 같은 전문 자료는 별도 탭이 아니라 네이버 통합검색 결과에 함께 노출됩니다. 즉 네이버에서 논문을 아예 찾을 수 없게 된 것은 아니지만, 예전처럼 학술 자료만 따로 모아 보고 필터를 거는 방식은 쓸 수 없습니다.</p>
+<h2 id="s2">네이버 학술정보를 어떻게 쓰고 있었나요</h2>
+<p>네이버 학술정보의 장점은 RISS, DBpia, KISS 같은 여러 국내 DB의 서지정보를 한 화면에서 보여 주는 &quot;검색 관문&quot; 역할이었습니다. 원문은 원래 제공처로 이동해서 봐야 했기 때문에, 대체 서비스도 같은 역할을 하는 곳을 고르면 됩니다.</p>
+<h2 id="s3">용도별 대체 서비스</h2>
+<div class="table-wrap"><table class="rtable"><thead><tr><th scope="col">예전 용도</th><th scope="col">대체 서비스</th><th scope="col">이유</th></tr></thead><tbody><tr><td data-label="예전 용도">국내 논문을 한 번에 찾기</td><td data-label="대체 서비스"><a href="/guides/riss.html">RISS</a></td><td data-label="이유">학위논문과 학술지 논문 서지를 통합 검색하고 원문 제공처로 연결해 줍니다.</td></tr><tr><td data-label="예전 용도">논문이 어느 DB에 있는지 확인</td><td data-label="대체 서비스"><a href="/guides/riss.html">RISS</a>, <a href="/guides/kci.html">KCI</a></td><td data-label="이유">상세 화면에 원문 제공처 링크가 표시됩니다.</td></tr><tr><td data-label="예전 용도">피인용 많은 국내 논문 고르기</td><td data-label="대체 서비스"><a href="/guides/kci.html">KCI</a></td><td data-label="이유">국내 학술지 간 인용 지표를 공식적으로 제공합니다.</td></tr><tr><td data-label="예전 용도">국내외 논문을 함께 훑기</td><td data-label="대체 서비스"><a href="/guides/google-scholar.html">Google Scholar</a></td><td data-label="이유">해외 자료 노출이 제한적이던 네이버 학술정보의 한계를 보완합니다.</td></tr><tr><td data-label="예전 용도">무료 원문만 찾기</td><td data-label="대체 서비스"><a href="/guides/accesson.html">AccessON</a>, <a href="/guides/koreascience.html">KoreaScience</a></td><td data-label="이유">공개된 원문 중심이라 바로 읽을 수 있습니다.</td></tr></tbody></table></div>
+<h2 id="s4">추천 검색 순서</h2>
+<ol><li>RISS에서 학위논문과 학술지 논문을 함께 검색합니다.</li><li>원문 제공처가 DBpia·KISS라면 학교 도서관을 거쳐 들어갑니다.</li><li>KCI에서 학술지 등재 여부와 피인용을 확인합니다.</li><li>해외 연구가 필요하면 Google Scholar로 넓힙니다.</li></ol>
+<p>이 순서는 <a href="/compare/korean-db.html">RISS·DBpia·KISS 비교</a>와 <a href="/articles/literature-review-guide.html">졸업논문 참고문헌 찾는 순서</a>에 더 자세히 정리했습니다.</p>
+<h2 id="s5">출처</h2>
+<ul><li><a href="https://www.ceoscoredaily.com/page/view/2025082715510631014">네이버 학술 탭 종료 보도(CEO스코어데일리, 2025-08-28)</a></li></ul>
+<p>종료 사실은 2026-12-19에 위 보도로 확인했습니다. 네이버 검색 화면은 수시로 바뀌므로 최신 모습은 네이버에서 직접 확인해 주세요.</p>
+    <section class="faq" id="faq"><h2>자주 묻는 질문</h2><details class="faq-item"><summary>네이버에서 논문 원문을 볼 수 있나요?</summary><p>네이버는 원래 원문을 직접 제공하지 않고 제공처로 연결하는 방식이었습니다. 지금도 통합검색 결과에서 학술 자료를 찾은 뒤 원 제공처에서 열람해야 합니다.</p></details><details class="faq-item"><summary>예전에 저장해 둔 네이버 학술정보 링크는?</summary><p>서비스가 종료되어 예전 링크는 더 이상 학술정보 화면으로 연결되지 않을 수 있습니다. 논문 제목으로 RISS나 Google Scholar에서 다시 찾으세요.</p></details></section>
+    
+  </article>
+</main>
+<footer class="site-footer mono">
+  <div class="foot-grid">
+    <div><b>PAPER SITE CATALOG</b><p>국내·해외 학술 데이터베이스 색인과 이용 가이드. 특정 사이트로부터 대가를 받지 않습니다.</p></div>
+    <div><b>둘러보기</b><a href="/">전체 카탈로그</a><a href="/fields/">전공별 검색 전략</a><a href="/articles/">실전 가이드</a><a href="/compare/korean-db.html">비교 글</a></div>
+    <div><b>도구</b><a href="/tools/citation.html">APA·MLA 인용 생성기</a><a href="/checklist.html">문헌검색 체크리스트</a><a href="/glossary.html">용어 사전</a><a href="/search.html">사이트 검색</a></div>
+    <div><b>운영</b><a href="/about.html">사이트 소개</a><a href="/contact.html">문의·정정 요청</a><a href="/terms.html">이용약관·면책</a><a href="/privacy.html">개인정보처리방침</a></div>
+  </div>
+  <div class="foot-bottom"><span>© 2026 논문 사이트 카탈로그</span><span>문의 yjw2172@naver.com</span></div>
+</footer>
+<button class="totop" id="totop" type="button" aria-label="맨 위로">↑</button>
+<script src="/assets/site.js" defer></script>
 </body>
 </html>

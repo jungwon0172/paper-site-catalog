@@ -4,1234 +4,561 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>논문 사이트 카탈로그 | 국내·해외 학술 DB 무료·유료 총정리</title>
-<meta name="description" content="RISS, DBpia, Google Scholar, PubMed, arXiv 등 국내외 논문 검색 사이트 14곳을 무료/유료, 국내/해외, 분야별로 정리한 색인 카탈로그. 사이트별 이용 팁과 장단점 비교표 제공.">
-<meta name="keywords" content="논문 사이트, 논문 검색, RISS, DBpia, Google Scholar, 무료 논문, 학술 데이터베이스, 논문 원문">
+<meta name="description" content="RISS, KCI, DBpia, Google Scholar, PubMed, arXiv 등 국내외 논문 검색 사이트 31곳을 무료/유료, 국내/해외, 분야별로 정리한 색인 카탈로그. 사이트별 상세 가이드, 전공별 검색 전략, 인용 생성기 제공.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://paper-site-catalog.vercel.app/">
-
-<!-- Open Graph -->
 <meta property="og:type" content="website">
 <meta property="og:title" content="논문 사이트 카탈로그 | 국내·해외 학술 DB 무료·유료 총정리">
-<meta property="og:description" content="RISS, DBpia, Google Scholar, PubMed, arXiv 등 논문 검색 사이트 14곳을 무료/유료, 국내/해외, 분야별로 정리했습니다.">
+<meta property="og:description" content="RISS, KCI, DBpia, Google Scholar, PubMed, arXiv 등 국내외 논문 검색 사이트 31곳을 무료/유료, 국내/해외, 분야별로 정리한 색인 카탈로그. 사이트별 상세 가이드, 전공별 검색 전략, 인용 생성기 제공.">
 <meta property="og:url" content="https://paper-site-catalog.vercel.app/">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:site_name" content="논문 사이트 카탈로그">
 <meta property="og:image" content="https://paper-site-catalog.vercel.app/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="논문 사이트 카탈로그 — 국내·해외 학술 DB 색인과 이용 가이드">
-
-
-<!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="논문 사이트 카탈로그">
+<meta name="twitter:title" content="논문 사이트 카탈로그 | 국내·해외 학술 DB 무료·유료 총정리">
+<meta name="twitter:description" content="RISS, KCI, DBpia, Google Scholar, PubMed, arXiv 등 국내외 논문 검색 사이트 31곳을 무료/유료, 국내/해외, 분야별로 정리한 색인 카탈로그. 사이트별 상세 가이드, 전공별 검색 전략, 인용 생성기 제공.">
 <meta name="twitter:image" content="https://paper-site-catalog.vercel.app/og-image.png">
-<meta name="twitter:description" content="국내·해외 논문 검색 사이트 14곳을 무료/유료, 분야별로 정리한 색인 카탈로그.">
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ItemList",
-  "name": "논문 사이트 카탈로그",
-  "description": "국내·해외 학술 논문 검색 사이트 색인",
-  "itemListElement": [
-    {"@type":"ListItem","position":1,"name":"RISS","url":"https://www.riss.kr"},
-    {"@type":"ListItem","position":2,"name":"ScienceON","url":"https://scienceon.kisti.re.kr"},
-    {"@type":"ListItem","position":3,"name":"국회전자도서관","url":"https://dl.nanet.go.kr"},
-    {"@type":"ListItem","position":4,"name":"네이버 학술정보","url":"https://academic.naver.com"},
-    {"@type":"ListItem","position":5,"name":"DBpia","url":"https://www.dbpia.co.kr"},
-    {"@type":"ListItem","position":6,"name":"KISS","url":"https://kiss.kstudy.com"},
-    {"@type":"ListItem","position":7,"name":"Google Scholar","url":"https://scholar.google.com"},
-    {"@type":"ListItem","position":8,"name":"PubMed","url":"https://pubmed.ncbi.nlm.nih.gov"},
-    {"@type":"ListItem","position":9,"name":"arXiv","url":"https://arxiv.org"},
-    {"@type":"ListItem","position":10,"name":"Semantic Scholar","url":"https://www.semanticscholar.org"},
-    {"@type":"ListItem","position":11,"name":"DOAJ","url":"https://doaj.org"},
-    {"@type":"ListItem","position":12,"name":"Web of Science","url":"https://www.webofscience.com"},
-    {"@type":"ListItem","position":13,"name":"JSTOR","url":"https://www.jstor.org"},
-    {"@type":"ListItem","position":14,"name":"PsycINFO","url":"https://www.apa.org/pubs/databases/psycinfo"}
-  ]
-}
-</script>
-
+<meta name="theme-color" content="#221f1a">
+<script>(function(){try{var t=localStorage.getItem('psTheme');if(!t){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600;700;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
-<style>
-  :root{
-    --paper:#e9e3d3;
-    --card:#f7f3e6;
-    --ink:#221f1a;
-    --ink-soft:#5c5646;
-    --stamp:#a4382b;
-    --teal:#2c5a4d;
-    --line:#c5bb9e;
-    --gold:#a9822f;
-  }
-  *{box-sizing:border-box; margin:0; padding:0;}
-  body{
-    background:var(--paper);
-    background-image:
-      repeating-linear-gradient(0deg, rgba(0,0,0,0.015) 0px, rgba(0,0,0,0.015) 1px, transparent 1px, transparent 3px);
-    color:var(--ink);
-    font-family:'Pretendard', sans-serif;
-    line-height:1.6;
-    -webkit-font-smoothing:antialiased;
-  }
-  .mono{font-family:'IBM Plex Mono', monospace; letter-spacing:0.02em;}
-  .serif{font-family:'Noto Serif KR', serif;}
-
-  /* ===== NAV ===== */
-  .sitenav{
-    background:var(--ink);
-    color:var(--paper);
-  }
-  .sitenav-inner{
-    max-width:1040px; margin:0 auto;
-    padding:14px 28px;
-    display:flex; justify-content:space-between; align-items:center;
-    flex-wrap:wrap; gap:10px;
-    font-size:12px;
-  }
-  .sitenav-inner .brand{
-    color:var(--paper);
-    text-decoration:none;
-    letter-spacing:0.06em;
-    font-weight:600;
-  }
-  .sitenav-links{display:flex; gap:18px;}
-  .sitenav-links a{
-    color:#cfc7ac;
-    text-decoration:none;
-    transition:color .12s ease;
-  }
-  .sitenav-links a:hover{color:var(--paper);}
-
-  /* ===== HERO : 서랍 라벨 ===== */
-  .hero{
-    max-width:1040px; margin:0 auto;
-    padding:64px 28px 40px;
-  }
-  .drawer-tab{
-    display:inline-flex; align-items:center; gap:10px;
-    background:var(--ink); color:var(--paper);
-    padding:7px 16px 7px 14px;
-    font-size:12.5px;
-    letter-spacing:0.14em;
-    border-radius:2px 2px 0 0;
-  }
-  .drawer-tab .dot{width:6px;height:6px;border-radius:50%;background:var(--stamp);}
-  .hero-title{
-    font-size:clamp(34px, 6vw, 58px);
-    font-weight:900;
-    line-height:1.15;
-    margin-top:18px;
-    border-top:3px solid var(--ink);
-    border-bottom:1px solid var(--ink);
-    padding:20px 0 22px;
-  }
-  .hero-title span{color:var(--stamp);}
-  .hero-sub{
-    display:flex; justify-content:space-between; align-items:flex-end;
-    gap:24px; flex-wrap:wrap;
-    margin-top:16px;
-    font-size:14.5px;
-    color:var(--ink-soft);
-  }
-  .hero-sub p{max-width:480px;}
-  .catalog-stamp{
-    text-align:right;
-    font-size:12px;
-    color:var(--ink-soft);
-    line-height:1.9;
-  }
-  .catalog-stamp b{color:var(--ink); font-weight:600;}
-
-  /* ===== MAJOR MATCH PANEL ===== */
-  .match-panel{
-    max-width:1040px; margin:0 auto 40px;
-    padding:26px 28px 30px;
-    background:var(--card);
-    border:1px solid var(--line);
-    border-radius:4px;
-  }
-  .match-head h2{
-    font-size:22px; font-weight:700; margin-top:12px;
-  }
-  .match-desc{
-    font-size:13.5px; color:var(--ink-soft); margin-top:6px; max-width:520px;
-  }
-  .major-grid{
-    display:flex; flex-wrap:wrap; gap:8px;
-    margin-top:18px;
-  }
-  .major-btn{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:12.5px;
-    background:var(--paper);
-    border:1px solid var(--line);
-    color:var(--ink-soft);
-    padding:9px 14px;
-    cursor:pointer;
-    border-radius:3px;
-    transition:all .15s ease;
-  }
-  .major-btn:hover{border-color:var(--gold); color:var(--ink);}
-  .major-btn.active{
-    background:var(--gold); color:var(--paper); border-color:var(--gold);
-  }
-  .match-result{margin-top:22px;}
-  .match-result:empty{margin-top:0;}
-  .match-intro{
-    font-size:13px; color:var(--ink-soft); margin-bottom:14px;
-    border-top:1px dashed var(--line); padding-top:16px;
-  }
-  .match-list{display:flex; flex-direction:column; gap:10px;}
-  .match-item{
-    display:flex; gap:14px; align-items:flex-start;
-    background:var(--paper);
-    border:1px solid var(--line);
-    border-left:3px solid var(--gold);
-    padding:12px 16px;
-    border-radius:3px;
-  }
-  .match-rank{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:16px; font-weight:600; color:var(--gold);
-    min-width:22px;
-  }
-  .match-item-body{flex:1;}
-  .match-item-name{
-    font-family:'Noto Serif KR', serif; font-weight:700; font-size:15.5px;
-    margin-bottom:3px;
-  }
-  .match-item-name a{color:var(--ink); text-decoration:none; border-bottom:1px solid var(--line);}
-  .match-item-name a:hover{color:var(--stamp); border-color:var(--stamp);}
-  .match-item-reason{font-size:13px; color:var(--ink-soft);}
-  .match-item-tags{margin-top:6px; display:flex; gap:5px;}
-
-  /* ===== FILTER TABS ===== */
-  .filters{
-    max-width:1040px; margin:0 auto;
-    padding:0 28px;
-    display:flex; gap:8px; flex-wrap:wrap;
-    margin-bottom:36px;
-  }
-  .filter-btn{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:12.5px;
-    background:var(--card);
-    border:1px solid var(--line);
-    color:var(--ink-soft);
-    padding:9px 14px;
-    cursor:pointer;
-    border-radius:3px;
-    transition:all .15s ease;
-  }
-  .filter-btn:hover{border-color:var(--ink); color:var(--ink);}
-  .filter-btn.active{
-    background:var(--ink); color:var(--paper); border-color:var(--ink);
-  }
-
-  /* ===== CARD GRID ===== */
-  .grid{
-    max-width:1040px; margin:0 auto;
-    padding:0 28px 20px;
-    display:grid;
-    grid-template-columns:repeat(auto-fill, minmax(300px,1fr));
-    gap:20px;
-  }
-  .card{
-    background:var(--card);
-    border:1px solid var(--line);
-    border-radius:4px;
-    padding:20px 20px 18px;
-    position:relative;
-    box-shadow:0 1px 0 rgba(0,0,0,0.03);
-    transition:transform .15s ease, box-shadow .15s ease;
-  }
-  .card:hover{transform:translateY(-2px); box-shadow:0 6px 14px rgba(34,31,26,0.08);}
-  .card::before{
-    content:'';
-    position:absolute; top:14px; left:14px;
-    width:9px; height:9px; border-radius:50%;
-    background:var(--paper);
-    border:1px solid var(--line);
-    box-shadow:220px 0 0 -1px var(--line);
-  }
-  .card-code{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:11px;
-    color:var(--gold);
-    margin-left:26px;
-    letter-spacing:0.08em;
-  }
-  .card-name{
-    font-family:'Noto Serif KR', serif;
-    font-weight:700;
-    font-size:21px;
-    margin:8px 0 2px 26px;
-  }
-  .card-tags{
-    margin:0 0 12px 26px;
-    display:flex; gap:6px; flex-wrap:wrap;
-  }
-  .tag{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:10.5px;
-    padding:2px 7px;
-    border-radius:2px;
-    border:1px solid currentColor;
-  }
-  .tag.free{color:var(--teal);}
-  .tag.paid{color:var(--stamp);}
-  .tag.region{color:var(--ink-soft); border-color:var(--line);}
-
-  .card-body{
-    margin-left:26px;
-    border-top:1px dashed var(--line);
-    padding-top:12px;
-    font-size:13.5px;
-    color:var(--ink-soft);
-  }
-  .card-body .field{margin-bottom:8px;}
-  .card-body .field b{
-    display:block;
-    font-family:'IBM Plex Mono', monospace;
-    font-size:10.5px;
-    color:var(--ink);
-    letter-spacing:0.06em;
-    margin-bottom:2px;
-  }
-  .pm-row{display:flex; gap:14px; margin-top:10px;}
-  .pm-row div{flex:1; font-size:12.5px;}
-  .pm-row .plus b, .pm-row .minus b{font-family:'IBM Plex Mono',monospace; font-size:10.5px; letter-spacing:.06em;}
-  .pm-row .plus b{color:var(--teal);}
-  .pm-row .minus b{color:var(--stamp);}
-
-  /* ===== TABLE ===== */
-  .ledger-wrap{
-    max-width:1040px; margin:64px auto 0;
-    padding:0 28px;
-  }
-  .ledger-head{
-    display:flex; align-items:baseline; gap:14px;
-    border-bottom:3px solid var(--ink);
-    padding-bottom:12px;
-    margin-bottom:4px;
-  }
-  .ledger-head h2{
-    font-family:'Noto Serif KR', serif;
-    font-size:26px; font-weight:700;
-  }
-  .ledger-head span{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:12px; color:var(--ink-soft);
-  }
-  table{
-    width:100%;
-    border-collapse:collapse;
-    font-size:13.5px;
-  }
-  thead th{
-    text-align:left;
-    font-family:'IBM Plex Mono', monospace;
-    font-weight:500;
-    font-size:11px;
-    letter-spacing:0.06em;
-    color:var(--ink-soft);
-    padding:10px 10px;
-    border-bottom:1px solid var(--line);
-  }
-  tbody td{
-    padding:12px 10px;
-    border-bottom:1px solid var(--line);
-    vertical-align:top;
-  }
-  tbody tr:hover{background:rgba(169,130,47,0.06);}
-  td.name{font-weight:600; white-space:nowrap;}
-  td.tagcell span{margin-right:5px;}
-
-  .card-link, .table-link{
-    color:inherit;
-    text-decoration:none;
-    border-bottom:1px solid var(--line);
-    padding-bottom:1px;
-    transition:color .12s ease, border-color .12s ease;
-  }
-  .card-link:hover, .table-link:hover{
-    color:var(--stamp);
-    border-color:var(--stamp);
-  }
-  .link-arrow{
-    font-size:0.65em;
-    vertical-align:middle;
-    opacity:0.6;
-  }
-  .guide-link{
-    display:inline-block;
-    margin-top:12px;
-    font-size:11.5px;
-    color:var(--gold);
-    text-decoration:none;
-    border-bottom:1px solid var(--gold);
-    padding-bottom:1px;
-  }
-  .guide-link:hover{color:var(--stamp); border-color:var(--stamp);}
-
-  /* ===== TIPS ===== */
-  .tips{
-    max-width:1040px; margin:56px auto 0;
-    padding:0 28px;
-  }
-  .tips h2{
-    font-family:'Noto Serif KR', serif;
-    font-size:26px; font-weight:700;
-    border-bottom:3px solid var(--ink);
-    padding-bottom:12px;
-    margin-bottom:20px;
-  }
-  .tip-grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit, minmax(260px,1fr));
-    gap:16px;
-  }
-  .tip{
-    background:var(--card);
-    border:1px solid var(--line);
-    border-left:3px solid var(--stamp);
-    padding:16px 18px;
-    font-size:13.5px;
-    color:var(--ink-soft);
-  }
-  .tip b{display:block; color:var(--ink); font-size:14px; margin-bottom:6px; font-weight:700;}
-
-  /* ===== ESSAY (도입 콘텐츠) ===== */
-  .essay{
-    max-width:760px; margin:64px auto 0;
-    padding:0 28px;
-  }
-  .essay-head h2{
-    font-family:'Noto Serif KR', serif;
-    font-size:clamp(24px,4vw,32px); font-weight:800;
-    margin-top:14px;
-    border-top:3px solid var(--ink);
-    padding-top:16px;
-  }
-  .essay p{
-    font-size:14.5px;
-    color:var(--ink-soft);
-    line-height:1.85;
-    margin-bottom:16px;
-  }
-  .essay h3{
-    font-size:17.5px; font-weight:700;
-    margin:30px 0 10px;
-    color:var(--ink);
-  }
-
-  /* ===== ARTICLE LINKS ===== */
-  .article-links{
-    max-width:1040px; margin:60px auto 0;
-    padding:0 28px;
-  }
-  .article-links-head h2{
-    font-size:24px; font-weight:700;
-    margin-top:12px;
-    border-top:3px solid var(--ink);
-    padding-top:14px;
-  }
-  .article-links-desc{
-    font-size:13.5px; color:var(--ink-soft); margin-top:6px;
-  }
-  .article-grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit, minmax(230px,1fr));
-    gap:14px;
-    margin-top:22px;
-  }
-  .article-card{
-    display:block;
-    background:var(--card);
-    border:1px solid var(--line);
-    border-radius:4px;
-    padding:18px 18px 20px;
-    text-decoration:none;
-    transition:transform .15s ease, box-shadow .15s ease;
-  }
-  .article-card:hover{
-    transform:translateY(-2px);
-    box-shadow:0 6px 14px rgba(34,31,26,0.08);
-    border-color:var(--gold);
-  }
-  .article-card-tag{
-    font-size:10.5px; color:var(--gold); letter-spacing:0.08em; margin-bottom:10px;
-  }
-  .article-card-title{
-    font-family:'Noto Serif KR', serif;
-    font-size:15.5px; font-weight:700; color:var(--ink);
-    line-height:1.5;
-  }
-
-  footer{
-    max-width:1040px; margin:70px auto 0;
-    padding:20px 28px 60px;
-    border-top:1px solid var(--line);
-    font-family:'IBM Plex Mono', monospace;
-    font-size:11.5px;
-    color:var(--ink-soft);
-    display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px;
-  }
-
-  @media (max-width:560px){
-    .hero{padding:48px 18px 28px;}
-    .hero-sub{flex-direction:column; align-items:flex-start;}
-    .catalog-stamp{text-align:left;}
-    .filters, .grid, .ledger-wrap, .tips, footer{padding-left:18px; padding-right:18px;}
-    table{font-size:12px;}
-    thead th:nth-child(4), tbody td:nth-child(4){display:none;}
-  }
-
-  .card[hidden], #ledgerTable tr[hidden]{display:none !important;}
-  .table-guide{
-    margin-left:6px; font-family:'IBM Plex Mono', monospace; font-size:10.5px;
-    color:var(--gold); text-decoration:none; border-bottom:1px solid var(--gold);
-  }
-  .table-guide:hover{color:var(--stamp); border-color:var(--stamp);}
-
-  .crumbs{font-family:'IBM Plex Mono', monospace; font-size:11.5px; color:var(--ink-soft); margin-bottom:16px;}
-  .crumbs a{color:var(--ink-soft); text-decoration:none; border-bottom:1px solid var(--line);}
-  .crumbs a:hover{color:var(--stamp); border-color:var(--stamp);}
-  .answer-box{background:var(--card); border:1px solid var(--line); border-left:3px solid var(--teal); padding:16px 18px; margin:22px 0 18px;}
-  .answer-q{font-family:'Noto Serif KR', serif; font-weight:700; font-size:15.5px; color:var(--ink); margin-bottom:8px;}
-  .answer-a{font-size:14.5px; color:var(--ink); line-height:1.8; margin:0;}
-  .answer-meta{margin-top:12px; padding-top:10px; border-top:1px dashed var(--line); font-family:'IBM Plex Mono', monospace; font-size:11px; color:var(--ink-soft); line-height:1.7;}
-  .answer-meta a{color:inherit;}
-  .answer-wrap{max-width:1040px; margin:0 auto 28px; padding:0 28px;}
-  @media (max-width:560px){ .answer-wrap{padding:0 18px;} }
-</style>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2557338953436433" crossorigin="anonymous"></script>
-<meta name="naver-site-verification" content="5bc42d00440c7d9f6a1455c8e5e72f6d15322397" />
-<meta name="naver-site-verification" content="3a4fc406ed6d85d32c9e0fa7ed8bb852d6d746f3" />
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "논문 사이트 카탈로그",
-  "url": "https://paper-site-catalog.vercel.app/",
-  "inLanguage": "ko",
-  "description": "국내·해외 학술 데이터베이스를 무료/유료, 전공별로 정리한 색인과 이용 가이드",
-  "publisher": {
-    "@type": "Organization",
-    "name": "논문 사이트 카탈로그",
-    "url": "https://paper-site-catalog.vercel.app/"
-  }
-}
-</script>
+<link rel="stylesheet" href="/assets/site.css">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2557338953436433" crossorigin="anonymous"></script>
+<meta name="naver-site-verification" content="5bc42d00440c7d9f6a1455c8e5e72f6d15322397" />
+<meta name="naver-site-verification" content="3a4fc406ed6d85d32c9e0fa7ed8bb852d6d746f3" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "논문 사이트 카탈로그", "url": "https://paper-site-catalog.vercel.app/", "inLanguage": "ko", "description": "국내·해외 학술 데이터베이스를 무료/유료, 전공별로 정리한 색인과 이용 가이드", "publisher": {"@type": "Organization", "name": "논문 사이트 카탈로그", "url": "https://paper-site-catalog.vercel.app/", "email": "yjw2172@naver.com"}, "potentialAction": {"@type": "SearchAction", "target": "https://paper-site-catalog.vercel.app/search.html?q={search_term_string}", "query-input": "required name=search_term_string"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "논문 사이트 카탈로그", "description": "국내·해외 학술 논문 검색 사이트 색인", "numberOfItems": 31, "itemListElement": [{"@type": "ListItem", "position": 1, "name": "RISS", "url": "https://paper-site-catalog.vercel.app/guides/riss.html"}, {"@type": "ListItem", "position": 2, "name": "KCI", "url": "https://paper-site-catalog.vercel.app/guides/kci.html"}, {"@type": "ListItem", "position": 3, "name": "ScienceON", "url": "https://paper-site-catalog.vercel.app/guides/scienceon.html"}, {"@type": "ListItem", "position": 4, "name": "KoreaScience", "url": "https://paper-site-catalog.vercel.app/guides/koreascience.html"}, {"@type": "ListItem", "position": 5, "name": "AccessON", "url": "https://paper-site-catalog.vercel.app/guides/accesson.html"}, {"@type": "ListItem", "position": 6, "name": "국회전자도서관", "url": "https://paper-site-catalog.vercel.app/guides/assembly-library.html"}, {"@type": "ListItem", "position": 7, "name": "국립중앙도서관", "url": "https://paper-site-catalog.vercel.app/guides/nl-korea.html"}, {"@type": "ListItem", "position": 8, "name": "KoreaMed", "url": "https://paper-site-catalog.vercel.app/guides/koreamed.html"}, {"@type": "ListItem", "position": 9, "name": "KOSSDA", "url": "https://paper-site-catalog.vercel.app/guides/kossda.html"}, {"@type": "ListItem", "position": 10, "name": "DBpia", "url": "https://paper-site-catalog.vercel.app/guides/dbpia.html"}, {"@type": "ListItem", "position": 11, "name": "KISS", "url": "https://paper-site-catalog.vercel.app/guides/kiss.html"}, {"@type": "ListItem", "position": 12, "name": "Google Scholar", "url": "https://paper-site-catalog.vercel.app/guides/google-scholar.html"}, {"@type": "ListItem", "position": 13, "name": "Semantic Scholar", "url": "https://paper-site-catalog.vercel.app/guides/semantic-scholar.html"}, {"@type": "ListItem", "position": 14, "name": "PubMed", "url": "https://paper-site-catalog.vercel.app/guides/pubmed.html"}, {"@type": "ListItem", "position": 15, "name": "Europe PMC", "url": "https://paper-site-catalog.vercel.app/guides/europe-pmc.html"}, {"@type": "ListItem", "position": 16, "name": "arXiv", "url": "https://paper-site-catalog.vercel.app/guides/arxiv.html"}, {"@type": "ListItem", "position": 17, "name": "DOAJ", "url": "https://paper-site-catalog.vercel.app/guides/doaj.html"}, {"@type": "ListItem", "position": 18, "name": "CORE", "url": "https://paper-site-catalog.vercel.app/guides/core.html"}, {"@type": "ListItem", "position": 19, "name": "Unpaywall", "url": "https://paper-site-catalog.vercel.app/guides/unpaywall.html"}, {"@type": "ListItem", "position": 20, "name": "BASE", "url": "https://paper-site-catalog.vercel.app/guides/base.html"}, {"@type": "ListItem", "position": 21, "name": "ERIC", "url": "https://paper-site-catalog.vercel.app/guides/eric.html"}, {"@type": "ListItem", "position": 22, "name": "SSRN", "url": "https://paper-site-catalog.vercel.app/guides/ssrn.html"}, {"@type": "ListItem", "position": 23, "name": "ACM Digital Library", "url": "https://paper-site-catalog.vercel.app/guides/acm-dl.html"}, {"@type": "ListItem", "position": 24, "name": "CiNii Research", "url": "https://paper-site-catalog.vercel.app/guides/cinii.html"}, {"@type": "ListItem", "position": 25, "name": "Web of Science", "url": "https://paper-site-catalog.vercel.app/guides/web-of-science.html"}, {"@type": "ListItem", "position": 26, "name": "Scopus", "url": "https://paper-site-catalog.vercel.app/guides/scopus.html"}, {"@type": "ListItem", "position": 27, "name": "ScienceDirect", "url": "https://paper-site-catalog.vercel.app/guides/sciencedirect.html"}, {"@type": "ListItem", "position": 28, "name": "IEEE Xplore", "url": "https://paper-site-catalog.vercel.app/guides/ieee-xplore.html"}, {"@type": "ListItem", "position": 29, "name": "JSTOR", "url": "https://paper-site-catalog.vercel.app/guides/jstor.html"}, {"@type": "ListItem", "position": 30, "name": "ProQuest Dissertations", "url": "https://paper-site-catalog.vercel.app/guides/pqdt.html"}, {"@type": "ListItem", "position": 31, "name": "APA PsycInfo", "url": "https://paper-site-catalog.vercel.app/guides/psycinfo.html"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "논문은 어디서부터 찾아야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "국내 연구는 RISS에서 최근 학위논문으로 흐름을 잡고, DBpia·KISS에서 학술지 논문을 모은 뒤 KCI로 검증하는 순서를 권합니다. 해외 연구는 Google Scholar로 넓게 찾고 전공 DB로 좁히세요."}}, {"@type": "Question", "name": "유료 논문을 무료로 볼 방법이 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "학교 도서관 경유 접속, 저자 공개본 찾기(Google Scholar·Unpaywall·CORE), 국내 무료 원문(KCI·KoreaScience), 원문복사 서비스 순서로 확인하면 대부분 합법적으로 구할 수 있습니다. 무료로 보는 5가지 방법을 참고하세요."}}, {"@type": "Question", "name": "네이버 학술정보는 왜 목록에 없나요?", "acceptedAnswer": {"@type": "Answer", "text": "네이버 학술정보는 2025년 9월 25일 서비스가 종료되었습니다. 대체 서비스는 종료 안내 페이지에 정리했습니다."}}, {"@type": "Question", "name": "이 사이트의 정보는 언제 확인한 건가요?", "acceptedAnswer": {"@type": "Answer", "text": "모든 가이드 상단에 최종 수정일과 정보 확인일을 표시합니다. 이번 개편은 2026년 12월 19일 기준이며, 이용 조건은 바뀔 수 있으니 결제 전에는 공식 사이트에서 다시 확인해 주세요."}}, {"@type": "Question", "name": "특정 사이트로부터 광고비를 받나요?", "acceptedAnswer": {"@type": "Answer", "text": "아닙니다. 소개한 사이트로부터 대가를 받지 않으며, 운영 원칙은 사이트 소개에 공개했습니다."}}]}</script>
+<style>
+.hero{max-width:1120px; margin:0 auto; padding:56px 28px 36px;}
+.hero-title{font-size:clamp(34px,6vw,58px); font-weight:900; line-height:1.15; margin-top:18px; border-top:3px solid var(--ink); border-bottom:1px solid var(--ink); padding:20px 0 22px;}
+.hero-title span{color:var(--stamp);}
+.hero-sub{display:flex; justify-content:space-between; align-items:flex-end; gap:24px; flex-wrap:wrap; margin-top:18px;}
+.hero-sub p{max-width:540px; font-size:16px; line-height:1.8; color:var(--ink-soft);}
+.catalog-stamp{text-align:right; font-size:12px; color:var(--ink-soft); line-height:1.9;}
+.catalog-stamp b{color:var(--ink); font-weight:600;}
+.hero-cta{display:flex; gap:10px; flex-wrap:wrap; margin-top:24px;}
+.sec{max-width:1120px; margin:0 auto; padding:0 28px;}
+.sec-head{display:flex; align-items:baseline; justify-content:space-between; gap:14px; flex-wrap:wrap; border-bottom:3px solid var(--ink); padding-bottom:12px; margin:64px 0 20px;}
+.sec-head h2{font-family:'Noto Serif KR',serif; font-size:clamp(22px,3vw,28px); font-weight:700;}
+.sec-head span{font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--ink-soft);}
+.match-panel{background:var(--card); border:1px solid var(--line); border-radius:4px; padding:26px 28px 30px; margin-top:8px;}
+.match-panel h2{font-family:'Noto Serif KR',serif; font-size:22px; margin-top:12px;}
+.match-desc{font-size:14.5px; color:var(--ink-soft); margin-top:6px;}
+.tabs{display:flex; gap:0; margin-top:18px; border-bottom:1px solid var(--line);}
+.tab{background:transparent; border:0; border-bottom:3px solid transparent; padding:0 16px; min-height:46px; font:inherit; font-weight:700; font-size:15px; color:var(--ink-soft); cursor:pointer;}
+.tab[aria-selected="true"]{color:var(--ink); border-bottom-color:var(--stamp);}
+.choice-grid{display:flex; flex-wrap:wrap; gap:8px; margin-top:16px;}
+.match-result{margin-top:20px;}
+.match-intro{font-size:14.5px; color:var(--ink-soft); border-top:1px dashed var(--line); padding-top:16px; margin-bottom:14px; line-height:1.75;}
+.match-list{display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:10px;}
+.match-item{background:var(--paper); border:1px solid var(--line); border-left:3px solid var(--gold); padding:12px 16px; border-radius:3px;}
+.match-rank{font-family:'IBM Plex Mono',monospace; font-size:13px; font-weight:600; color:var(--gold);}
+.match-item b{display:block; font-family:'Noto Serif KR',serif; font-size:16px; margin:2px 0 4px;}
+.match-item b a{color:var(--ink); text-decoration:none; border-bottom:1px solid var(--line);}
+.match-item b a:hover{color:var(--stamp);}
+.match-item p{font-size:13.5px; color:var(--ink-soft); line-height:1.6;}
+.match-more{margin-top:14px; font-size:14px;}
+.match-more a{color:var(--stamp);}
+.editor{display:grid; grid-template-columns:1.2fr 1fr; gap:28px; align-items:start;}
+.editor p{font-size:16px; line-height:1.9; margin-bottom:14px;}
+.steps3{list-style:none; counter-reset:s; display:grid; gap:10px;}
+.steps3 li{counter-increment:s; background:var(--card); border:1px solid var(--line); padding:14px 16px 14px 54px; position:relative; border-radius:3px; font-size:15px; line-height:1.65;}
+.steps3 li::before{content:counter(s,decimal-leading-zero); position:absolute; left:16px; top:14px; font-family:'IBM Plex Mono',monospace; font-weight:600; color:var(--stamp);}
+.steps3 b{display:block;}
+@media (max-width:760px){.editor{grid-template-columns:1fr;}}
+.filters{display:flex; gap:8px; flex-wrap:wrap; margin-bottom:10px;}
+.result-count{font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--ink-soft); margin-bottom:18px;}
+.grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(290px,1fr)); gap:18px;}
+.card{background:var(--card); border:1px solid var(--line); border-top:4px solid var(--cat); border-radius:4px; padding:18px 20px 18px; display:flex; flex-direction:column; transition:transform .15s, box-shadow .15s;}
+.card:hover{transform:translateY(-2px); box-shadow:0 6px 14px var(--shadow);}
+.card[hidden]{display:none !important;}
+.card-code{font-size:11px; color:var(--cat); letter-spacing:.08em; font-weight:600;}
+.card-name{font-family:'Noto Serif KR',serif; font-weight:700; font-size:21px; margin:6px 0 6px;}
+.card-link{color:inherit; text-decoration:none; border-bottom:1px solid var(--line);}
+.card-link:hover{color:var(--stamp); border-color:var(--stamp);}
+.link-arrow{font-size:.6em; vertical-align:middle; opacity:.6;}
+.card-tags{display:flex; gap:6px; flex-wrap:wrap; margin-bottom:10px;}
+.card-desc{font-size:14px; color:var(--ink-soft); line-height:1.7; border-top:1px dashed var(--line); padding-top:10px;}
+.card-more{margin-top:10px; font-size:13.5px; color:var(--ink-soft);}
+.card-more summary{cursor:pointer; font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--ink); min-height:36px; display:flex; align-items:center;}
+.card-more p{margin:6px 0 8px; line-height:1.65;}
+.card-more b{display:block; font-family:'IBM Plex Mono',monospace; font-size:10.5px; letter-spacing:.06em; color:var(--ink);}
+.pm-row{display:flex; gap:14px;}
+.pm-row div{flex:1; font-size:13px;}
+.pm-row .plus b{color:var(--teal);} .pm-row .minus b{color:var(--stamp);}
+.guide-link{margin-top:auto; padding-top:12px; font-size:12px; color:var(--gold); text-decoration:none;}
+.guide-link:hover{color:var(--stamp);}
+.more-wrap{text-align:center; margin-top:22px;}
+#ledger td.name{font-weight:700; white-space:nowrap;}
+#ledger td.name a{color:var(--ink); text-decoration:none; border-bottom:1px solid var(--line);}
+#ledger tr[hidden]{display:none;}
+.tip-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:14px;}
+.tip{background:var(--card); border:1px solid var(--line); border-left:3px solid var(--stamp); padding:16px 18px; font-size:14.5px; color:var(--ink-soft); line-height:1.75;}
+.tip b{display:block; color:var(--ink); font-size:15px; margin-bottom:6px;}
+.essay{max-width:760px; margin:0 auto; padding:0 28px;}
+.essay-head h2{font-family:'Noto Serif KR',serif; font-size:clamp(24px,4vw,32px); font-weight:800; margin-top:14px; border-top:3px solid var(--ink); padding-top:16px; margin-bottom:18px;}
+.essay p{font-size:16px; color:var(--ink); line-height:1.9; margin-bottom:16px;}
+.essay h3{font-size:18.5px; font-weight:700; margin:30px 0 10px;}
+.tool-strip{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px;}
+.tool-strip a{display:block; background:var(--ink); color:var(--paper); text-decoration:none; padding:18px 18px 20px; border-radius:4px;}
+.tool-strip a small{display:block; font-family:'IBM Plex Mono',monospace; font-size:10.5px; letter-spacing:.1em; color:var(--gold); margin-bottom:6px;}
+.tool-strip a b{font-size:16px;}
+.tool-strip a span{display:block; font-size:13px; opacity:.8; margin-top:4px; line-height:1.6;}
+.tool-strip a:hover{background:var(--stamp);}
+.home-faq{max-width:760px;}
+.home-faq .faq-item p{color:var(--ink-soft); font-size:15.5px; line-height:1.8;}
+.notice{background:var(--card); border:1px dashed var(--line); padding:12px 16px; font-size:14px; color:var(--ink-soft); margin-top:16px; border-radius:3px;}
+.notice a{color:var(--stamp);}
+@media (max-width:560px){.hero{padding:40px 18px 24px;} .sec,.essay{padding:0 18px;} .catalog-stamp{text-align:left;} .match-panel{padding:20px 18px;} .hero-sub{flex-direction:column; align-items:flex-start;}}
+</style>
 </head>
 <body>
-
-  <nav class="sitenav mono">
-    <div class="sitenav-inner">
-      <a href="/" class="brand">논문 사이트 카탈로그</a>
-      <div class="sitenav-links">
-        <a href="/">홈</a>
-        <a href="about.html">사이트 소개</a>
-        <a href="privacy.html">개인정보처리방침</a>
-      </div>
-    </div>
-  </nav>
-
-  <div class="hero">
-    <div class="drawer-tab mono"><span class="dot"></span>CATALOG · DRAWER 03</div>
-    <h1 class="hero-title serif">논문 사이트<br><span>색인 카탈로그</span></h1>
-    <div class="hero-sub">
-      <p>국내·해외 학술 데이터베이스를 무료/유료, 분야별로 정리한 색인입니다. 아래에서 전공을 고르면 우선순위대로 추천해드리고, 원하는 조건으로 직접 필터링도 가능합니다.</p>
-      <div class="catalog-stamp mono">
-        수록 항목 <b>14</b>건<br>
-        분류 기준 <b>지역 · 비용 · 분야</b><br>
-        최종 정리 <b>2026</b>
-      </div>
+<a class="skip" href="#main">본문 바로가기</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<nav class="sitenav mono" aria-label="주 메뉴">
+  <div class="sitenav-inner">
+    <a href="/" class="brand">논문 사이트 카탈로그</a>
+    <div class="sitenav-links"><a href="/" aria-current="page">홈</a><a href="/fields/">전공별</a><a href="/articles/">실전 가이드</a><a href="/glossary.html">용어 사전</a><a href="/tools/citation.html">인용 생성기</a><a href="/about.html">사이트 소개</a></div>
+    <div class="nav-tools">
+      <form class="nav-search" action="/search.html" role="search"><label class="sr" for="navq">사이트 검색</label><input id="navq" name="q" type="search" placeholder="사이트·가이드 검색"><button type="submit" aria-label="검색">⌕</button></form>
+      <button class="theme-btn" id="themeBtn" type="button" aria-label="다크모드 전환"><span class="t-light">☾</span><span class="t-dark">☀</span></button>
     </div>
   </div>
-
-  <div class="match-panel" id="matchPanel">
-    <div class="match-head">
-      <div class="drawer-tab mono"><span class="dot"></span>QUICK MATCH</div>
-      <h2 class="serif">내 전공엔 어떤 사이트가 맞을까?</h2>
-      <p class="match-desc">전공을 고르면, 그 분야에서 가장 먼저 확인하면 좋은 사이트 순서대로 알려드립니다.</p>
-    </div>
-    <div class="major-grid mono" id="majorGrid">
-      <button class="major-btn" data-major="psych">심리학</button>
-      <button class="major-btn" data-major="medical">의학·간호·보건</button>
-      <button class="major-btn" data-major="eng">공학·컴퓨터</button>
-      <button class="major-btn" data-major="phys">물리·수학</button>
-      <button class="major-btn" data-major="humanities">인문학</button>
-      <button class="major-btn" data-major="social">사회과학</button>
-      <button class="major-btn" data-major="business">경영·경제</button>
-      <button class="major-btn" data-major="edu">교육학</button>
-      <button class="major-btn" data-major="bio">생명·자연과학</button>
-    </div>
-    <div class="match-result" id="matchResult"></div>
+</nav>
+<main id="main">
+<section class="hero">
+  <div class="drawer-tab mono"><span class="dot"></span>CATALOG · DRAWER 03</div>
+  <h1 class="hero-title serif">논문 사이트<br><span>색인 카탈로그</span></h1>
+  <div class="hero-sub">
+    <p>국내·해외 학술 데이터베이스를 무료/유료, 분야별로 정리한 색인입니다. 전공이나 상황을 고르면 먼저 볼 사이트를 순서대로 알려 드립니다.</p>
+    <div class="catalog-stamp mono">수록 항목 <b>31</b>건<br>분류 기준 <b>지역 · 비용 · 분야</b><br>최종 정리 <b>2026-12-19</b></div>
   </div>
+  <div class="hero-cta"><a class="btn" href="#matchPanel" data-open="major">내 전공 고르기</a><a class="btn ghost" href="#matchPanel" data-open="sit">상황으로 고르기</a><a class="btn ghost" href="#catalog">전체 카탈로그</a></div>
+</section>
 
-  <div class="filters mono" id="filters">
-    <button class="filter-btn active" data-filter="all">전체</button>
-    <button class="filter-btn" data-filter="kr-free">국내 · 무료</button>
-    <button class="filter-btn" data-filter="kr-paid">국내 · 구독형</button>
-    <button class="filter-btn" data-filter="global-free">해외 · 무료</button>
-    <button class="filter-btn" data-filter="global-paid">해외 · 구독형</button>
-    <button class="filter-btn" data-filter="special">분야 특화</button>
+<div class="sec">
+<section class="match-panel" id="matchPanel" aria-labelledby="matchTitle">
+  <div class="drawer-tab mono"><span class="dot"></span>QUICK MATCH</div>
+  <h2 id="matchTitle">내 전공엔 어떤 사이트가 맞을까?</h2>
+  <p class="match-desc">전공 또는 지금 상황을 고르면, 가장 먼저 확인하면 좋은 사이트를 순서대로 알려 드립니다.</p>
+  <div class="tabs" role="tablist"><button class="tab" role="tab" id="tabMajor" aria-selected="true" aria-controls="paneMajor">전공으로</button><button class="tab" role="tab" id="tabSit" aria-selected="false" aria-controls="paneSit">상황으로</button></div>
+  <div id="paneMajor" role="tabpanel" aria-labelledby="tabMajor"><div class="choice-grid" id="majorGrid"><button class="chip" type="button" data-major="psych" aria-pressed="false">심리학</button><button class="chip" type="button" data-major="medical" aria-pressed="false">의학·간호·보건</button><button class="chip" type="button" data-major="eng" aria-pressed="false">공학·컴퓨터</button><button class="chip" type="button" data-major="phys" aria-pressed="false">물리·수학</button><button class="chip" type="button" data-major="humanities" aria-pressed="false">인문학</button><button class="chip" type="button" data-major="social" aria-pressed="false">사회과학</button><button class="chip" type="button" data-major="business" aria-pressed="false">경영·경제</button><button class="chip" type="button" data-major="edu" aria-pressed="false">교육학</button><button class="chip" type="button" data-major="bio" aria-pressed="false">생명·자연과학</button></div></div>
+  <div id="paneSit" role="tabpanel" aria-labelledby="tabSit" hidden><div class="choice-grid" id="sitGrid"><button class="chip" type="button" data-sit="undergrad" aria-pressed="false">학부 과제</button><button class="chip" type="button" data-sit="thesis" aria-pressed="false">졸업논문</button><button class="chip" type="button" data-sit="grad" aria-pressed="false">대학원 연구</button><button class="chip" type="button" data-sit="work" aria-pressed="false">실무 조사</button><button class="chip" type="button" data-sit="paywall" aria-pressed="false">원문이 막혔을 때</button></div></div>
+  <div class="match-result" id="matchResult" aria-live="polite"></div>
+</section>
+
+<div class="sec-head"><h2>처음 오셨다면, 논문 찾기는 세 단계</h2><span>EDITOR'S NOTE</span></div>
+<div class="editor">
+  <div>
+    <p>논문을 처음 찾는 분들이 가장 많이 묻는 것은 "어느 사이트가 제일 좋으냐"입니다. 답은 하나가 아닙니다. RISS는 학위논문에, DBpia와 KISS는 국내 학술지 원문에, PubMed는 의학에, arXiv는 최신 AI·물리 연구에 강합니다. 사이트마다 계약한 학술지와 다루는 분야가 다르기 때문에, 목적에 맞는 곳을 순서대로 쓰는 것이 시간을 가장 아끼는 방법입니다.</p>
+    <p>이 카탈로그는 그 순서를 정리한 곳입니다. 사이트마다 무료로 볼 수 있는 범위, 회원가입과 학교 구독이 필요한지, 실제 검색 예시와 자주 하는 실수를 상세 가이드로 따로 정리했습니다. 이용 조건은 자주 바뀌기 때문에 모든 가이드에 정보 확인일을 적고, 바뀐 내용을 알게 되면 고칩니다. 최근에는 네이버 학술정보 종료(2025년 9월), JSTOR 무료 열람 한도(30일 10편), ACM 오픈액세스 전환(2026년 1월)을 반영했습니다.</p>
   </div>
+  <ol class="steps3">
+    <li><b>넓게 훑기</b>RISS 학위논문, Google Scholar로 주제의 흐름과 핵심 연구를 파악합니다.</li>
+    <li><b>원문 모으기</b>학교 도서관을 거쳐 DBpia·KISS·전공 DB에서 원문을 받습니다. 막히면 <a href="/articles/free-access-methods.html">무료로 보는 5가지 방법</a>.</li>
+    <li><b>검증하고 정리하기</b>KCI로 등재지를 확인하고, <a href="/tools/citation.html">인용 생성기</a>와 <a href="/checklist.html">체크리스트</a>로 마무리합니다.</li>
+  </ol>
+</div>
 
-  <div class="grid" id="grid">
-    <div class="card" data-cat="kr-free">
-      <div class="card-code mono">KR·FREE-01</div>
-      <div class="card-name"><a class="card-link" href="https://www.riss.kr" target="_blank" rel="noopener">RISS <span class="link-arrow">↗</span></a></div>
-      <div class="card-tags">
-        <span class="tag region">국내</span>
-        <span class="tag free">무료</span>
-        <span class="tag region">전분야</span>
-      </div>
-      <div class="card-body">
-        <div class="field"><b>개요</b>한국교육학술정보원(KERIS) 운영. 국내 학위논문·학술지 논문 원문을 대학 계정 없이도 다수 무료 열람.</div>
-        <div class="field"><b>이용 팁</b>학위논문 검색 시 &#x27;원문보기&#x27; 필터를 걸면 바로 다운로드 가능한 논문만 볼 수 있음.</div>
-        <div class="pm-row">
-          <div class="plus"><b>+ 장점</b>국내 학위논문 최다 보유</div>
-          <div class="minus"><b>− 단점</b>해외 자료는 거의 없음</div>
-        </div>
-        <a class="guide-link mono" href="guides/riss.html">상세 가이드 읽기 →</a>
-      </div>
-    </div>
-    <div class="card" data-cat="kr-free">
-      <div class="card-code mono">KR·FREE-02</div>
-      <div class="card-name"><a class="card-link" href="https://scienceon.kisti.re.kr" target="_blank" rel="noopener">ScienceON <span class="link-arrow">↗</span></a></div>
-      <div class="card-tags">
-        <span class="tag region">국내</span>
-        <span class="tag free">무료</span>
-        <span class="tag region">이공계</span>
-      </div>
-      <div class="card-body">
-        <div class="field"><b>개요</b>KISTI 운영. 논문뿐 아니라 특허, 연구보고서, 동향 자료까지 통합 검색되는 이공계 중심 플랫폼.</div>
-        <div class="field"><b>이용 팁</b>논문-특허 연계 검색이 강점이라 이공계 산업 동향 파악에 유용.</div>
-        <div class="pm-row">
-          <div class="plus"><b>+ 장점</b>논문+특허 통합 검색</div>
-          <div class="minus"><b>− 단점</b>인문·사회 자료는 상대적으로 적음</div>
-        </div>
-        <a class="guide-link mono" href="guides/scienceon.html">상세 가이드 읽기 →</a>
-      </div>
-    </div>
-    <div class="card" data-cat="kr-free">
-      <div class="card-code mono">KR·FREE-03</div>
-      <div class="card-name"><a class="card-link" href="https://dl.nanet.go.kr" target="_blank" rel="noopener">국회전자도서관 <span class="link-arrow">↗</span></a></div>
-      <div class="card-tags">
-        <span class="tag region">국내</span>
-        <span class="tag free">무료</span>
-        <span class="tag region">전분야</span>
-      </div>
-      <div class="card-body">
-        <div class="field"><b>개요</b>국회도서관이 제공하는 학술 데이터베이스. 국내 학술지, 학위논문, 세미나 자료를 폭넓게 무료 제공.</div>
-        <div class="field"><b>이용 팁</b>타 사이트에 없는 오래된 학위논문이나 정책 자료를 찾을 때 보완적으로 활용.</div>
-        <div class="pm-row">
-          <div class="plus"><b>+ 장점</b>오래된 자료·정책 문헌 강함</div>
-          <div class="minus"><b>− 단점</b>검색 UI가 다소 불편</div>
-        </div>
-        <a class="guide-link mono" href="guides/assembly-library.html">상세 가이드 읽기 →</a>
-      </div>
-    </div>
-    <div class="card" data-cat="kr-free">
-      <div class="card-code mono">KR·FREE-04</div>
-      <div class="card-name"><a class="card-link" href="https://academic.naver.com" target="_blank" rel="noopener">네이버 학술정보 <span class="link-arrow">↗</span></a></div>
-      <div class="card-tags">
-        <span class="tag region">국내</span>
-        <span class="tag free">무료</span>
-        <span class="tag region">전분야</span>
-      </div>
-      <div class="card-body">
-        <div class="field"><b>개요</b>네이버가 운영하는 학술 검색. RISS·DBpia 등 여러 DB의 서지정보를 한 번에 모아 보여줌.</div>
-        <div class="field"><b>이용 팁</b>본문은 못 봐도 어느 사이트에 원문이 있는지 빠르게 파악하는 &#x27;검색 관문&#x27;으로 활용 가능.</div>
-        <div class="pm-row">
-          <div class="plus"><b>+ 장점</b>여러 DB 결과를 한 번에 탐색</div>
-          <div class="minus"><b>− 단점</b>원문은 결국 원 출처에서 열람해야 함</div>
-        </div>
-        <a class="guide-link mono" href="guides/naver-academic.html">상세 가이드 읽기 →</a>
-      </div>
-    </div>
-    <div class="card" data-cat="kr-paid">
-      <div class="card-code mono">KR·PAID-01</div>
-      <div class="card-name"><a class="card-link" href="https://www.dbpia.co.kr" target="_blank" rel="noopener">DBpia <span class="link-arrow">↗</span></a></div>
-      <div class="card-tags">
-        <span class="tag region">국내</span>
-        <span class="tag paid">구독형</span>
-        <span class="tag region">인문·사회</span>
-      </div>
-      <div class="card-body">
-        <div class="field"><b>개요</b>국내 최대 규모 학술 콘텐츠 플랫폼 중 하나. 대학 기관 구독이 있으면 원문 무료, 개인 결제도 가능.</div>
-        <div class="field"><b>이용 팁</b>소속 대학 도서관 사이트를 거쳐 접속하면 대부분 무료로 원문 열람 가능.</div>
-        <div class="pm-row">
-          <div class="plus"><b>+ 장점</b>인문·사회 학술지 수록 풍부</div>
-          <div class="minus"><b>− 단점</b>개인 결제 시 건당 비용 발생</div>
-        </div>
-        <a class="guide-link mono" href="guides/dbpia.html">상세 가이드 읽기 →</a>
-      </div>
-    </div>
-    <div class="card" data-cat="kr-paid">
-      <div class="card-code mono">KR·PAID-02</div>
-      <div class="card-name"><a class="card-link" href="https://kiss.kstudy.com" target="_blank" rel="noopener">KISS (한국학술정보) <span class="link-arrow">↗</span></a></div>
-      <div class="card-tags">
-        <span class="tag region">국내</span>
-        <span class="tag paid">구독형</span>
-        <span class="tag region">전분야</span>
-      </div>
-      <div class="card-body">
-        <div class="field"><b>개요</b>DBpia와 함께 국내 양대 학술 DB로 꼽힘. 대학·기관 구독 기반, 개인 단건 구매도 지원.</div>
-        <div class="field"><b>이용 팁</b>DBpia에 없는 학술지가 KISS에 있는 경우가 있어 교차 검색 추천.</div>
-        <div class="pm-row">
-          <div class="plus"><b>+ 장점</b>DBpia 보완용으로 유용</div>
-          <div class="minus"><b>− 단점</b>UI가 비교적 예전 스타일</div>
-        </div>
-        <a class="guide-link mono" href="guides/kiss.html">상세 가이드 읽기 →</a>
-      </div>
-    </div>
-    <div class="card" data-cat="global-free">
-      <div class="card-code mono">GL·FREE-01</div>
-      <div class="card-name"><a class="card-link" href="https://scholar.google.com" target="_blank" rel="noopener">Google Scholar <span class="link-arrow">↗</span></a></div>
-      <div class="card-tags">
-        <span class="tag region">해외</span>
-        <span class="tag free">무료</span>
-        <span class="tag region">전분야</span>
-      </div>
-      <div class="card-body">
-        <div class="field"><b>개요</b>가장 널리 쓰이는 학술 검색 엔진. 피인용 수, 관련 문헌, 무료 PDF 링크까지 한 화면에서 확인.</div>
-        <div class="field"><b>이용 팁</b>검색 결과 옆 &#x27;PDF&#x27; 링크가 뜨면 저자가 공개한 무료 버전인 경우가 많음.</div>
-        <div class="pm-row">
-          <div class="plus"><b>+ 장점</b>압도적인 커버리지, 인용 추적</div>
-          <div class="minus"><b>− 단점</b>품질 필터링 없이 모든 자료가 섞여 나옴</div>
-        </div>
-        <a class="guide-link mono" href="guides/google-scholar.html">상세 가이드 읽기 →</a>
-      </div>
-    </div>
-    <div class="card" data-cat="global-free">
-      <div class="card-code mono">GL·FREE-02</div>
-      <div class="card-name"><a class="card-link" href="https://pubmed.ncbi.nlm.nih.gov" target="_blank" rel="noopener">PubMed <span class="link-arrow">↗</span></a></div>
-      <div class="card-tags">
-        <span class="tag region">해외</span>
-        <span class="tag free">무료</span>
-        <span class="tag region">의학·생명과학</span>
-      </div>
-      <div class="card-body">
-        <div class="field"><b>개요</b>미국 국립의학도서관(NLM) 운영. 의학·생명과학 분야 논문 초록을 방대하게 무료 제공.</div>
-        <div class="field"><b>이용 팁</b>본문은 유료인 경우가 많지만 &#x27;Free full text&#x27; 필터를 걸면 원문 무료 논문만 추릴 수 있음.</div>
-        <div class="pm-row">
-          <div class="plus"><b>+ 장점</b>의생명 분야 표준 DB</div>
-          <div class="minus"><b>− 단점</b>타 분야 자료는 다루지 않음</div>
-        </div>
-        <a class="guide-link mono" href="guides/pubmed.html">상세 가이드 읽기 →</a>
-      </div>
-    </div>
-    <div class="card" data-cat="global-free">
-      <div class="card-code mono">GL·FREE-03</div>
-      <div class="card-name"><a class="card-link" href="https://arxiv.org" target="_blank" rel="noopener">arXiv <span class="link-arrow">↗</span></a></div>
-      <div class="card-tags">
-        <span class="tag region">해외</span>
-        <span class="tag free">무료</span>
-        <span class="tag region">물리·수학·컴퓨터</span>
-      </div>
-      <div class="card-body">
-        <div class="field"><b>개요</b>코넬대 운영 프리프린트 서버. 정식 출판 전 논문을 연구자가 직접 올리는 개방형 아카이브.</div>
-        <div class="field"><b>이용 팁</b>최신 AI·물리학 연구 동향을 학술지 게재보다 몇 달 먼저 확인할 수 있음.</div>
-        <div class="pm-row">
-          <div class="plus"><b>+ 장점</b>최신 연구를 가장 빠르게 확인</div>
-          <div class="minus"><b>− 단점</b>동료 심사(peer review) 전 자료라 검증 필요</div>
-        </div>
-        <a class="guide-link mono" href="guides/arxiv.html">상세 가이드 읽기 →</a>
-      </div>
-    </div>
-    <div class="card" data-cat="global-free">
-      <div class="card-code mono">GL·FREE-04</div>
-      <div class="card-name"><a class="card-link" href="https://www.semanticscholar.org" target="_blank" rel="noopener">Semantic Scholar <span class="link-arrow">↗</span></a></div>
-      <div class="card-tags">
-        <span class="tag region">해외</span>
-        <span class="tag free">무료</span>
-        <span class="tag region">전분야</span>
-      </div>
-      <div class="card-body">
-        <div class="field"><b>개요</b>AI 기반 학술 검색 엔진. 논문 간 인용 관계를 시각화하고 핵심 요약을 자동 제공.</div>
-        <div class="field"><b>이용 팁</b>&#x27;Highly Influential Citations&#x27; 지표로 실제로 많이 참고된 논문만 빠르게 골라낼 수 있음.</div>
-        <div class="pm-row">
-          <div class="plus"><b>+ 장점</b>AI 요약·인용 관계 시각화</div>
-          <div class="minus"><b>− 단점</b>일부 분야는 커버리지가 얇음</div>
-        </div>
-        <a class="guide-link mono" href="guides/semantic-scholar.html">상세 가이드 읽기 →</a>
-      </div>
-    </div>
-    <div class="card" data-cat="global-free">
-      <div class="card-code mono">GL·FREE-05</div>
-      <div class="card-name"><a class="card-link" href="https://doaj.org" target="_blank" rel="noopener">DOAJ <span class="link-arrow">↗</span></a></div>
-      <div class="card-tags">
-        <span class="tag region">해외</span>
-        <span class="tag free">무료</span>
-        <span class="tag region">전분야</span>
-      </div>
-      <div class="card-body">
-        <div class="field"><b>개요</b>오픈 액세스 학술지만 모아놓은 디렉토리. 등재된 모든 논문 원문을 무료로 열람 가능.</div>
-        <div class="field"><b>이용 팁</b>오픈 액세스 학술지인지 아닌지 헷갈릴 때 등재 여부를 확인하는 용도로 활용 가능.</div>
-        <div class="pm-row">
-          <div class="plus"><b>+ 장점</b>전부 무료·합법 오픈 액세스</div>
-          <div class="minus"><b>− 단점</b>일부 최신·인기 학술지는 미등재</div>
-        </div>
-        <a class="guide-link mono" href="guides/doaj.html">상세 가이드 읽기 →</a>
-      </div>
-    </div>
-    <div class="card" data-cat="global-paid">
-      <div class="card-code mono">GL·PAID-01</div>
-      <div class="card-name"><a class="card-link" href="https://www.webofscience.com" target="_blank" rel="noopener">Web of Science <span class="link-arrow">↗</span></a></div>
-      <div class="card-tags">
-        <span class="tag region">해외</span>
-        <span class="tag paid">구독형</span>
-        <span class="tag region">전분야</span>
-      </div>
-      <div class="card-body">
-        <div class="field"><b>개요</b>클래리베이트 운영. 학술지 영향력 지수(IF) 산정 기준으로도 쓰이는 권위 있는 인용 색인 DB.</div>
-        <div class="field"><b>이용 팁</b>학교 도서관 구독이 있다면 인용 분석 기능으로 특정 주제의 핵심 논문을 빠르게 추릴 수 있음.</div>
-        <div class="pm-row">
-          <div class="plus"><b>+ 장점</b>공신력 높은 인용 지표 제공</div>
-          <div class="minus"><b>− 단점</b>개인 구독은 비용 부담 큼</div>
-        </div>
-        <a class="guide-link mono" href="guides/web-of-science.html">상세 가이드 읽기 →</a>
-      </div>
-    </div>
-    <div class="card" data-cat="global-paid">
-      <div class="card-code mono">GL·PAID-02</div>
-      <div class="card-name"><a class="card-link" href="https://www.jstor.org" target="_blank" rel="noopener">JSTOR <span class="link-arrow">↗</span></a></div>
-      <div class="card-tags">
-        <span class="tag region">해외</span>
-        <span class="tag paid">구독형</span>
-        <span class="tag region">인문·사회</span>
-      </div>
-      <div class="card-body">
-        <div class="field"><b>개요</b>인문·사회과학 분야의 오래된 학술지 아카이브까지 폭넓게 보유한 디지털 라이브러리.</div>
-        <div class="field"><b>이용 팁</b>무료 계정으로도 월 일정 개수까지는 열람 가능한 &#x27;Register &amp; Read&#x27; 제도가 있음.</div>
-        <div class="pm-row">
-          <div class="plus"><b>+ 장점</b>고전·희귀 학술지 아카이브 풍부</div>
-          <div class="minus"><b>− 단점</b>최신 호는 엠바고로 제한되는 경우 있음</div>
-        </div>
-        <a class="guide-link mono" href="guides/jstor.html">상세 가이드 읽기 →</a>
-      </div>
-    </div>
-    <div class="card" data-cat="special">
-      <div class="card-code mono">SP-01</div>
-      <div class="card-name"><a class="card-link" href="https://www.apa.org/pubs/databases/psycinfo" target="_blank" rel="noopener">PsycINFO <span class="link-arrow">↗</span></a></div>
-      <div class="card-tags">
-        <span class="tag region">해외</span>
-        <span class="tag paid">구독형</span>
-        <span class="tag region">심리학</span>
-      </div>
-      <div class="card-body">
-        <div class="field"><b>개요</b>미국심리학회(APA) 운영. 심리학·행동과학 분야 논문을 가장 세밀하게 분류해 검색할 수 있는 전문 DB.</div>
-        <div class="field"><b>이용 팁</b>주제어(Subject Heading) 검색을 활용하면 같은 개념의 다른 표현까지 놓치지 않고 찾을 수 있음.</div>
-        <div class="pm-row">
-          <div class="plus"><b>+ 장점</b>심리학 분야 색인 정교함 최고 수준</div>
-          <div class="minus"><b>− 단점</b>기관 구독 없이는 접근 어려움</div>
-        </div>
-        <a class="guide-link mono" href="guides/psycinfo.html">상세 가이드 읽기 →</a>
-      </div>
-    </div>
-  </div>
+<div class="sec-head" id="catalog"><h2>사이트 색인 31곳</h2><span>INDEX CARDS</span></div>
+<div class="filters" id="filters" role="group" aria-label="분류 필터"><button class="chip" type="button" data-filter="all" aria-pressed="true">전체 <span class="cnt">31</span></button><button class="chip" type="button" data-filter="kr-free" aria-pressed="false">국내 · 무료 <span class="cnt">9</span></button><button class="chip" type="button" data-filter="kr-paid" aria-pressed="false">국내 · 구독형 <span class="cnt">2</span></button><button class="chip" type="button" data-filter="global-free" aria-pressed="false">해외 · 무료 <span class="cnt">13</span></button><button class="chip" type="button" data-filter="global-paid" aria-pressed="false">해외 · 구독형 <span class="cnt">7</span></button><button class="chip" type="button" data-filter="special" aria-pressed="false">분야 특화 <span class="cnt">7</span></button></div>
+<p class="result-count" id="resultCount" aria-live="polite">31곳 중 31곳 표시</p>
+<div class="grid" id="grid"><article class="card" data-cat="kr-free" data-special="0" style="--cat:var(--c-kr-free)">
+  <div class="card-code mono">KR·FREE-01</div>
+  <h3 class="card-name"><a class="card-link" href="https://www.riss.kr" target="_blank" rel="noopener">RISS <span class="link-arrow" aria-hidden="true">↗</span><span class="sr">(새 창)</span></a></h3>
+  <div class="card-tags"><span class="tag region">국내</span><span class="tag free">무료</span><span class="tag region">전분야</span></div>
+  <p class="card-desc">한국교육학술정보원(KERIS) 운영. 국내 학위논문·학술지 논문 원문을 대학 계정 없이도 다수 무료 열람.</p>
+  <details class="card-more"><summary>이용 팁·장단점</summary>
+    <p><b>이용 팁</b>학위논문 검색 시 &#x27;원문보기&#x27; 필터를 걸면 바로 다운로드 가능한 논문만 볼 수 있음.</p>
+    <div class="pm-row"><div class="plus"><b>+ 장점</b>국내 학위논문 최다 보유</div><div class="minus"><b>− 단점</b>해외 자료는 거의 없음</div></div>
+  </details>
+  <a class="guide-link mono" href="/guides/riss.html">상세 가이드 읽기 →</a>
+</article><article class="card" data-cat="kr-free" data-special="0" style="--cat:var(--c-kr-free)">
+  <div class="card-code mono">KR·FREE-02</div>
+  <h3 class="card-name"><a class="card-link" href="https://www.kci.go.kr" target="_blank" rel="noopener">KCI <span class="link-arrow" aria-hidden="true">↗</span><span class="sr">(새 창)</span></a></h3>
+  <div class="card-tags"><span class="tag region">국내</span><span class="tag free">무료</span><span class="tag region">전분야</span></div>
+  <p class="card-desc">한국연구재단이 운영하는 국내 학술지 인용 색인. 등재(후보)지 여부와 피인용 지수를 확인하고 일부 원문을 무료로 받을 수 있음.</p>
+  <details class="card-more"><summary>이용 팁·장단점</summary>
+    <p><b>이용 팁</b>논문을 인용하기 전 학술지 이름으로 검색해 KCI 등재지인지 먼저 확인하면 신뢰도를 가늠하기 쉬움.</p>
+    <div class="pm-row"><div class="plus"><b>+ 장점</b>등재지 확인·인용 지표 공식 출처</div><div class="minus"><b>− 단점</b>원문 제공 여부가 학회마다 다름</div></div>
+  </details>
+  <a class="guide-link mono" href="/guides/kci.html">상세 가이드 읽기 →</a>
+</article><article class="card" data-cat="kr-free" data-special="0" style="--cat:var(--c-kr-free)">
+  <div class="card-code mono">KR·FREE-03</div>
+  <h3 class="card-name"><a class="card-link" href="https://scienceon.kisti.re.kr" target="_blank" rel="noopener">ScienceON <span class="link-arrow" aria-hidden="true">↗</span><span class="sr">(새 창)</span></a></h3>
+  <div class="card-tags"><span class="tag region">국내</span><span class="tag free">무료</span><span class="tag region">이공계</span></div>
+  <p class="card-desc">KISTI 운영. 논문뿐 아니라 특허, 연구보고서, 동향 자료까지 통합 검색되는 이공계 중심 플랫폼.</p>
+  <details class="card-more"><summary>이용 팁·장단점</summary>
+    <p><b>이용 팁</b>논문-특허 연계 검색이 강점이라 이공계 산업 동향 파악에 유용.</p>
+    <div class="pm-row"><div class="plus"><b>+ 장점</b>논문+특허 통합 검색</div><div class="minus"><b>− 단점</b>인문·사회 자료는 상대적으로 적음</div></div>
+  </details>
+  <a class="guide-link mono" href="/guides/scienceon.html">상세 가이드 읽기 →</a>
+</article><article class="card" data-cat="kr-free" data-special="0" style="--cat:var(--c-kr-free)">
+  <div class="card-code mono">KR·FREE-04</div>
+  <h3 class="card-name"><a class="card-link" href="https://koreascience.kr" target="_blank" rel="noopener">KoreaScience <span class="link-arrow" aria-hidden="true">↗</span><span class="sr">(새 창)</span></a></h3>
+  <div class="card-tags"><span class="tag region">국내</span><span class="tag free">무료</span><span class="tag region">이공계</span></div>
+  <p class="card-desc">KISTI가 운영하는 국내 과학기술 학술지 원문 서비스. 수록 논문을 가입 없이 무료로 열람.</p>
+  <details class="card-more"><summary>이용 팁·장단점</summary>
+    <p><b>이용 팁</b>DBpia·KISS 구독이 없을 때 이공계 국내 학회지 원문을 무료로 찾는 우회로로 좋음.</p>
+    <div class="pm-row"><div class="plus"><b>+ 장점</b>가입 없이 무료 원문</div><div class="minus"><b>− 단점</b>이공계 외 분야는 적음</div></div>
+  </details>
+  <a class="guide-link mono" href="/guides/koreascience.html">상세 가이드 읽기 →</a>
+</article><article class="card" data-cat="kr-free" data-special="0" style="--cat:var(--c-kr-free)">
+  <div class="card-code mono">KR·FREE-05</div>
+  <h3 class="card-name"><a class="card-link" href="https://www.accesson.kr" target="_blank" rel="noopener">AccessON <span class="link-arrow" aria-hidden="true">↗</span><span class="sr">(새 창)</span></a></h3>
+  <div class="card-tags"><span class="tag region">국내</span><span class="tag free">무료</span><span class="tag region">전분야</span></div>
+  <p class="card-desc">KISTI가 운영하는 국가 오픈액세스 플랫폼. 국내외 무료 공개 학술 논문을 모아 검색.</p>
+  <details class="card-more"><summary>이용 팁·장단점</summary>
+    <p><b>이용 팁</b>무료로 볼 수 있는 논문만 찾고 싶을 때 처음부터 여기서 검색하면 유료 장벽에 덜 막힘.</p>
+    <div class="pm-row"><div class="plus"><b>+ 장점</b>합법적인 무료 원문만 모음</div><div class="minus"><b>− 단점</b>구독형 학술지 논문은 없음</div></div>
+  </details>
+  <a class="guide-link mono" href="/guides/accesson.html">상세 가이드 읽기 →</a>
+</article><article class="card" data-cat="kr-free" data-special="0" style="--cat:var(--c-kr-free)">
+  <div class="card-code mono">KR·FREE-06</div>
+  <h3 class="card-name"><a class="card-link" href="https://dl.nanet.go.kr" target="_blank" rel="noopener">국회전자도서관 <span class="link-arrow" aria-hidden="true">↗</span><span class="sr">(새 창)</span></a></h3>
+  <div class="card-tags"><span class="tag region">국내</span><span class="tag free">무료</span><span class="tag region">전분야</span></div>
+  <p class="card-desc">국회도서관이 제공하는 학술 데이터베이스. 국내 학술지, 학위논문, 세미나 자료를 폭넓게 무료 제공.</p>
+  <details class="card-more"><summary>이용 팁·장단점</summary>
+    <p><b>이용 팁</b>타 사이트에 없는 오래된 학위논문이나 정책 자료를 찾을 때 보완적으로 활용.</p>
+    <div class="pm-row"><div class="plus"><b>+ 장점</b>오래된 자료·정책 문헌 강함</div><div class="minus"><b>− 단점</b>검색 UI가 다소 불편</div></div>
+  </details>
+  <a class="guide-link mono" href="/guides/assembly-library.html">상세 가이드 읽기 →</a>
+</article><article class="card" data-cat="kr-free" data-special="0" style="--cat:var(--c-kr-free)">
+  <div class="card-code mono">KR·FREE-07</div>
+  <h3 class="card-name"><a class="card-link" href="https://www.nl.go.kr" target="_blank" rel="noopener">국립중앙도서관 <span class="link-arrow" aria-hidden="true">↗</span><span class="sr">(새 창)</span></a></h3>
+  <div class="card-tags"><span class="tag region">국내</span><span class="tag free">무료</span><span class="tag region">전분야</span></div>
+  <p class="card-desc">국가 대표 도서관. 국내 학위논문·학술지·고문헌을 소장하고 디지털 원문 일부를 온라인 제공.</p>
+  <details class="card-more"><summary>이용 팁·장단점</summary>
+    <p><b>이용 팁</b>학위논문 원본 확인이나 오래된 단행본·고문헌이 필요할 때 마지막으로 확인하는 곳.</p>
+    <div class="pm-row"><div class="plus"><b>+ 장점</b>소장 범위가 가장 넓음</div><div class="minus"><b>− 단점</b>원문 상당수는 관내 열람</div></div>
+  </details>
+  <a class="guide-link mono" href="/guides/nl-korea.html">상세 가이드 읽기 →</a>
+</article><article class="card" data-cat="kr-free" data-special="1" style="--cat:var(--c-kr-free)">
+  <div class="card-code mono">KR·FREE-08</div>
+  <h3 class="card-name"><a class="card-link" href="https://koreamed.org" target="_blank" rel="noopener">KoreaMed <span class="link-arrow" aria-hidden="true">↗</span><span class="sr">(새 창)</span></a></h3>
+  <div class="card-tags"><span class="tag region">국내</span><span class="tag free">무료</span><span class="tag region">의학·보건</span></div>
+  <p class="card-desc">국내 의학 학술지 논문의 영문 초록 데이터베이스. 원문은 KoreaMed Synapse나 학회지 사이트로 연결.</p>
+  <details class="card-more"><summary>이용 팁·장단점</summary>
+    <p><b>이용 팁</b>PubMed에 없는 국내 의학 학술지 논문을 찾을 때 함께 검색.</p>
+    <div class="pm-row"><div class="plus"><b>+ 장점</b>국내 의학 학술지 집중 수록</div><div class="minus"><b>− 단점</b>원문은 외부 연결</div></div>
+  </details>
+  <a class="guide-link mono" href="/guides/koreamed.html">상세 가이드 읽기 →</a>
+</article><article class="card" data-cat="kr-free" data-special="1" style="--cat:var(--c-kr-free)">
+  <div class="card-code mono">KR·FREE-09</div>
+  <h3 class="card-name"><a class="card-link" href="https://kossda.snu.ac.kr" target="_blank" rel="noopener">KOSSDA <span class="link-arrow" aria-hidden="true">↗</span><span class="sr">(새 창)</span></a></h3>
+  <div class="card-tags"><span class="tag region">국내</span><span class="tag free">무료</span><span class="tag region">사회과학</span></div>
+  <p class="card-desc">국내 사회조사 원자료(데이터) 아카이브. 설문 원자료와 코드북을 내려받아 2차 분석에 활용.</p>
+  <details class="card-more"><summary>이용 팁·장단점</summary>
+    <p><b>이용 팁</b>직접 설문을 돌리기 어려운 학부·석사 연구라면 공개 원자료로 2차 분석 주제를 잡아볼 수 있음.</p>
+    <div class="pm-row"><div class="plus"><b>+ 장점</b>논문이 아닌 원자료를 제공</div><div class="minus"><b>− 단점</b>통계 분석 역량 필요</div></div>
+  </details>
+  <a class="guide-link mono" href="/guides/kossda.html">상세 가이드 읽기 →</a>
+</article><article class="card" data-cat="kr-paid" data-special="0" style="--cat:var(--c-kr-paid)" data-more="1">
+  <div class="card-code mono">KR·PAID-01</div>
+  <h3 class="card-name"><a class="card-link" href="https://www.dbpia.co.kr" target="_blank" rel="noopener">DBpia <span class="link-arrow" aria-hidden="true">↗</span><span class="sr">(새 창)</span></a></h3>
+  <div class="card-tags"><span class="tag region">국내</span><span class="tag paid">구독형</span><span class="tag region">인문·사회</span></div>
+  <p class="card-desc">국내 최대 규모 학술 콘텐츠 플랫폼 중 하나. 대학 기관 구독이 있으면 원문 무료, 개인 결제도 가능.</p>
+  <details class="card-more"><summary>이용 팁·장단점</summary>
+    <p><b>이용 팁</b>소속 대학 도서관 사이트를 거쳐 접속하면 대부분 무료로 원문 열람 가능.</p>
+    <div class="pm-row"><div class="plus"><b>+ 장점</b>인문·사회 학술지 수록 풍부</div><div class="minus"><b>− 단점</b>개인 결제 시 건당 비용 발생</div></div>
+  </details>
+  <a class="guide-link mono" href="/guides/dbpia.html">상세 가이드 읽기 →</a>
+</article><article class="card" data-cat="kr-paid" data-special="0" style="--cat:var(--c-kr-paid)" data-more="1">
+  <div class="card-code mono">KR·PAID-02</div>
+  <h3 class="card-name"><a class="card-link" href="https://kiss.kstudy.com" target="_blank" rel="noopener">KISS <span class="link-arrow" aria-hidden="true">↗</span><span class="sr">(새 창)</span></a></h3>
+  <div class="card-tags"><span class="tag region">국내</span><span class="tag paid">구독형</span><span class="tag region">전분야</span></div>
+  <p class="card-desc">DBpia와 함께 국내 양대 학술 DB로 꼽힘. 대학·기관 구독 기반, 개인 단건 구매도 지원.</p>
+  <details class="card-more"><summary>이용 팁·장단점</summary>
+    <p><b>이용 팁</b>DBpia에 없는 학술지가 KISS에 있는 경우가 있어 교차 검색 추천.</p>
+    <div class="pm-row"><div class="plus"><b>+ 장점</b>DBpia 보완용으로 유용</div><div class="minus"><b>− 단점</b>UI가 비교적 예전 스타일</div></div>
+  </details>
+  <a class="guide-link mono" href="/guides/kiss.html">상세 가이드 읽기 →</a>
+</article><article class="card" data-cat="global-free" data-special="0" style="--cat:var(--c-global-free)" data-more="1">
+  <div class="card-code mono">GL·FREE-01</div>
+  <h3 class="card-name"><a class="card-link" href="https://scholar.google.com" target="_blank" rel="noopener">Google Scholar <span class="link-arrow" aria-hidden="true">↗</span><span class="sr">(새 창)</span></a></h3>
+  <div class="card-tags"><span class="tag region">해외</span><span class="tag free">무료</span><span class="tag region">전분야</span></div>
+  <p class="card-desc">가장 널리 쓰이는 학술 검색 엔진. 피인용 수, 관련 문헌, 무료 PDF 링크까지 한 화면에서 확인.</p>
+  <details class="card-more"><summary>이용 팁·장단점</summary>
+    <p><b>이용 팁</b>검색 결과 옆 &#x27;PDF&#x27; 링크가 뜨면 저자가 공개한 무료 버전인 경우가 많음.</p>
+    <div class="pm-row"><div class="plus"><b>+ 장점</b>압도적인 커버리지, 인용 추적</div><div class="minus"><b>− 단점</b>품질 필터링 없이 모든 자료가 섞여 나옴</div></div>
+  </details>
+  <a class="guide-link mono" href="/guides/google-scholar.html">상세 가이드 읽기 →</a>
+</article><article class="card" data-cat="global-free" data-special="0" style="--cat:var(--c-global-free)" data-more="1">
+  <div class="card-code mono">GL·FREE-02</div>
+  <h3 class="card-name"><a class="card-link" href="https://www.semanticscholar.org" target="_blank" rel="noopener">Semantic Scholar <span class="link-arrow" aria-hidden="true">↗</span><span class="sr">(새 창)</span></a></h3>
+  <div class="card-tags"><span class="tag region">해외</span><span class="tag free">무료</span><span class="tag region">전분야</span></div>
+  <p class="card-desc">AI 기반 학술 검색 엔진. 논문 간 인용 관계를 시각화하고 핵심 요약을 자동 제공.</p>
+  <details class="card-more"><summary>이용 팁·장단점</summary>
+    <p><b>이용 팁</b>&#x27;Highly Influential Citations&#x27; 지표로 실제로 많이 참고된 논문만 빠르게 골라낼 수 있음.</p>
+    <div class="pm-row"><div class="plus"><b>+ 장점</b>AI 요약·인용 관계 시각화</div><div class="minus"><b>− 단점</b>일부 분야는 커버리지가 얇음</div></div>
+  </details>
+  <a class="guide-link mono" href="/guides/semantic-scholar.html">상세 가이드 읽기 →</a>
+</article><article class="card" data-cat="global-free" data-special="0" style="--cat:var(--c-global-free)" data-more="1">
+  <div class="card-code mono">GL·FREE-03</div>
+  <h3 class="card-name"><a class="card-link" href="https://pubmed.ncbi.nlm.nih.gov" target="_blank" rel="noopener">PubMed <span class="link-arrow" aria-hidden="true">↗</span><span class="sr">(새 창)</span></a></h3>
+  <div class="card-tags"><span class="tag region">해외</span><span class="tag free">무료</span><span class="tag region">의학·생명과학</span></div>
+  <p class="card-desc">미국 국립의학도서관(NLM) 운영. 의학·생명과학 분야 논문 초록을 방대하게 무료 제공.</p>
+  <details class="card-more"><summary>이용 팁·장단점</summary>
+    <p><b>이용 팁</b>본문은 유료인 경우가 많지만 &#x27;Free full text&#x27; 필터를 걸면 원문 무료 논문만 추릴 수 있음.</p>
+    <div class="pm-row"><div class="plus"><b>+ 장점</b>의생명 분야 표준 DB</div><div class="minus"><b>− 단점</b>타 분야 자료는 다루지 않음</div></div>
+  </details>
+  <a class="guide-link mono" href="/guides/pubmed.html">상세 가이드 읽기 →</a>
+</article><article class="card" data-cat="global-free" data-special="0" style="--cat:var(--c-global-free)" data-more="1">
+  <div class="card-code mono">GL·FREE-04</div>
+  <h3 class="card-name"><a class="card-link" href="https://europepmc.org" target="_blank" rel="noopener">Europe PMC <span class="link-arrow" aria-hidden="true">↗</span><span class="sr">(새 창)</span></a></h3>
+  <div class="card-tags"><span class="tag region">해외</span><span class="tag free">무료</span><span class="tag region">의학·생명과학</span></div>
+  <p class="card-desc">PubMed 자료에 무료 전문, 프리프린트, 연구비 정보를 더한 유럽의 생명과학 문헌 검색처.</p>
+  <details class="card-more"><summary>이용 팁·장단점</summary>
+    <p><b>이용 팁</b>본문 전체에서 단어를 찾는 전문 검색이 돼서, 초록에 없는 실험 기법이나 데이터 이름으로도 검색 가능.</p>
+    <div class="pm-row"><div class="plus"><b>+ 장점</b>전문 검색·프리프린트 포함</div><div class="minus"><b>− 단점</b>화면이 정보가 많아 처음엔 복잡</div></div>
+  </details>
+  <a class="guide-link mono" href="/guides/europe-pmc.html">상세 가이드 읽기 →</a>
+</article><article class="card" data-cat="global-free" data-special="0" style="--cat:var(--c-global-free)" data-more="1">
+  <div class="card-code mono">GL·FREE-05</div>
+  <h3 class="card-name"><a class="card-link" href="https://arxiv.org" target="_blank" rel="noopener">arXiv <span class="link-arrow" aria-hidden="true">↗</span><span class="sr">(새 창)</span></a></h3>
+  <div class="card-tags"><span class="tag region">해외</span><span class="tag free">무료</span><span class="tag region">물리·수학·컴퓨터</span></div>
+  <p class="card-desc">코넬대 운영 프리프린트 서버. 정식 출판 전 논문을 연구자가 직접 올리는 개방형 아카이브.</p>
+  <details class="card-more"><summary>이용 팁·장단점</summary>
+    <p><b>이용 팁</b>최신 AI·물리학 연구 동향을 학술지 게재보다 몇 달 먼저 확인할 수 있음.</p>
+    <div class="pm-row"><div class="plus"><b>+ 장점</b>최신 연구를 가장 빠르게 확인</div><div class="minus"><b>− 단점</b>동료 심사(peer review) 전 자료라 검증 필요</div></div>
+  </details>
+  <a class="guide-link mono" href="/guides/arxiv.html">상세 가이드 읽기 →</a>
+</article><article class="card" data-cat="global-free" data-special="0" style="--cat:var(--c-global-free)" data-more="1">
+  <div class="card-code mono">GL·FREE-06</div>
+  <h3 class="card-name"><a class="card-link" href="https://doaj.org" target="_blank" rel="noopener">DOAJ <span class="link-arrow" aria-hidden="true">↗</span><span class="sr">(새 창)</span></a></h3>
+  <div class="card-tags"><span class="tag region">해외</span><span class="tag free">무료</span><span class="tag region">전분야</span></div>
+  <p class="card-desc">오픈 액세스 학술지만 모아놓은 디렉토리. 등재된 모든 논문 원문을 무료로 열람 가능.</p>
+  <details class="card-more"><summary>이용 팁·장단점</summary>
+    <p><b>이용 팁</b>오픈 액세스 학술지인지 아닌지 헷갈릴 때 등재 여부를 확인하는 용도로 활용 가능.</p>
+    <div class="pm-row"><div class="plus"><b>+ 장점</b>전부 무료·합법 오픈 액세스</div><div class="minus"><b>− 단점</b>일부 최신·인기 학술지는 미등재</div></div>
+  </details>
+  <a class="guide-link mono" href="/guides/doaj.html">상세 가이드 읽기 →</a>
+</article><article class="card" data-cat="global-free" data-special="0" style="--cat:var(--c-global-free)" data-more="1">
+  <div class="card-code mono">GL·FREE-07</div>
+  <h3 class="card-name"><a class="card-link" href="https://core.ac.uk" target="_blank" rel="noopener">CORE <span class="link-arrow" aria-hidden="true">↗</span><span class="sr">(새 창)</span></a></h3>
+  <div class="card-tags"><span class="tag region">해외</span><span class="tag free">무료</span><span class="tag region">전분야</span></div>
+  <p class="card-desc">세계 각국 대학·기관 리포지터리의 오픈액세스 논문 전문을 모은 검색 엔진.</p>
+  <details class="card-more"><summary>이용 팁·장단점</summary>
+    <p><b>이용 팁</b>유료 학술지에 실린 논문도 저자가 소속 대학 리포지터리에 올린 원고가 CORE에 잡히는 경우가 많음.</p>
+    <div class="pm-row"><div class="plus"><b>+ 장점</b>합법 무료 원문 대량 수집</div><div class="minus"><b>− 단점</b>메타데이터 품질이 들쭉날쭉</div></div>
+  </details>
+  <a class="guide-link mono" href="/guides/core.html">상세 가이드 읽기 →</a>
+</article><article class="card" data-cat="global-free" data-special="0" style="--cat:var(--c-global-free)" data-more="1">
+  <div class="card-code mono">GL·FREE-08</div>
+  <h3 class="card-name"><a class="card-link" href="https://unpaywall.org" target="_blank" rel="noopener">Unpaywall <span class="link-arrow" aria-hidden="true">↗</span><span class="sr">(새 창)</span></a></h3>
+  <div class="card-tags"><span class="tag region">해외</span><span class="tag free">무료</span><span class="tag region">전분야</span></div>
+  <p class="card-desc">논문 페이지에서 합법적인 무료 버전(저자 공개본·OA)이 있는지 자동으로 알려주는 브라우저 확장.</p>
+  <details class="card-more"><summary>이용 팁·장단점</summary>
+    <p><b>이용 팁</b>출판사 페이지에서 유료로 막혔을 때 오른쪽에 초록색 자물쇠가 뜨면 무료 버전이 있다는 뜻.</p>
+    <div class="pm-row"><div class="plus"><b>+ 장점</b>클릭 한 번으로 무료 버전 확인</div><div class="minus"><b>− 단점</b>무료 버전이 없으면 해결 불가</div></div>
+  </details>
+  <a class="guide-link mono" href="/guides/unpaywall.html">상세 가이드 읽기 →</a>
+</article><article class="card" data-cat="global-free" data-special="0" style="--cat:var(--c-global-free)" data-more="1">
+  <div class="card-code mono">GL·FREE-09</div>
+  <h3 class="card-name"><a class="card-link" href="https://www.base-search.net" target="_blank" rel="noopener">BASE <span class="link-arrow" aria-hidden="true">↗</span><span class="sr">(새 창)</span></a></h3>
+  <div class="card-tags"><span class="tag region">해외</span><span class="tag free">무료</span><span class="tag region">전분야</span></div>
+  <p class="card-desc">독일 빌레펠트 대학 도서관이 운영하는 학술 검색 엔진. 전 세계 리포지터리 자료를 대량 색인.</p>
+  <details class="card-more"><summary>이용 팁·장단점</summary>
+    <p><b>이용 팁</b>&#x27;Open Access&#x27; 필터를 켜면 원문을 바로 볼 수 있는 자료만 남음.</p>
+    <div class="pm-row"><div class="plus"><b>+ 장점</b>리포지터리 자료 커버리지 넓음</div><div class="minus"><b>− 단점</b>결과 정렬이 단순</div></div>
+  </details>
+  <a class="guide-link mono" href="/guides/base.html">상세 가이드 읽기 →</a>
+</article><article class="card" data-cat="global-free" data-special="1" style="--cat:var(--c-global-free)" data-more="1">
+  <div class="card-code mono">GL·FREE-10</div>
+  <h3 class="card-name"><a class="card-link" href="https://eric.ed.gov" target="_blank" rel="noopener">ERIC <span class="link-arrow" aria-hidden="true">↗</span><span class="sr">(새 창)</span></a></h3>
+  <div class="card-tags"><span class="tag region">해외</span><span class="tag free">무료</span><span class="tag region">교육학</span></div>
+  <p class="card-desc">미국 교육부가 운영하는 교육학 문헌 데이터베이스. 학술지 논문과 정책 보고서를 무료로 검색.</p>
+  <details class="card-more"><summary>이용 팁·장단점</summary>
+    <p><b>이용 팁</b>&#x27;Full text available on ERIC&#x27;과 &#x27;Peer reviewed only&#x27;를 함께 체크하면 무료 원문 + 심사 논문만 남음.</p>
+    <div class="pm-row"><div class="plus"><b>+ 장점</b>교육학 무료 표준 DB</div><div class="minus"><b>− 단점</b>미국 교육 맥락 자료가 중심</div></div>
+  </details>
+  <a class="guide-link mono" href="/guides/eric.html">상세 가이드 읽기 →</a>
+</article><article class="card" data-cat="global-free" data-special="1" style="--cat:var(--c-global-free)" data-more="1">
+  <div class="card-code mono">GL·FREE-11</div>
+  <h3 class="card-name"><a class="card-link" href="https://www.ssrn.com" target="_blank" rel="noopener">SSRN <span class="link-arrow" aria-hidden="true">↗</span><span class="sr">(새 창)</span></a></h3>
+  <div class="card-tags"><span class="tag region">해외</span><span class="tag free">무료</span><span class="tag region">경제·경영·법학</span></div>
+  <p class="card-desc">경제·경영·법학·사회과학 워킹페이퍼(정식 게재 전 논문) 저장소. 대부분 무료 다운로드.</p>
+  <details class="card-more"><summary>이용 팁·장단점</summary>
+    <p><b>이용 팁</b>경제학·재무 분야는 학술지 게재까지 오래 걸려서 SSRN 워킹페이퍼가 최신 동향을 가장 빨리 보여줌.</p>
+    <div class="pm-row"><div class="plus"><b>+ 장점</b>사회과학 최신 연구 무료</div><div class="minus"><b>− 단점</b>동료 심사 전 자료가 많음</div></div>
+  </details>
+  <a class="guide-link mono" href="/guides/ssrn.html">상세 가이드 읽기 →</a>
+</article><article class="card" data-cat="global-free" data-special="1" style="--cat:var(--c-global-free)" data-more="1">
+  <div class="card-code mono">GL·FREE-12</div>
+  <h3 class="card-name"><a class="card-link" href="https://dl.acm.org" target="_blank" rel="noopener">ACM Digital Library <span class="link-arrow" aria-hidden="true">↗</span><span class="sr">(새 창)</span></a></h3>
+  <div class="card-tags"><span class="tag region">해외</span><span class="tag free">무료</span><span class="tag region">컴퓨터과학</span></div>
+  <p class="card-desc">ACM의 학술지·학회 논문 플랫폼. 2026년 1월 오픈액세스 전환으로 ACM 발행 논문을 무료로 열람 가능.</p>
+  <details class="card-more"><summary>이용 팁·장단점</summary>
+    <p><b>이용 팁</b>CHI, SIGGRAPH 같은 ACM 주관 학회 논문을 찾을 때 출발점.</p>
+    <div class="pm-row"><div class="plus"><b>+ 장점</b>컴퓨터과학 핵심 학회 논문 무료</div><div class="minus"><b>− 단점</b>ACM 외 출판물은 서지정보 위주</div></div>
+  </details>
+  <a class="guide-link mono" href="/guides/acm-dl.html">상세 가이드 읽기 →</a>
+</article><article class="card" data-cat="global-free" data-special="0" style="--cat:var(--c-global-free)" data-more="1">
+  <div class="card-code mono">GL·FREE-13</div>
+  <h3 class="card-name"><a class="card-link" href="https://cir.nii.ac.jp" target="_blank" rel="noopener">CiNii Research <span class="link-arrow" aria-hidden="true">↗</span><span class="sr">(새 창)</span></a></h3>
+  <div class="card-tags"><span class="tag region">해외</span><span class="tag free">무료</span><span class="tag region">전분야</span></div>
+  <p class="card-desc">일본 국립정보학연구소가 운영하는 일본 학술 논문·학위논문·연구 데이터 검색 서비스.</p>
+  <details class="card-more"><summary>이용 팁·장단점</summary>
+    <p><b>이용 팁</b>일본 연구를 비교 대상으로 삼을 때 일본어 키워드로 검색하면 영어 검색보다 결과가 훨씬 많음.</p>
+    <div class="pm-row"><div class="plus"><b>+ 장점</b>일본 학술 자료 통합 검색</div><div class="minus"><b>− 단점</b>일본어 자료 비중이 큼</div></div>
+  </details>
+  <a class="guide-link mono" href="/guides/cinii.html">상세 가이드 읽기 →</a>
+</article><article class="card" data-cat="global-paid" data-special="0" style="--cat:var(--c-global-paid)" data-more="1">
+  <div class="card-code mono">GL·PAID-01</div>
+  <h3 class="card-name"><a class="card-link" href="https://www.webofscience.com" target="_blank" rel="noopener">Web of Science <span class="link-arrow" aria-hidden="true">↗</span><span class="sr">(새 창)</span></a></h3>
+  <div class="card-tags"><span class="tag region">해외</span><span class="tag paid">구독형</span><span class="tag region">전분야</span></div>
+  <p class="card-desc">클래리베이트 운영. 학술지 영향력 지수(IF) 산정 기준으로도 쓰이는 권위 있는 인용 색인 DB.</p>
+  <details class="card-more"><summary>이용 팁·장단점</summary>
+    <p><b>이용 팁</b>학교 도서관 구독이 있다면 인용 분석 기능으로 특정 주제의 핵심 논문을 빠르게 추릴 수 있음.</p>
+    <div class="pm-row"><div class="plus"><b>+ 장점</b>공신력 높은 인용 지표 제공</div><div class="minus"><b>− 단점</b>개인 구독은 비용 부담 큼</div></div>
+  </details>
+  <a class="guide-link mono" href="/guides/web-of-science.html">상세 가이드 읽기 →</a>
+</article><article class="card" data-cat="global-paid" data-special="0" style="--cat:var(--c-global-paid)" data-more="1">
+  <div class="card-code mono">GL·PAID-02</div>
+  <h3 class="card-name"><a class="card-link" href="https://www.scopus.com" target="_blank" rel="noopener">Scopus <span class="link-arrow" aria-hidden="true">↗</span><span class="sr">(새 창)</span></a></h3>
+  <div class="card-tags"><span class="tag region">해외</span><span class="tag paid">구독형</span><span class="tag region">전분야</span></div>
+  <p class="card-desc">Elsevier의 초록·인용 데이터베이스. 품질 심사를 거친 학술지를 폭넓게 색인하고 CiteScore 지표 제공.</p>
+  <details class="card-more"><summary>이용 팁·장단점</summary>
+    <p><b>이용 팁</b>Web of Science보다 수록 학술지 범위가 넓은 편이라 두 곳을 함께 보면 누락이 줄어듦.</p>
+    <div class="pm-row"><div class="plus"><b>+ 장점</b>넓은 수록 범위와 분석 기능</div><div class="minus"><b>− 단점</b>원문은 별도 구독 필요</div></div>
+  </details>
+  <a class="guide-link mono" href="/guides/scopus.html">상세 가이드 읽기 →</a>
+</article><article class="card" data-cat="global-paid" data-special="0" style="--cat:var(--c-global-paid)" data-more="1">
+  <div class="card-code mono">GL·PAID-03</div>
+  <h3 class="card-name"><a class="card-link" href="https://www.sciencedirect.com" target="_blank" rel="noopener">ScienceDirect <span class="link-arrow" aria-hidden="true">↗</span><span class="sr">(새 창)</span></a></h3>
+  <div class="card-tags"><span class="tag region">해외</span><span class="tag paid">구독형</span><span class="tag region">전분야</span></div>
+  <p class="card-desc">Elsevier가 발행하는 학술지·단행본 원문 플랫폼. 이공계와 의학, 사회과학 학술지가 풍부.</p>
+  <details class="card-more"><summary>이용 팁·장단점</summary>
+    <p><b>이용 팁</b>결과 화면의 Open access 필터로 무료 원문만 골라 볼 수 있음.</p>
+    <div class="pm-row"><div class="plus"><b>+ 장점</b>대형 출판사 원문을 한곳에서</div><div class="minus"><b>− 단점</b>개인 구매 가격 부담</div></div>
+  </details>
+  <a class="guide-link mono" href="/guides/sciencedirect.html">상세 가이드 읽기 →</a>
+</article><article class="card" data-cat="global-paid" data-special="1" style="--cat:var(--c-global-paid)" data-more="1">
+  <div class="card-code mono">GL·PAID-04</div>
+  <h3 class="card-name"><a class="card-link" href="https://ieeexplore.ieee.org" target="_blank" rel="noopener">IEEE Xplore <span class="link-arrow" aria-hidden="true">↗</span><span class="sr">(새 창)</span></a></h3>
+  <div class="card-tags"><span class="tag region">해외</span><span class="tag paid">구독형</span><span class="tag region">전기전자·컴퓨터</span></div>
+  <p class="card-desc">IEEE 학술지·학회 논문·표준 문서 플랫폼. 전기전자·통신·컴퓨터 분야 정식 게재 논문의 중심.</p>
+  <details class="card-more"><summary>이용 팁·장단점</summary>
+    <p><b>이용 팁</b>학회 논문(Conferences)과 학술지(Journals)를 나눠 보면 최신성과 완성도를 구분하기 쉬움.</p>
+    <div class="pm-row"><div class="plus"><b>+ 장점</b>전기전자 분야 핵심 학술지·학회</div><div class="minus"><b>− 단점</b>원문 대부분 구독 필요</div></div>
+  </details>
+  <a class="guide-link mono" href="/guides/ieee-xplore.html">상세 가이드 읽기 →</a>
+</article><article class="card" data-cat="global-paid" data-special="0" style="--cat:var(--c-global-paid)" data-more="1">
+  <div class="card-code mono">GL·PAID-05</div>
+  <h3 class="card-name"><a class="card-link" href="https://www.jstor.org" target="_blank" rel="noopener">JSTOR <span class="link-arrow" aria-hidden="true">↗</span><span class="sr">(새 창)</span></a></h3>
+  <div class="card-tags"><span class="tag region">해외</span><span class="tag paid">구독형</span><span class="tag region">인문·사회</span></div>
+  <p class="card-desc">인문·사회과학 분야의 오래된 학술지 아카이브까지 폭넓게 보유한 디지털 라이브러리.</p>
+  <details class="card-more"><summary>이용 팁·장단점</summary>
+    <p><b>이용 팁</b>무료 개인 계정으로 30일마다 최대 10편까지 온라인으로 읽을 수 있음(2026년 12월 공식 안내 기준).</p>
+    <div class="pm-row"><div class="plus"><b>+ 장점</b>고전·희귀 학술지 아카이브 풍부</div><div class="minus"><b>− 단점</b>최신 호는 엠바고로 제한되는 경우 있음</div></div>
+  </details>
+  <a class="guide-link mono" href="/guides/jstor.html">상세 가이드 읽기 →</a>
+</article><article class="card" data-cat="global-paid" data-special="0" style="--cat:var(--c-global-paid)" data-more="1">
+  <div class="card-code mono">GL·PAID-06</div>
+  <h3 class="card-name"><a class="card-link" href="https://about.proquest.com/en/dissertations/" target="_blank" rel="noopener">ProQuest Dissertations <span class="link-arrow" aria-hidden="true">↗</span><span class="sr">(새 창)</span></a></h3>
+  <div class="card-tags"><span class="tag region">해외</span><span class="tag paid">구독형</span><span class="tag region">전분야</span></div>
+  <p class="card-desc">북미를 중심으로 전 세계 학위논문을 모은 최대 규모 학위논문 데이터베이스(PQDT Global).</p>
+  <details class="card-more"><summary>이용 팁·장단점</summary>
+    <p><b>이용 팁</b>소속 대학이 KERIS 해외 학위논문 공동 이용에 참여하면 RISS를 통해 일부 해외 박사논문 원문을 볼 수 있음.</p>
+    <div class="pm-row"><div class="plus"><b>+ 장점</b>해외 학위논문 최대 규모</div><div class="minus"><b>− 단점</b>대부분 기관 구독 필요</div></div>
+  </details>
+  <a class="guide-link mono" href="/guides/pqdt.html">상세 가이드 읽기 →</a>
+</article><article class="card" data-cat="global-paid" data-special="1" style="--cat:var(--c-global-paid)" data-more="1">
+  <div class="card-code mono">GL·PAID-07</div>
+  <h3 class="card-name"><a class="card-link" href="https://www.apa.org/pubs/databases/psycinfo" target="_blank" rel="noopener">APA PsycInfo <span class="link-arrow" aria-hidden="true">↗</span><span class="sr">(새 창)</span></a></h3>
+  <div class="card-tags"><span class="tag region">해외</span><span class="tag paid">구독형</span><span class="tag region">심리학</span></div>
+  <p class="card-desc">미국심리학회(APA) 운영. 심리학·행동과학 분야 논문을 가장 세밀하게 분류해 검색할 수 있는 전문 DB.</p>
+  <details class="card-more"><summary>이용 팁·장단점</summary>
+    <p><b>이용 팁</b>주제어(Subject Heading) 검색을 활용하면 같은 개념의 다른 표현까지 놓치지 않고 찾을 수 있음.</p>
+    <div class="pm-row"><div class="plus"><b>+ 장점</b>심리학 분야 색인 정교함 최고 수준</div><div class="minus"><b>− 단점</b>기관 구독 없이는 접근 어려움</div></div>
+  </details>
+  <a class="guide-link mono" href="/guides/psycinfo.html">상세 가이드 읽기 →</a>
+</article></div>
+<div class="more-wrap"><button class="btn ghost" type="button" id="moreBtn" aria-expanded="false">나머지 22곳 더 보기</button></div>
+<p class="notice">네이버 학술정보는 2025년 9월 25일 종료되어 목록에서 뺐습니다. <a href="/guides/naver-academic.html">대체 서비스 안내 보기</a></p>
 
-  <div class="ledger-wrap">
-    <div class="ledger-head">
-      <h2 class="serif">한눈에 비교</h2>
-      <span>QUICK REFERENCE LEDGER</span>
-    </div>
-    <table id="ledgerTable">
-      <thead>
-        <tr>
-          <th>사이트명</th>
-          <th>지역</th>
-          <th>비용</th>
-          <th>주요 분야</th>
-          <th>한 줄 특징</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr data-cat="kr-free">
-          <td class="name"><a class="table-link" href="https://www.riss.kr" target="_blank" rel="noopener">RISS <span class="link-arrow">↗</span></a> <a class="table-guide" href="guides/riss.html">가이드</a></td>
-          <td>국내</td>
-          <td class="tagcell"><span class="tag free" style="font-size:10px;">무료</span></td>
-          <td>전분야</td>
-          <td>한국교육학술정보원(KERIS) 운영. 국내 학위논문·학술지 논문 원문을 대학 계정 없이도 다수 무료 열람.</td>
-        </tr>
-        <tr data-cat="kr-free">
-          <td class="name"><a class="table-link" href="https://scienceon.kisti.re.kr" target="_blank" rel="noopener">ScienceON <span class="link-arrow">↗</span></a> <a class="table-guide" href="guides/scienceon.html">가이드</a></td>
-          <td>국내</td>
-          <td class="tagcell"><span class="tag free" style="font-size:10px;">무료</span></td>
-          <td>이공계</td>
-          <td>KISTI 운영. 논문뿐 아니라 특허, 연구보고서, 동향 자료까지 통합 검색되는 이공계 중심 플랫폼.</td>
-        </tr>
-        <tr data-cat="kr-free">
-          <td class="name"><a class="table-link" href="https://dl.nanet.go.kr" target="_blank" rel="noopener">국회전자도서관 <span class="link-arrow">↗</span></a> <a class="table-guide" href="guides/assembly-library.html">가이드</a></td>
-          <td>국내</td>
-          <td class="tagcell"><span class="tag free" style="font-size:10px;">무료</span></td>
-          <td>전분야</td>
-          <td>국회도서관이 제공하는 학술 데이터베이스. 국내 학술지, 학위논문, 세미나 자료를 폭넓게 무료 제공.</td>
-        </tr>
-        <tr data-cat="kr-free">
-          <td class="name"><a class="table-link" href="https://academic.naver.com" target="_blank" rel="noopener">네이버 학술정보 <span class="link-arrow">↗</span></a> <a class="table-guide" href="guides/naver-academic.html">가이드</a></td>
-          <td>국내</td>
-          <td class="tagcell"><span class="tag free" style="font-size:10px;">무료</span></td>
-          <td>전분야</td>
-          <td>네이버가 운영하는 학술 검색. RISS·DBpia 등 여러 DB의 서지정보를 한 번에 모아 보여줌.</td>
-        </tr>
-        <tr data-cat="kr-paid">
-          <td class="name"><a class="table-link" href="https://www.dbpia.co.kr" target="_blank" rel="noopener">DBpia <span class="link-arrow">↗</span></a> <a class="table-guide" href="guides/dbpia.html">가이드</a></td>
-          <td>국내</td>
-          <td class="tagcell"><span class="tag paid" style="font-size:10px;">구독형</span></td>
-          <td>인문·사회</td>
-          <td>국내 최대 규모 학술 콘텐츠 플랫폼 중 하나. 대학 기관 구독이 있으면 원문 무료, 개인 결제도 가능.</td>
-        </tr>
-        <tr data-cat="kr-paid">
-          <td class="name"><a class="table-link" href="https://kiss.kstudy.com" target="_blank" rel="noopener">KISS (한국학술정보) <span class="link-arrow">↗</span></a> <a class="table-guide" href="guides/kiss.html">가이드</a></td>
-          <td>국내</td>
-          <td class="tagcell"><span class="tag paid" style="font-size:10px;">구독형</span></td>
-          <td>전분야</td>
-          <td>DBpia와 함께 국내 양대 학술 DB로 꼽힘. 대학·기관 구독 기반, 개인 단건 구매도 지원.</td>
-        </tr>
-        <tr data-cat="global-free">
-          <td class="name"><a class="table-link" href="https://scholar.google.com" target="_blank" rel="noopener">Google Scholar <span class="link-arrow">↗</span></a> <a class="table-guide" href="guides/google-scholar.html">가이드</a></td>
-          <td>해외</td>
-          <td class="tagcell"><span class="tag free" style="font-size:10px;">무료</span></td>
-          <td>전분야</td>
-          <td>가장 널리 쓰이는 학술 검색 엔진. 피인용 수, 관련 문헌, 무료 PDF 링크까지 한 화면에서 확인.</td>
-        </tr>
-        <tr data-cat="global-free">
-          <td class="name"><a class="table-link" href="https://pubmed.ncbi.nlm.nih.gov" target="_blank" rel="noopener">PubMed <span class="link-arrow">↗</span></a> <a class="table-guide" href="guides/pubmed.html">가이드</a></td>
-          <td>해외</td>
-          <td class="tagcell"><span class="tag free" style="font-size:10px;">무료</span></td>
-          <td>의학·생명과학</td>
-          <td>미국 국립의학도서관(NLM) 운영. 의학·생명과학 분야 논문 초록을 방대하게 무료 제공.</td>
-        </tr>
-        <tr data-cat="global-free">
-          <td class="name"><a class="table-link" href="https://arxiv.org" target="_blank" rel="noopener">arXiv <span class="link-arrow">↗</span></a> <a class="table-guide" href="guides/arxiv.html">가이드</a></td>
-          <td>해외</td>
-          <td class="tagcell"><span class="tag free" style="font-size:10px;">무료</span></td>
-          <td>물리·수학·컴퓨터</td>
-          <td>코넬대 운영 프리프린트 서버. 정식 출판 전 논문을 연구자가 직접 올리는 개방형 아카이브.</td>
-        </tr>
-        <tr data-cat="global-free">
-          <td class="name"><a class="table-link" href="https://www.semanticscholar.org" target="_blank" rel="noopener">Semantic Scholar <span class="link-arrow">↗</span></a> <a class="table-guide" href="guides/semantic-scholar.html">가이드</a></td>
-          <td>해외</td>
-          <td class="tagcell"><span class="tag free" style="font-size:10px;">무료</span></td>
-          <td>전분야</td>
-          <td>AI 기반 학술 검색 엔진. 논문 간 인용 관계를 시각화하고 핵심 요약을 자동 제공.</td>
-        </tr>
-        <tr data-cat="global-free">
-          <td class="name"><a class="table-link" href="https://doaj.org" target="_blank" rel="noopener">DOAJ <span class="link-arrow">↗</span></a> <a class="table-guide" href="guides/doaj.html">가이드</a></td>
-          <td>해외</td>
-          <td class="tagcell"><span class="tag free" style="font-size:10px;">무료</span></td>
-          <td>전분야</td>
-          <td>오픈 액세스 학술지만 모아놓은 디렉토리. 등재된 모든 논문 원문을 무료로 열람 가능.</td>
-        </tr>
-        <tr data-cat="global-paid">
-          <td class="name"><a class="table-link" href="https://www.webofscience.com" target="_blank" rel="noopener">Web of Science <span class="link-arrow">↗</span></a> <a class="table-guide" href="guides/web-of-science.html">가이드</a></td>
-          <td>해외</td>
-          <td class="tagcell"><span class="tag paid" style="font-size:10px;">구독형</span></td>
-          <td>전분야</td>
-          <td>클래리베이트 운영. 학술지 영향력 지수(IF) 산정 기준으로도 쓰이는 권위 있는 인용 색인 DB.</td>
-        </tr>
-        <tr data-cat="global-paid">
-          <td class="name"><a class="table-link" href="https://www.jstor.org" target="_blank" rel="noopener">JSTOR <span class="link-arrow">↗</span></a> <a class="table-guide" href="guides/jstor.html">가이드</a></td>
-          <td>해외</td>
-          <td class="tagcell"><span class="tag paid" style="font-size:10px;">구독형</span></td>
-          <td>인문·사회</td>
-          <td>인문·사회과학 분야의 오래된 학술지 아카이브까지 폭넓게 보유한 디지털 라이브러리.</td>
-        </tr>
-        <tr data-cat="special">
-          <td class="name"><a class="table-link" href="https://www.apa.org/pubs/databases/psycinfo" target="_blank" rel="noopener">PsycINFO <span class="link-arrow">↗</span></a> <a class="table-guide" href="guides/psycinfo.html">가이드</a></td>
-          <td>해외</td>
-          <td class="tagcell"><span class="tag paid" style="font-size:10px;">구독형</span></td>
-          <td>심리학</td>
-          <td>미국심리학회(APA) 운영. 심리학·행동과학 분야 논문을 가장 세밀하게 분류해 검색할 수 있는 전문 DB.</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
+<div class="sec-head"><h2>한눈에 비교</h2><span>QUICK REFERENCE LEDGER</span></div>
+<p style="font-size:14.5px;color:var(--ink-soft);margin-bottom:6px">위 필터를 바꾸면 이 표도 함께 걸러집니다. 휴대폰에서는 카드 형태로 보입니다.</p>
+<div class="table-wrap"><table class="rtable" id="ledger"><thead><tr><th scope="col">사이트</th><th scope="col">지역·비용</th><th scope="col">회원가입</th><th scope="col">무료로 볼 수 있는 범위</th><th scope="col">학교 구독</th></tr></thead><tbody><tr data-cat="kr-free" data-special="0"><td class="name" data-label="사이트"><a href="/guides/riss.html">RISS</a></td><td data-label="지역·비용">국내 · 무료</td><td data-label="회원가입">검색은 불필요, 원문 다운로드는 로그인 필요</td><td data-label="무료로 볼 수 있는 범위">무료 공개 학위논문 다수, 일부 학술지는 유료 연결</td><td data-label="학교 구독">소속 대학 인증 시 해외 DB·유료 원문 연계 확대</td></tr><tr data-cat="kr-free" data-special="0"><td class="name" data-label="사이트"><a href="/guides/kci.html">KCI</a></td><td data-label="지역·비용">국내 · 무료</td><td data-label="회원가입">검색·다운로드 대부분 가입 없이 가능</td><td data-label="무료로 볼 수 있는 범위">학회가 원문을 제공한 논문은 무료 PDF</td><td data-label="학교 구독">필요 없음</td></tr><tr data-cat="kr-free" data-special="0"><td class="name" data-label="사이트"><a href="/guides/scienceon.html">ScienceON</a></td><td data-label="지역·비용">국내 · 무료</td><td data-label="회원가입">검색 무료, 일부 원문·서비스는 로그인 필요</td><td data-label="무료로 볼 수 있는 범위">오픈액세스 원문과 연구보고서 다수 무료</td><td data-label="학교 구독">일부 해외 원문 연계에 기관 정보 활용</td></tr><tr data-cat="kr-free" data-special="0"><td class="name" data-label="사이트"><a href="/guides/koreascience.html">KoreaScience</a></td><td data-label="지역·비용">국내 · 무료</td><td data-label="회원가입">가입 없이 원문 열람</td><td data-label="무료로 볼 수 있는 범위">수록 학술지 원문 무료</td><td data-label="학교 구독">필요 없음</td></tr><tr data-cat="kr-free" data-special="0"><td class="name" data-label="사이트"><a href="/guides/accesson.html">AccessON</a></td><td data-label="지역·비용">국내 · 무료</td><td data-label="회원가입">검색·열람 대부분 가입 없이 가능</td><td data-label="무료로 볼 수 있는 범위">오픈액세스 논문 원문 무료</td><td data-label="학교 구독">필요 없음</td></tr><tr data-cat="kr-free" data-special="0"><td class="name" data-label="사이트"><a href="/guides/assembly-library.html">국회전자도서관</a></td><td data-label="지역·비용">국내 · 무료</td><td data-label="회원가입">검색 무료, 원문 열람은 회원가입·로그인 필요(일부는 관내 열람)</td><td data-label="무료로 볼 수 있는 범위">저작권 허락 자료 원문 무료, 나머지는 관내·협정기관 열람</td><td data-label="학교 구독">협정 도서관에서 원문 열람 범위 확대</td></tr><tr data-cat="kr-free" data-special="0"><td class="name" data-label="사이트"><a href="/guides/nl-korea.html">국립중앙도서관</a></td><td data-label="지역·비용">국내 · 무료</td><td data-label="회원가입">검색 무료, 디지털 원문은 회원 로그인 필요(일부 관내 전용)</td><td data-label="무료로 볼 수 있는 범위">저작권 만료·허락 자료 온라인 무료</td><td data-label="학교 구독">협약 도서관에서 열람 범위 확대</td></tr><tr data-cat="kr-free" data-special="1"><td class="name" data-label="사이트"><a href="/guides/koreamed.html">KoreaMed</a></td><td data-label="지역·비용">국내 · 무료</td><td data-label="회원가입">가입 없이 검색</td><td data-label="무료로 볼 수 있는 범위">초록 무료, 원문은 KoreaMed Synapse·학회지 사이트 연결</td><td data-label="학교 구독">필요 없음</td></tr><tr data-cat="kr-free" data-special="1"><td class="name" data-label="사이트"><a href="/guides/kossda.html">KOSSDA</a></td><td data-label="지역·비용">국내 · 무료</td><td data-label="회원가입">자료 다운로드에 회원가입 필요(일부 자료는 신청·승인)</td><td data-label="무료로 볼 수 있는 범위">공개 조사 원자료 무료 다운로드</td><td data-label="학교 구독">필요 없음</td></tr><tr data-cat="kr-paid" data-special="0"><td class="name" data-label="사이트"><a href="/guides/dbpia.html">DBpia</a></td><td data-label="지역·비용">국내 · 구독형</td><td data-label="회원가입">원문 열람에 회원가입 필요</td><td data-label="무료로 볼 수 있는 범위">초록·목차는 무료, 원문은 기관 구독 또는 개인 결제(모바일 로그인 시 하루 2회 무료 열람 안내 있음)</td><td data-label="학교 구독">기관 인증 시 구독 범위 원문 무료</td></tr><tr data-cat="kr-paid" data-special="0"><td class="name" data-label="사이트"><a href="/guides/kiss.html">KISS</a></td><td data-label="지역·비용">국내 · 구독형</td><td data-label="회원가입">원문 열람에 회원가입 필요</td><td data-label="무료로 볼 수 있는 범위">서지·초록 무료, 원문은 기관 구독 또는 개인 구매</td><td data-label="학교 구독">기관 구독 시 원문 무료</td></tr><tr data-cat="global-free" data-special="0"><td class="name" data-label="사이트"><a href="/guides/google-scholar.html">Google Scholar</a></td><td data-label="지역·비용">해외 · 무료</td><td data-label="회원가입">검색 무료, 내 서재·알림은 Google 계정 필요</td><td data-label="무료로 볼 수 있는 범위">무료 PDF 링크가 있는 논문만 원문 무료</td><td data-label="학교 구독">도서관 링크 설정 시 학교 구독 원문 연결</td></tr><tr data-cat="global-free" data-special="0"><td class="name" data-label="사이트"><a href="/guides/semantic-scholar.html">Semantic Scholar</a></td><td data-label="지역·비용">해외 · 무료</td><td data-label="회원가입">검색 무료, 라이브러리·알림은 계정</td><td data-label="무료로 볼 수 있는 범위">무료 PDF가 있는 논문만 원문</td><td data-label="학교 구독">필요 없음</td></tr><tr data-cat="global-free" data-special="0"><td class="name" data-label="사이트"><a href="/guides/pubmed.html">PubMed</a></td><td data-label="지역·비용">해외 · 무료</td><td data-label="회원가입">검색 무료, 저장·알림은 My NCBI 계정</td><td data-label="무료로 볼 수 있는 범위">초록 무료, Free full text 표시 논문은 원문 무료</td><td data-label="학교 구독">도서관 링크 아웃 설정 시 구독 원문 연결</td></tr><tr data-cat="global-free" data-special="0"><td class="name" data-label="사이트"><a href="/guides/europe-pmc.html">Europe PMC</a></td><td data-label="지역·비용">해외 · 무료</td><td data-label="회원가입">불필요</td><td data-label="무료로 볼 수 있는 범위">무료 전문 논문 다수, 프리프린트 포함</td><td data-label="학교 구독">필요 없음</td></tr><tr data-cat="global-free" data-special="0"><td class="name" data-label="사이트"><a href="/guides/arxiv.html">arXiv</a></td><td data-label="지역·비용">해외 · 무료</td><td data-label="회원가입">열람 무료, 투고는 계정 필요</td><td data-label="무료로 볼 수 있는 범위">모든 논문 무료</td><td data-label="학교 구독">필요 없음</td></tr><tr data-cat="global-free" data-special="0"><td class="name" data-label="사이트"><a href="/guides/doaj.html">DOAJ</a></td><td data-label="지역·비용">해외 · 무료</td><td data-label="회원가입">불필요</td><td data-label="무료로 볼 수 있는 범위">등재 학술지 논문 전부 무료</td><td data-label="학교 구독">필요 없음</td></tr><tr data-cat="global-free" data-special="0"><td class="name" data-label="사이트"><a href="/guides/core.html">CORE</a></td><td data-label="지역·비용">해외 · 무료</td><td data-label="회원가입">불필요</td><td data-label="무료로 볼 수 있는 범위">수집한 오픈액세스 논문 전문 무료</td><td data-label="학교 구독">필요 없음</td></tr><tr data-cat="global-free" data-special="0"><td class="name" data-label="사이트"><a href="/guides/unpaywall.html">Unpaywall</a></td><td data-label="지역·비용">해외 · 무료</td><td data-label="회원가입">불필요(브라우저 확장 설치)</td><td data-label="무료로 볼 수 있는 범위">합법적으로 공개된 무료 버전 안내</td><td data-label="학교 구독">필요 없음</td></tr><tr data-cat="global-free" data-special="0"><td class="name" data-label="사이트"><a href="/guides/base.html">BASE</a></td><td data-label="지역·비용">해외 · 무료</td><td data-label="회원가입">불필요</td><td data-label="무료로 볼 수 있는 범위">OA 표시 자료 무료 원문</td><td data-label="학교 구독">필요 없음</td></tr><tr data-cat="global-free" data-special="1"><td class="name" data-label="사이트"><a href="/guides/eric.html">ERIC</a></td><td data-label="지역·비용">해외 · 무료</td><td data-label="회원가입">불필요</td><td data-label="무료로 볼 수 있는 범위">초록 무료, 상당수 원문 무료(Full text available 필터)</td><td data-label="학교 구독">필요 없음</td></tr><tr data-cat="global-free" data-special="1"><td class="name" data-label="사이트"><a href="/guides/ssrn.html">SSRN</a></td><td data-label="지역·비용">해외 · 무료</td><td data-label="회원가입">검색 무료, 다운로드는 무료 회원가입</td><td data-label="무료로 볼 수 있는 범위">대부분 논문 무료 다운로드</td><td data-label="학교 구독">필요 없음</td></tr><tr data-cat="global-free" data-special="1"><td class="name" data-label="사이트"><a href="/guides/acm-dl.html">ACM Digital Library</a></td><td data-label="지역·비용">해외 · 무료</td><td data-label="회원가입">열람 무료, 일부 기능은 계정</td><td data-label="무료로 볼 수 있는 범위">2026년 1월부터 ACM 발행 연구 논문 오픈액세스 전환</td><td data-label="학교 구독">기관 구독 시 부가 기능(ACM Guide 등) 이용</td></tr><tr data-cat="global-free" data-special="0"><td class="name" data-label="사이트"><a href="/guides/cinii.html">CiNii Research</a></td><td data-label="지역·비용">해외 · 무료</td><td data-label="회원가입">불필요</td><td data-label="무료로 볼 수 있는 범위">공개 원문 링크 무료</td><td data-label="학교 구독">필요 없음</td></tr><tr data-cat="global-paid" data-special="0"><td class="name" data-label="사이트"><a href="/guides/web-of-science.html">Web of Science</a></td><td data-label="지역·비용">해외 · 구독형</td><td data-label="회원가입">기관 구독 계정 필요</td><td data-label="무료로 볼 수 있는 범위">기관 구독 없이는 사실상 이용 불가</td><td data-label="학교 구독">대학 구독 필수</td></tr><tr data-cat="global-paid" data-special="0"><td class="name" data-label="사이트"><a href="/guides/scopus.html">Scopus</a></td><td data-label="지역·비용">해외 · 구독형</td><td data-label="회원가입">기관 구독 계정 필요</td><td data-label="무료로 볼 수 있는 범위">무료 저자 검색 등 일부 기능만</td><td data-label="학교 구독">대학 구독 필수</td></tr><tr data-cat="global-paid" data-special="0"><td class="name" data-label="사이트"><a href="/guides/sciencedirect.html">ScienceDirect</a></td><td data-label="지역·비용">해외 · 구독형</td><td data-label="회원가입">검색 무료, 원문은 기관 구독 또는 개별 구매</td><td data-label="무료로 볼 수 있는 범위">오픈액세스 표시 논문 무료</td><td data-label="학교 구독">대학 구독 시 원문 무료</td></tr><tr data-cat="global-paid" data-special="1"><td class="name" data-label="사이트"><a href="/guides/ieee-xplore.html">IEEE Xplore</a></td><td data-label="지역·비용">해외 · 구독형</td><td data-label="회원가입">검색 무료, 원문은 기관 구독 또는 구매</td><td data-label="무료로 볼 수 있는 범위">오픈액세스 논문(IEEE Access 등) 무료</td><td data-label="학교 구독">대학 구독 시 원문 무료</td></tr><tr data-cat="global-paid" data-special="0"><td class="name" data-label="사이트"><a href="/guides/jstor.html">JSTOR</a></td><td data-label="지역·비용">해외 · 구독형</td><td data-label="회원가입">개인 무료 계정으로 제한적 열람</td><td data-label="무료로 볼 수 있는 범위">무료 계정은 30일마다 최대 10편 온라인 읽기(Read online 표시 논문)</td><td data-label="학교 구독">기관 구독 시 다운로드 포함 이용</td></tr><tr data-cat="global-paid" data-special="0"><td class="name" data-label="사이트"><a href="/guides/pqdt.html">ProQuest Dissertations</a></td><td data-label="지역·비용">해외 · 구독형</td><td data-label="회원가입">기관 구독 계정 필요</td><td data-label="무료로 볼 수 있는 범위">저자가 공개한 일부 학위논문만 무료</td><td data-label="학교 구독">대학 구독 또는 KERIS 공동 이용 참여 시 원문</td></tr><tr data-cat="global-paid" data-special="1"><td class="name" data-label="사이트"><a href="/guides/psycinfo.html">APA PsycInfo</a></td><td data-label="지역·비용">해외 · 구독형</td><td data-label="회원가입">기관 구독 계정 필요</td><td data-label="무료로 볼 수 있는 범위">기관 구독 없이는 이용 어려움</td><td data-label="학교 구독">대학 구독 필수(EBSCO·ProQuest 등 플랫폼 경유)</td></tr></tbody></table></div>
 
-  <div class="tips">
-    <h2 class="serif">색인 이용 팁</h2>
-    <div class="tip-grid">
-      <div class="tip">
-        <b>학교 계정으로 먼저 확인</b>
-        DBpia, KISS, Web of Science, ScienceDirect 같은 구독형 사이트는 소속 대학 도서관을 통해 접속하면 무료로 원문을 볼 수 있는 경우가 많습니다. 학교 도서관 홈페이지에서 원격접속(VPN) 설정을 먼저 확인하세요.
-      </div>
-      <div class="tip">
-        <b>같은 논문, 다른 경로</b>
-        유료 사이트에서 막힌 논문도 Google Scholar나 arXiv, Semantic Scholar에 저자가 올린 무료 버전(프리프린트)이 있는 경우가 있습니다. 논문 제목으로 다시 검색해보세요.
-      </div>
-      <div class="tip">
-        <b>RISS 학위논문 활용</b>
-        국내 석·박사 학위논문은 선행연구 흐름과 최신 참고문헌 목록을 파악하기 좋습니다. 관련 키워드로 최근 학위논문을 먼저 훑으면 검색 범위를 빠르게 좁힐 수 있습니다.
-      </div>
-      <div class="tip">
-        <b>인용 수로 신뢰도 가늠</b>
-        Google Scholar와 Semantic Scholar는 피인용 횟수를 함께 보여줍니다. 같은 주제의 논문이 여러 개 나올 때 인용 수와 발행 연도를 같이 보면 우선순위를 정하기 쉽습니다.
-      </div>
-    </div>
-  </div>
+<div class="sec-head"><h2>색인 이용 팁</h2><span>TIPS</span></div>
+<div class="tip-grid">
+  <div class="tip"><b>학교 계정으로 먼저 확인</b>DBpia, KISS, Web of Science, ScienceDirect 같은 구독형 사이트는 소속 대학 도서관을 통해 접속하면 무료로 원문을 볼 수 있는 경우가 많습니다. 학교 도서관 홈페이지에서 <a href="/articles/library-remote-access.html">원격접속</a> 설정을 먼저 확인하세요.</div>
+  <div class="tip"><b>같은 논문, 다른 경로</b>유료 사이트에서 막힌 논문도 Google Scholar나 arXiv, Semantic Scholar, CORE에 저자가 올린 무료 버전이 있는 경우가 있습니다. 논문 제목으로 다시 검색해 보세요.</div>
+  <div class="tip"><b>RISS 학위논문 활용</b>국내 석·박사 학위논문은 선행연구 흐름과 최신 참고문헌 목록을 파악하기 좋습니다. 관련 키워드로 최근 학위논문을 먼저 훑으면 검색 범위를 빠르게 좁힐 수 있습니다.</div>
+  <div class="tip"><b>인용 수로 신뢰도 가늠</b>Google Scholar와 Semantic Scholar는 피인용 횟수를 함께 보여 줍니다. 같은 주제의 논문이 여러 개 나올 때 인용 수와 발행 연도를 같이 보면 우선순위를 정하기 쉽습니다.</div>
+</div>
+</div>
 
-  <div class="essay">
-    <div class="essay-head">
-      <div class="drawer-tab mono"><span class="dot"></span>READING · 논문 사이트 고르는 법</div>
-      <h2 class="serif">논문 사이트, 왜 하나로는 부족할까</h2>
-    </div>
+<section class="essay" style="margin-top:64px">
+  <div class="essay-head"><div class="drawer-tab mono"><span class="dot"></span>READING · 논문 사이트 고르는 법</div><h2>논문 사이트, 왜 하나로는 부족할까</h2></div>
+  <p>처음 논문을 찾아야 하는 사람이 가장 먼저 겪는 혼란은 "어디서 찾아야 하는지" 자체를 모른다는 것입니다. RISS에 검색했더니 원하는 논문이 없고, DBpia에서는 유료로 막혀 있고, Google Scholar에서는 관련 없는 자료가 잔뜩 섞여 나옵니다. 이건 검색을 잘못해서가 아니라, 애초에 각 사이트가 커버하는 범위가 다르기 때문입니다.</p>
+  <p>국내 사이트들(RISS, DBpia, KISS, ScienceON)은 저마다 계약을 맺은 학술지와 협력 기관이 다릅니다. 어떤 학술지는 DBpia에만, 어떤 학위논문은 RISS에만 등록되어 있는 식입니다. 그래서 "국내 자료를 찾는다"는 목적이라도, 실제로는 최소 두 곳 이상을 교차로 검색해야 누락 없이 자료를 모을 수 있습니다. 해외 자료도 마찬가지입니다. 의학·생명과학은 PubMed가 사실상 표준이지만, 컴퓨터공학이나 물리학 최신 연구는 arXiv에 먼저 올라오고, 인문·사회과학 오래된 아카이브는 JSTOR가 강합니다. 분야마다 "먼저 봐야 할 사이트"가 다른 셈입니다.</p>
+  <h3>무료와 유료의 경계는 생각보다 흐릿하다</h3>
+  <p>DBpia나 KISS, Web of Science처럼 기본적으로 유료인 사이트도, 소속 대학이 기관 구독을 맺고 있으면 도서관 홈페이지를 거쳐 들어가는 것만으로 무료로 원문을 볼 수 있습니다. 반대로 RISS나 Google Scholar처럼 기본적으로 무료인 사이트도, 일부 원문은 저작권 문제로 열람이 제한된 경우가 있습니다. 즉 "이 사이트는 무료다/유료다"라고 단정하기보다는, 접속 경로(직접 접속인지, 학교 도서관을 거친 접속인지)에 따라 상황이 달라진다고 이해하는 편이 정확합니다.</p>
+  <h3>검색 순서를 정하면 시간이 줄어든다</h3>
+  <p>많은 사람이 논문을 찾을 때 Google Scholar부터 시작하는데, 이는 나쁘지 않은 선택이지만 국내 학위논문처럼 Google Scholar에 잘 잡히지 않는 자료도 있습니다. 효율을 높이려면 목적에 따라 시작점을 다르게 잡는 것이 좋습니다. 국내 선행연구를 넓게 훑어야 한다면 RISS에서 학위논문부터 시작하고, 최신 학술지 논문이 필요하다면 DBpia나 KISS를, 해외 최신 연구 동향이 필요하다면 분야에 맞는 사이트(의학은 PubMed, 이공계는 arXiv)를 먼저 확인하는 식입니다. 이 페이지의 "내 전공엔 어떤 사이트가 맞을까" 도구는 이 판단을 대신해주기 위해 만들었습니다. 더 자세한 전공별 순서는 <a href="/fields/">전공별 검색 전략</a>에 있습니다.</p>
+  <h3>한 편의 좋은 논문이 열 번의 검색보다 낫다</h3>
+  <p>키워드를 여러 번 바꿔가며 검색하는 것보다, 주제와 잘 맞는 논문 한 편을 먼저 찾은 뒤 그 논문이 인용한 문헌과 그 논문을 인용한 후속 연구를 따라가는 방식이 훨씬 효율적인 경우가 많습니다. Google Scholar와 Semantic Scholar는 이 인용 관계를 시각적으로 보여주기 때문에, 검색어를 고민하는 대신 "괜찮은 논문 한 편"을 먼저 찾는 데 시간을 쓰는 것이 결과적으로 더 빠릅니다. 두 엔진의 차이는 <a href="/compare/scholar-vs-semantic.html">비교 글</a>에 정리했습니다.</p>
+</section>
 
-    <p>처음 논문을 찾아야 하는 사람이 가장 먼저 겪는 혼란은 "어디서 찾아야 하는지" 자체를 모른다는 것입니다. RISS에 검색했더니 원하는 논문이 없고, DBpia에서는 유료로 막혀 있고, Google Scholar에서는 관련 없는 자료가 잔뜩 섞여 나옵니다. 이건 검색을 잘못해서가 아니라, 애초에 각 사이트가 커버하는 범위가 다르기 때문입니다.</p>
+<div class="sec">
+<div class="sec-head"><h2>상황별 실전 가이드</h2><span><a href="/articles/" style="color:inherit">전체 22편 보기 →</a></span></div>
+<div class="list-grid"><a class="l-card" href="/articles/free-access-methods.html"><span class="thumb"><img src="/assets/thumbs/free-access-methods.svg" alt="" width="640" height="360" loading="lazy"></span><span class="l-body"><small>PAYWALL</small><b>논문 원문이 유료로 막혔을 때, 무료로 보는 5가지 방법</b></span></a><a class="l-card" href="/articles/literature-review-guide.html"><span class="thumb"><img src="/assets/thumbs/literature-review-guide.svg" alt="" width="640" height="360" loading="lazy"></span><span class="l-body"><small>LIT REVIEW</small><b>졸업논문 참고문헌, 어디서부터 찾아야 할까</b></span></a><a class="l-card" href="/articles/english-search-tips.html"><span class="thumb"><img src="/assets/thumbs/english-search-tips.svg" alt="" width="640" height="360" loading="lazy"></span><span class="l-body"><small>ENG SEARCH</small><b>영어 논문 검색이 막막할 때 쓰는 방법</b></span></a><a class="l-card" href="/articles/citation-basics.html"><span class="thumb"><img src="/assets/thumbs/citation-basics.svg" alt="" width="640" height="360" loading="lazy"></span><span class="l-body"><small>CITATION</small><b>APA, MLA 인용 형식 기본 정리</b></span></a><a class="l-card" href="/articles/zotero-guide.html"><span class="thumb"><img src="/assets/thumbs/zotero-guide.svg" alt="" width="640" height="360" loading="lazy"></span><span class="l-body"><small>TOOLS</small><b>Zotero로 참고문헌 관리하기: 처음 설정부터 워드 연동까지</b></span></a><a class="l-card" href="/articles/plagiarism-check.html"><span class="thumb"><img src="/assets/thumbs/plagiarism-check.svg" alt="" width="640" height="360" loading="lazy"></span><span class="l-body"><small>INTEGRITY</small><b>표절검사, 무엇을 보고 어떻게 줄일까: 카피킬러·Turnitin 결과 읽는 법</b></span></a><a class="l-card" href="/articles/english-abstract.html"><span class="thumb"><img src="/assets/thumbs/english-abstract.svg" alt="" width="640" height="360" loading="lazy"></span><span class="l-body"><small>WRITING</small><b>영문초록 쓰는 법: 구조, 시제, 자주 하는 실수</b></span></a><a class="l-card" href="/articles/kci-journal-check.html"><span class="thumb"><img src="/assets/thumbs/kci-journal-check.svg" alt="" width="640" height="360" loading="lazy"></span><span class="l-body"><small>CHECK</small><b>KCI 등재지 확인하는 법: 인용 전 1분 점검</b></span></a></div>
 
-    <p>국내 사이트들(RISS, DBpia, KISS, ScienceON)은 저마다 계약을 맺은 학술지와 협력 기관이 다릅니다. 어떤 학술지는 DBpia에만, 어떤 학위논문은 RISS에만 등록되어 있는 식입니다. 그래서 "국내 자료를 찾는다"는 목적이라도, 실제로는 최소 두 곳 이상을 교차로 검색해야 누락 없이 자료를 모을 수 있습니다. 해외 자료도 마찬가지입니다. 의학·생명과학은 PubMed가 사실상 표준이지만, 컴퓨터공학이나 물리학 최신 연구는 arXiv에 먼저 올라오고, 인문·사회과학 오래된 아카이브는 JSTOR가 강합니다. 분야마다 "먼저 봐야 할 사이트"가 다른 셈입니다.</p>
+<div class="sec-head"><h2>비교 글과 도구</h2><span>COMPARE · TOOLS</span></div>
+<div class="tool-strip">
+  <a href="/compare/korean-db.html"><small>COMPARE</small><b>RISS·DBpia·KISS·KCI 비교</b><span>국내 논문 네 곳의 역할과 쓰는 순서</span></a>
+  <a href="/compare/scholar-vs-semantic.html"><small>COMPARE</small><b>Google Scholar vs Semantic Scholar</b><span>넓게 찾기와 골라 읽기</span></a>
+  <a href="/tools/citation.html"><small>TOOL</small><b>APA·MLA 인용 생성기</b><span>정보를 넣으면 두 형식을 동시에</span></a>
+  <a href="/checklist.html"><small>PRINT</small><b>문헌검색 체크리스트</b><span>빠뜨리기 쉬운 단계 점검·인쇄</span></a>
+  <a href="/glossary.html"><small>GLOSSARY</small><b>용어 사전 34개</b><span>DOI, 등재지, 엠바고, IF…</span></a>
+</div>
 
-    <h3 class="serif">무료와 유료의 경계는 생각보다 흐릿하다</h3>
-    <p>DBpia나 KISS, Web of Science처럼 기본적으로 유료인 사이트도, 소속 대학이 기관 구독을 맺고 있으면 도서관 홈페이지를 거쳐 들어가는 것만으로 무료로 원문을 볼 수 있습니다. 반대로 RISS나 Google Scholar처럼 기본적으로 무료인 사이트도, 일부 원문은 저작권 문제로 열람이 제한된 경우가 있습니다. 즉 "이 사이트는 무료다/유료다"라고 단정하기보다는, 접속 경로(직접 접속인지, 학교 도서관을 거친 접속인지)에 따라 상황이 달라진다고 이해하는 편이 정확합니다.</p>
-
-    <h3 class="serif">검색 순서를 정하면 시간이 줄어든다</h3>
-    <p>많은 사람이 논문을 찾을 때 Google Scholar부터 시작하는데, 이는 나쁘지 않은 선택이지만 국내 학위논문처럼 Google Scholar에 잘 잡히지 않는 자료도 있습니다. 효율을 높이려면 목적에 따라 시작점을 다르게 잡는 것이 좋습니다. 국내 선행연구를 넓게 훑어야 한다면 RISS에서 학위논문부터 시작하고, 최신 학술지 논문이 필요하다면 DBpia나 KISS를, 해외 최신 연구 동향이 필요하다면 분야에 맞는 사이트(의학은 PubMed, 이공계는 arXiv)를 먼저 확인하는 식입니다. 이 페이지의 "내 전공엔 어떤 사이트가 맞을까" 도구는 이 판단을 대신해주기 위해 만들었습니다.</p>
-
-    <h3 class="serif">한 편의 좋은 논문이 열 번의 검색보다 낫다</h3>
-    <p>키워드를 여러 번 바꿔가며 검색하는 것보다, 주제와 잘 맞는 논문 한 편을 먼저 찾은 뒤 그 논문이 인용한 문헌과 그 논문을 인용한 후속 연구를 따라가는 방식이 훨씬 효율적인 경우가 많습니다. Google Scholar와 Semantic Scholar는 이 인용 관계를 시각적으로 보여주기 때문에, 검색어를 고민하는 대신 "괜찮은 논문 한 편"을 먼저 찾는 데 시간을 쓰는 것이 결과적으로 더 빠릅니다.</p>
-  </div>
-
-  <div class="article-links">
-    <div class="article-links-head">
-      <div class="drawer-tab mono"><span class="dot"></span>HOW-TO ARTICLES</div>
-      <h2 class="serif">상황별 실전 가이드</h2>
-      <p class="article-links-desc">사이트 소개가 아니라, 실제로 자주 부딪히는 문제 상황을 다룬 글입니다.</p>
-    </div>
-    <div class="article-grid">
-      <a class="article-card" href="articles/free-access-methods.html">
-        <div class="article-card-tag mono">PAYWALL</div>
-        <div class="article-card-title">논문 원문이 유료로 막혔을 때<br>무료로 보는 5가지 방법</div>
-      </a>
-      <a class="article-card" href="articles/literature-review-guide.html">
-        <div class="article-card-tag mono">LIT REVIEW</div>
-        <div class="article-card-title">졸업논문 참고문헌,<br>어디서부터 찾아야 할까</div>
-      </a>
-      <a class="article-card" href="articles/english-search-tips.html">
-        <div class="article-card-tag mono">ENG SEARCH</div>
-        <div class="article-card-title">영어 논문 검색이 막막할 때<br>쓰는 방법</div>
-      </a>
-      <a class="article-card" href="articles/citation-basics.html">
-        <div class="article-card-tag mono">CITATION</div>
-        <div class="article-card-title">APA, MLA 인용 형식<br>기본 정리</div>
-      </a>
-    </div>
-  </div>
-
-  <footer class="mono">
-    <span>PAPER SITE CATALOG</span>
-    <span><a href="about.html" style="color:inherit;">사이트 소개</a> · <a href="privacy.html" style="color:inherit;">개인정보처리방침</a></span>
-  </footer>
-
+<section class="home-faq"><div class="sec-head"><h2>자주 묻는 질문</h2><span>FAQ</span></div>
+<details class="faq-item"><summary>논문은 어디서부터 찾아야 하나요?</summary><p>국내 연구는 <a href="/guides/riss.html">RISS</a>에서 최근 학위논문으로 흐름을 잡고, <a href="/guides/dbpia.html">DBpia</a>·<a href="/guides/kiss.html">KISS</a>에서 학술지 논문을 모은 뒤 <a href="/guides/kci.html">KCI</a>로 검증하는 순서를 권합니다. 해외 연구는 <a href="/guides/google-scholar.html">Google Scholar</a>로 넓게 찾고 전공 DB로 좁히세요.</p></details><details class="faq-item"><summary>유료 논문을 무료로 볼 방법이 있나요?</summary><p>학교 도서관 경유 접속, 저자 공개본 찾기(Google Scholar·Unpaywall·CORE), 국내 무료 원문(KCI·KoreaScience), 원문복사 서비스 순서로 확인하면 대부분 합법적으로 구할 수 있습니다. <a href="/articles/free-access-methods.html">무료로 보는 5가지 방법</a>을 참고하세요.</p></details><details class="faq-item"><summary>네이버 학술정보는 왜 목록에 없나요?</summary><p>네이버 학술정보는 2025년 9월 25일 서비스가 종료되었습니다. 대체 서비스는 <a href="/guides/naver-academic.html">종료 안내 페이지</a>에 정리했습니다.</p></details><details class="faq-item"><summary>이 사이트의 정보는 언제 확인한 건가요?</summary><p>모든 가이드 상단에 최종 수정일과 정보 확인일을 표시합니다. 이번 개편은 2026년 12월 19일 기준이며, 이용 조건은 바뀔 수 있으니 결제 전에는 공식 사이트에서 다시 확인해 주세요.</p></details><details class="faq-item"><summary>특정 사이트로부터 광고비를 받나요?</summary><p>아닙니다. 소개한 사이트로부터 대가를 받지 않으며, 운영 원칙은 <a href="/about.html">사이트 소개</a>에 공개했습니다.</p></details>
+</section>
+</div>
+</main>
 <script>
-const sites = [
-  {code:"KR·FREE-01", name:"RISS", url:"https://www.riss.kr", guide:"guides/riss.html", region:"국내", cost:"free", field:"전분야", cat:"kr-free",
-   desc:"한국교육학술정보원(KERIS) 운영. 국내 학위논문·학술지 논문 원문을 대학 계정 없이도 다수 무료 열람.",
-   tip:"학위논문 검색 시 '원문보기' 필터를 걸면 바로 다운로드 가능한 논문만 볼 수 있음.",
-   plus:"국내 학위논문 최다 보유", minus:"해외 자료는 거의 없음"},
-  {code:"KR·FREE-02", name:"ScienceON", url:"https://scienceon.kisti.re.kr", guide:"guides/scienceon.html", region:"국내", cost:"free", field:"이공계", cat:"kr-free",
-   desc:"KISTI 운영. 논문뿐 아니라 특허, 연구보고서, 동향 자료까지 통합 검색되는 이공계 중심 플랫폼.",
-   tip:"논문-특허 연계 검색이 강점이라 이공계 산업 동향 파악에 유용.",
-   plus:"논문+특허 통합 검색", minus:"인문·사회 자료는 상대적으로 적음"},
-  {code:"KR·FREE-03", name:"국회전자도서관", url:"https://dl.nanet.go.kr", guide:"guides/assembly-library.html", region:"국내", cost:"free", field:"전분야", cat:"kr-free",
-   desc:"국회도서관이 제공하는 학술 데이터베이스. 국내 학술지, 학위논문, 세미나 자료를 폭넓게 무료 제공.",
-   tip:"타 사이트에 없는 오래된 학위논문이나 정책 자료를 찾을 때 보완적으로 활용.",
-   plus:"오래된 자료·정책 문헌 강함", minus:"검색 UI가 다소 불편"},
-  {code:"KR·FREE-04", name:"네이버 학술정보", url:"https://academic.naver.com", guide:"guides/naver-academic.html", region:"국내", cost:"free", field:"전분야", cat:"kr-free",
-   desc:"네이버가 운영하는 학술 검색. RISS·DBpia 등 여러 DB의 서지정보를 한 번에 모아 보여줌.",
-   tip:"본문은 못 봐도 어느 사이트에 원문이 있는지 빠르게 파악하는 '검색 관문'으로 활용 가능.",
-   plus:"여러 DB 결과를 한 번에 탐색", minus:"원문은 결국 원 출처에서 열람해야 함"},
-  {code:"KR·PAID-01", name:"DBpia", url:"https://www.dbpia.co.kr", guide:"guides/dbpia.html", region:"국내", cost:"paid", field:"인문·사회", cat:"kr-paid",
-   desc:"국내 최대 규모 학술 콘텐츠 플랫폼 중 하나. 대학 기관 구독이 있으면 원문 무료, 개인 결제도 가능.",
-   tip:"소속 대학 도서관 사이트를 거쳐 접속하면 대부분 무료로 원문 열람 가능.",
-   plus:"인문·사회 학술지 수록 풍부", minus:"개인 결제 시 건당 비용 발생"},
-  {code:"KR·PAID-02", name:"KISS (한국학술정보)", url:"https://kiss.kstudy.com", guide:"guides/kiss.html", region:"국내", cost:"paid", field:"전분야", cat:"kr-paid",
-   desc:"DBpia와 함께 국내 양대 학술 DB로 꼽힘. 대학·기관 구독 기반, 개인 단건 구매도 지원.",
-   tip:"DBpia에 없는 학술지가 KISS에 있는 경우가 있어 교차 검색 추천.",
-   plus:"DBpia 보완용으로 유용", minus:"UI가 비교적 예전 스타일"},
-  {code:"GL·FREE-01", name:"Google Scholar", url:"https://scholar.google.com", guide:"guides/google-scholar.html", region:"해외", cost:"free", field:"전분야", cat:"global-free",
-   desc:"가장 널리 쓰이는 학술 검색 엔진. 피인용 수, 관련 문헌, 무료 PDF 링크까지 한 화면에서 확인.",
-   tip:"검색 결과 옆 'PDF' 링크가 뜨면 저자가 공개한 무료 버전인 경우가 많음.",
-   plus:"압도적인 커버리지, 인용 추적", minus:"품질 필터링 없이 모든 자료가 섞여 나옴"},
-  {code:"GL·FREE-02", name:"PubMed", url:"https://pubmed.ncbi.nlm.nih.gov", guide:"guides/pubmed.html", region:"해외", cost:"free", field:"의학·생명과학", cat:"global-free",
-   desc:"미국 국립의학도서관(NLM) 운영. 의학·생명과학 분야 논문 초록을 방대하게 무료 제공.",
-   tip:"본문은 유료인 경우가 많지만 'Free full text' 필터를 걸면 원문 무료 논문만 추릴 수 있음.",
-   plus:"의생명 분야 표준 DB", minus:"타 분야 자료는 다루지 않음"},
-  {code:"GL·FREE-03", name:"arXiv", url:"https://arxiv.org", guide:"guides/arxiv.html", region:"해외", cost:"free", field:"물리·수학·컴퓨터", cat:"global-free",
-   desc:"코넬대 운영 프리프린트 서버. 정식 출판 전 논문을 연구자가 직접 올리는 개방형 아카이브.",
-   tip:"최신 AI·물리학 연구 동향을 학술지 게재보다 몇 달 먼저 확인할 수 있음.",
-   plus:"최신 연구를 가장 빠르게 확인", minus:"동료 심사(peer review) 전 자료라 검증 필요"},
-  {code:"GL·FREE-04", name:"Semantic Scholar", url:"https://www.semanticscholar.org", guide:"guides/semantic-scholar.html", region:"해외", cost:"free", field:"전분야", cat:"global-free",
-   desc:"AI 기반 학술 검색 엔진. 논문 간 인용 관계를 시각화하고 핵심 요약을 자동 제공.",
-   tip:"'Highly Influential Citations' 지표로 실제로 많이 참고된 논문만 빠르게 골라낼 수 있음.",
-   plus:"AI 요약·인용 관계 시각화", minus:"일부 분야는 커버리지가 얇음"},
-  {code:"GL·FREE-05", name:"DOAJ", url:"https://doaj.org", guide:"guides/doaj.html", region:"해외", cost:"free", field:"전분야", cat:"global-free",
-   desc:"오픈 액세스 학술지만 모아놓은 디렉토리. 등재된 모든 논문 원문을 무료로 열람 가능.",
-   tip:"오픈 액세스 학술지인지 아닌지 헷갈릴 때 등재 여부를 확인하는 용도로 활용 가능.",
-   plus:"전부 무료·합법 오픈 액세스", minus:"일부 최신·인기 학술지는 미등재"},
-  {code:"GL·PAID-01", name:"Web of Science", url:"https://www.webofscience.com", guide:"guides/web-of-science.html", region:"해외", cost:"paid", field:"전분야", cat:"global-paid",
-   desc:"클래리베이트 운영. 학술지 영향력 지수(IF) 산정 기준으로도 쓰이는 권위 있는 인용 색인 DB.",
-   tip:"학교 도서관 구독이 있다면 인용 분석 기능으로 특정 주제의 핵심 논문을 빠르게 추릴 수 있음.",
-   plus:"공신력 높은 인용 지표 제공", minus:"개인 구독은 비용 부담 큼"},
-  {code:"GL·PAID-02", name:"JSTOR", url:"https://www.jstor.org", guide:"guides/jstor.html", region:"해외", cost:"paid", field:"인문·사회", cat:"global-paid",
-   desc:"인문·사회과학 분야의 오래된 학술지 아카이브까지 폭넓게 보유한 디지털 라이브러리.",
-   tip:"무료 계정으로도 월 일정 개수까지는 열람 가능한 'Register & Read' 제도가 있음.",
-   plus:"고전·희귀 학술지 아카이브 풍부", minus:"최신 호는 엠바고로 제한되는 경우 있음"},
-  {code:"SP-01", name:"PsycINFO", url:"https://www.apa.org/pubs/databases/psycinfo", guide:"guides/psycinfo.html", region:"해외", cost:"paid", field:"심리학", cat:"special",
-   desc:"미국심리학회(APA) 운영. 심리학·행동과학 분야 논문을 가장 세밀하게 분류해 검색할 수 있는 전문 DB.",
-   tip:"주제어(Subject Heading) 검색을 활용하면 같은 개념의 다른 표현까지 놓치지 않고 찾을 수 있음.",
-   plus:"심리학 분야 색인 정교함 최고 수준", minus:"기관 구독 없이는 접근 어려움"},
-];
-
-const gridCards = document.querySelectorAll('#grid .card');
-const tableRows = document.querySelectorAll('#ledgerTable tbody tr');
-
-function applyFilter(f){
-  const show = el => (f === 'all' || el.dataset.cat === f);
-  gridCards.forEach(el => { el.hidden = !show(el); });
-  tableRows.forEach(el => { el.hidden = !show(el); });
-}
-
-document.getElementById('filters').addEventListener('click', (e) => {
-  const btn = e.target.closest('.filter-btn');
-  if(!btn) return;
-  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-  btn.classList.add('active');
-  applyFilter(btn.dataset.filter);
-});
-
-// ===== 전공별 사이트 매칭 =====
-const majorMatch = {
-  psych: {
-    label: "심리학",
-    intro: "심리학은 임상·신경과학 쪽 자료는 PubMed, 국내 선행연구는 RISS가 기본입니다. 전문 DB(PsycINFO)는 기관 구독이 있을 때 가장 정교합니다.",
-    picks: [
-      {code:"GL·FREE-02", reason:"정신건강, 임상심리, 신경과학 관련 논문이 풍부한 의생명 표준 DB입니다."},
-      {code:"KR·FREE-01", reason:"국내 심리학 학위논문과 선행연구 흐름을 파악하기 가장 좋습니다."},
-      {code:"GL·FREE-01", reason:"국내외 자료를 폭넓게 훑고 싶을 때 보완용으로 함께 검색하세요."},
-      {code:"SP-01", reason:"기관 구독이 있다면, 심리학 주제어 분류가 가장 정교한 전문 DB입니다."},
-    ]
-  },
-  medical: {
-    label: "의학·간호·보건",
-    intro: "의생명 분야는 PubMed가 사실상 표준입니다. 국내 임상 사례나 간호학 연구는 RISS·DBpia를 함께 확인하세요.",
-    picks: [
-      {code:"GL·FREE-02", reason:"의학·간호·보건 분야의 기본 검색처. Free full text 필터로 무료 원문만 추릴 수 있습니다."},
-      {code:"KR·FREE-01", reason:"국내 간호학·보건학 학위논문과 임상 연구를 확인하기 좋습니다."},
-      {code:"GL·FREE-01", reason:"인용 수 기반으로 핵심 논문을 빠르게 골라낼 때 유용합니다."},
-    ]
-  },
-  eng: {
-    label: "공학·컴퓨터",
-    intro: "컴퓨터공학·AI는 arXiv에 최신 연구가 가장 먼저 올라옵니다. 특허까지 함께 봐야 한다면 ScienceON을 활용하세요.",
-    picks: [
-      {code:"GL·FREE-03", reason:"AI, 컴퓨터공학 분야 최신 연구가 정식 게재보다 먼저 공개되는 곳입니다."},
-      {code:"KR·FREE-02", reason:"논문과 특허를 함께 검색할 수 있어 기술 동향 파악에 강점이 있습니다."},
-      {code:"GL·FREE-01", reason:"인용 관계와 관련 논문 추천으로 검색 범위를 넓히기 좋습니다."},
-    ]
-  },
-  phys: {
-    label: "물리·수학",
-    intro: "물리학·수학은 arXiv가 기본 검색처입니다. 국내 이공계 동향은 ScienceON으로 보완하세요.",
-    picks: [
-      {code:"GL·FREE-03", reason:"물리학·수학 분야 프리프린트가 가장 활발하게 공유되는 아카이브입니다."},
-      {code:"GL·FREE-01", reason:"정식 게재 여부와 피인용 수를 함께 확인할 때 사용하세요."},
-      {code:"KR·FREE-02", reason:"국내 이공계 연구보고서와 기술 동향을 함께 살펴볼 수 있습니다."},
-    ]
-  },
-  humanities: {
-    label: "인문학",
-    intro: "인문학은 DBpia·RISS가 국내 자료의 중심입니다. 고전·희귀 자료가 필요하면 JSTOR를 확인하세요.",
-    picks: [
-      {code:"KR·PAID-01", reason:"인문·사회과학 학술지가 특히 풍부하게 수록돼 있습니다."},
-      {code:"KR·FREE-01", reason:"국내 인문학 학위논문과 선행연구를 무료로 확인할 수 있습니다."},
-      {code:"GL·PAID-02", reason:"고전·희귀 학술지 아카이브가 필요할 때 확인해보세요."},
-    ]
-  },
-  social: {
-    label: "사회과학",
-    intro: "사회과학은 국내 자료 중심이라면 DBpia·RISS, 해외 통계·동향 자료는 Google Scholar로 보완하는 조합이 좋습니다.",
-    picks: [
-      {code:"KR·PAID-01", reason:"정치, 행정, 사회학 등 사회과학 학술지가 폭넓게 수록돼 있습니다."},
-      {code:"KR·FREE-01", reason:"국내 사회과학 학위논문의 선행연구 흐름을 파악하기 좋습니다."},
-      {code:"GL·FREE-01", reason:"해외 사례 연구나 비교 연구가 필요할 때 함께 검색하세요."},
-    ]
-  },
-  business: {
-    label: "경영·경제",
-    intro: "경영·경제는 DBpia와 KISS를 교차 검색하는 것이 자료 누락을 줄이는 방법입니다.",
-    picks: [
-      {code:"KR·PAID-01", reason:"경영학·경제학 학술지 수록이 풍부해 기본 검색처로 적합합니다."},
-      {code:"KR·PAID-02", reason:"DBpia에 없는 학술지가 등록된 경우가 있어 교차 검색용으로 유용합니다."},
-      {code:"GL·FREE-01", reason:"해외 저널이나 최신 비즈니스 연구를 확인할 때 활용하세요."},
-    ]
-  },
-  edu: {
-    label: "교육학",
-    intro: "교육학은 국내 학위논문 비중이 커서 RISS가 특히 유용하고, DBpia로 학술지 논문을 보완하세요.",
-    picks: [
-      {code:"KR·FREE-01", reason:"교육학 학위논문이 특히 많이 등록돼 있어 우선 검색처로 적합합니다."},
-      {code:"KR·PAID-01", reason:"교육학 학술지 논문을 폭넓게 확인할 수 있습니다."},
-      {code:"GL·FREE-01", reason:"해외 교육 정책·이론 연구를 함께 살펴볼 때 활용하세요."},
-    ]
-  },
-  bio: {
-    label: "생명·자연과학",
-    intro: "생명과학은 PubMed, 자연과학 전반은 ScienceON·Google Scholar 조합을 추천합니다.",
-    picks: [
-      {code:"GL·FREE-02", reason:"생명과학·의생명 분야 연구를 폭넓게 다루는 표준 DB입니다."},
-      {code:"KR·FREE-02", reason:"국내 이공계 연구보고서와 논문·특허를 함께 검색할 수 있습니다."},
-      {code:"GL·FREE-01", reason:"최신 연구와 인용 관계를 함께 확인할 때 사용하세요."},
-    ]
-  },
-};
-
-const majorGrid = document.getElementById('majorGrid');
-const matchResult = document.getElementById('matchResult');
-
-majorGrid.addEventListener('click', (e) => {
-  const btn = e.target.closest('.major-btn');
-  if(!btn) return;
-  document.querySelectorAll('.major-btn').forEach(b => b.classList.remove('active'));
-  btn.classList.add('active');
-
-  const m = majorMatch[btn.dataset.major];
-  if(!m) return;
-
-  const itemsHtml = m.picks.map((pick, i) => {
-    const site = sites.find(s => s.code === pick.code);
-    if(!site) return '';
-    return `
-      <div class="match-item">
-        <div class="match-rank mono">${i + 1}</div>
-        <div class="match-item-body">
-          <div class="match-item-name"><a href="${site.url}" target="_blank" rel="noopener">${site.name}</a></div>
-          <div class="match-item-reason">${pick.reason}</div>
-          <div class="match-item-tags">
-            <span class="tag region">${site.region}</span>
-            <span class="tag ${site.cost}">${site.cost === 'free' ? '무료' : '구독형'}</span>
-          </div>
-        </div>
-      </div>
-    `;
-  }).join('');
-
-  matchResult.innerHTML = `
-    <div class="match-intro"><b>${m.label}</b> — ${m.intro}</div>
-    <div class="match-list">${itemsHtml}</div>
-  `;
-});
+(function(){
+var M={"psych": {"label": "심리학", "hub": "/fields/psychology.html", "intro": "심리학은 국내 연구와 해외 연구의 연결이 특히 중요한 분야입니다.", "picks": [{"n": "RISS", "u": "/guides/riss.html", "r": "학위논문 검색 시 '원문보기' 필터를 걸면 바로 다운로드 가능한 논문만 볼 수 있음."}, {"n": "DBpia", "u": "/guides/dbpia.html", "r": "소속 대학 도서관 사이트를 거쳐 접속하면 대부분 무료로 원문 열람 가능."}, {"n": "PubMed", "u": "/guides/pubmed.html", "r": "본문은 유료인 경우가 많지만 'Free full text' 필터를 걸면 원문 무료 논문만 추릴 수 있음."}, {"n": "APA PsycInfo", "u": "/guides/psycinfo.html", "r": "주제어(Subject Heading) 검색을 활용하면 같은 개념의 다른 표현까지 놓치지 않고 찾을 수 있음."}]}, "medical": {"label": "의학·간호·보건", "hub": "/fields/medical.html", "intro": "의학·간호·보건 분야는 근거 기반 실무(EBP)의 전통 때문에 검색 방법 자체가 표준화되어 있습니다.", "picks": [{"n": "PubMed", "u": "/guides/pubmed.html", "r": "본문은 유료인 경우가 많지만 'Free full text' 필터를 걸면 원문 무료 논문만 추릴 수 있음."}, {"n": "Europe PMC", "u": "/guides/europe-pmc.html", "r": "본문 전체에서 단어를 찾는 전문 검색이 돼서, 초록에 없는 실험 기법이나 데이터 이름으로도 검색 가능."}, {"n": "KoreaMed", "u": "/guides/koreamed.html", "r": "PubMed에 없는 국내 의학 학술지 논문을 찾을 때 함께 검색."}, {"n": "RISS", "u": "/guides/riss.html", "r": "학위논문 검색 시 '원문보기' 필터를 걸면 바로 다운로드 가능한 논문만 볼 수 있음."}]}, "eng": {"label": "공학·컴퓨터", "hub": "/fields/engineering.html", "intro": "공학과 컴퓨터과학은 학회 논문의 비중이 크고 연구 속도가 빠른 분야입니다.", "picks": [{"n": "arXiv", "u": "/guides/arxiv.html", "r": "최신 AI·물리학 연구 동향을 학술지 게재보다 몇 달 먼저 확인할 수 있음."}, {"n": "IEEE Xplore", "u": "/guides/ieee-xplore.html", "r": "학회 논문(Conferences)과 학술지(Journals)를 나눠 보면 최신성과 완성도를 구분하기 쉬움."}, {"n": "ACM Digital Library", "u": "/guides/acm-dl.html", "r": "CHI, SIGGRAPH 같은 ACM 주관 학회 논문을 찾을 때 출발점."}, {"n": "ScienceON", "u": "/guides/scienceon.html", "r": "논문-특허 연계 검색이 강점이라 이공계 산업 동향 파악에 유용."}]}, "phys": {"label": "물리·수학", "hub": "/fields/physics-math.html", "intro": "물리학과 수학은 프리프린트 문화가 가장 오래된 분야입니다.", "picks": [{"n": "arXiv", "u": "/guides/arxiv.html", "r": "최신 AI·물리학 연구 동향을 학술지 게재보다 몇 달 먼저 확인할 수 있음."}, {"n": "Google Scholar", "u": "/guides/google-scholar.html", "r": "검색 결과 옆 'PDF' 링크가 뜨면 저자가 공개한 무료 버전인 경우가 많음."}, {"n": "Semantic Scholar", "u": "/guides/semantic-scholar.html", "r": "'Highly Influential Citations' 지표로 실제로 많이 참고된 논문만 빠르게 골라낼 수 있음."}, {"n": "Web of Science", "u": "/guides/web-of-science.html", "r": "학교 도서관 구독이 있다면 인용 분석 기능으로 특정 주제의 핵심 논문을 빠르게 추릴 수 있음."}]}, "humanities": {"label": "인문학", "hub": "/fields/humanities.html", "intro": "인문학은 학술지 논문만큼 단행본과 1차 사료가 중요한 분야입니다.", "picks": [{"n": "DBpia", "u": "/guides/dbpia.html", "r": "소속 대학 도서관 사이트를 거쳐 접속하면 대부분 무료로 원문 열람 가능."}, {"n": "RISS", "u": "/guides/riss.html", "r": "학위논문 검색 시 '원문보기' 필터를 걸면 바로 다운로드 가능한 논문만 볼 수 있음."}, {"n": "국립중앙도서관", "u": "/guides/nl-korea.html", "r": "학위논문 원본 확인이나 오래된 단행본·고문헌이 필요할 때 마지막으로 확인하는 곳."}, {"n": "JSTOR", "u": "/guides/jstor.html", "r": "무료 개인 계정으로 30일마다 최대 10편까지 온라인으로 읽을 수 있음(2026년 12월 공식 안내 기준)."}]}, "social": {"label": "사회과학", "hub": "/fields/social.html", "intro": "사회과학은 국내 맥락의 연구가 중요하면서도 해외 이론과 비교 연구가 활발한 분야입니다.", "picks": [{"n": "DBpia", "u": "/guides/dbpia.html", "r": "소속 대학 도서관 사이트를 거쳐 접속하면 대부분 무료로 원문 열람 가능."}, {"n": "RISS", "u": "/guides/riss.html", "r": "학위논문 검색 시 '원문보기' 필터를 걸면 바로 다운로드 가능한 논문만 볼 수 있음."}, {"n": "국회전자도서관", "u": "/guides/assembly-library.html", "r": "타 사이트에 없는 오래된 학위논문이나 정책 자료를 찾을 때 보완적으로 활용."}, {"n": "KOSSDA", "u": "/guides/kossda.html", "r": "직접 설문을 돌리기 어려운 학부·석사 연구라면 공개 원자료로 2차 분석 주제를 잡아볼 수 있음."}]}, "business": {"label": "경영·경제", "hub": "/fields/business.html", "intro": "경영·경제 분야는 국내 학술지가 DBpia와 KISS에 나뉘어 있어 교차 검색이 특히 중요합니다.", "picks": [{"n": "DBpia", "u": "/guides/dbpia.html", "r": "소속 대학 도서관 사이트를 거쳐 접속하면 대부분 무료로 원문 열람 가능."}, {"n": "KISS", "u": "/guides/kiss.html", "r": "DBpia에 없는 학술지가 KISS에 있는 경우가 있어 교차 검색 추천."}, {"n": "SSRN", "u": "/guides/ssrn.html", "r": "경제학·재무 분야는 학술지 게재까지 오래 걸려서 SSRN 워킹페이퍼가 최신 동향을 가장 빨리 보여줌."}, {"n": "Google Scholar", "u": "/guides/google-scholar.html", "r": "검색 결과 옆 'PDF' 링크가 뜨면 저자가 공개한 무료 버전인 경우가 많음."}]}, "edu": {"label": "교육학", "hub": "/fields/education.html", "intro": "교육학은 국내 학위논문 비중이 큰 분야라 RISS가 특히 유용합니다.", "picks": [{"n": "RISS", "u": "/guides/riss.html", "r": "학위논문 검색 시 '원문보기' 필터를 걸면 바로 다운로드 가능한 논문만 볼 수 있음."}, {"n": "DBpia", "u": "/guides/dbpia.html", "r": "소속 대학 도서관 사이트를 거쳐 접속하면 대부분 무료로 원문 열람 가능."}, {"n": "ERIC", "u": "/guides/eric.html", "r": "'Full text available on ERIC'과 'Peer reviewed only'를 함께 체크하면 무료 원문 + 심사 논문만 남음."}, {"n": "KCI", "u": "/guides/kci.html", "r": "논문을 인용하기 전 학술지 이름으로 검색해 KCI 등재지인지 먼저 확인하면 신뢰도를 가늠하기 쉬움."}]}, "bio": {"label": "생명·자연과학", "hub": "/fields/bio.html", "intro": "생명과학과 자연과학은 PubMed와 Europe PMC가 중심이고, 최신 연구는 bioRxiv 같은 프리프린트로 먼저 공개됩니다.", "picks": [{"n": "PubMed", "u": "/guides/pubmed.html", "r": "본문은 유료인 경우가 많지만 'Free full text' 필터를 걸면 원문 무료 논문만 추릴 수 있음."}, {"n": "Europe PMC", "u": "/guides/europe-pmc.html", "r": "본문 전체에서 단어를 찾는 전문 검색이 돼서, 초록에 없는 실험 기법이나 데이터 이름으로도 검색 가능."}, {"n": "Google Scholar", "u": "/guides/google-scholar.html", "r": "검색 결과 옆 'PDF' 링크가 뜨면 저자가 공개한 무료 버전인 경우가 많음."}, {"n": "KoreaScience", "u": "/guides/koreascience.html", "r": "DBpia·KISS 구독이 없을 때 이공계 국내 학회지 원문을 무료로 찾는 우회로로 좋음."}]}}, T={"undergrad": {"label": "학부 과제", "intro": "학부 과제는 많이 찾기보다 정확하게 쓰는 것이 중요합니다. 국내 학술지 논문 몇 편과 인용 형식부터 챙기세요.", "picks": [{"n": "RISS", "u": "/guides/riss.html", "r": "한국교육학술정보원(KERIS) 운영. 국내 학위논문·학술지 논문 원문을 대학 계정 없이도 다수 무료 열람."}, {"n": "DBpia", "u": "/guides/dbpia.html", "r": "국내 최대 규모 학술 콘텐츠 플랫폼 중 하나. 대학 기관 구독이 있으면 원문 무료, 개인 결제도 가능."}, {"n": "KCI", "u": "/guides/kci.html", "r": "한국연구재단이 운영하는 국내 학술지 인용 색인. 등재(후보)지 여부와 피인용 지수를 확인하고 일부 원문을 무료로 받을 수 있음."}, {"n": "Google Scholar", "u": "/guides/google-scholar.html", "r": "가장 널리 쓰이는 학술 검색 엔진. 피인용 수, 관련 문헌, 무료 PDF 링크까지 한 화면에서 확인."}], "arts": [{"n": "학부 과제에 논문 인용하는 법: 처음 쓰는 리포트 기준", "u": "/articles/undergrad-report.html"}, {"n": "APA, MLA 인용 형식 기본 정리", "u": "/articles/citation-basics.html"}, {"n": "논문 원문이 유료로 막혔을 때, 무료로 보는 5가지 방법", "u": "/articles/free-access-methods.html"}]}, "thesis": {"label": "졸업논문", "intro": "학위논문으로 흐름을 잡고, DBpia·KISS로 학술지 논문을 모은 뒤 KCI로 검증하는 순서가 기본입니다.", "picks": [{"n": "RISS", "u": "/guides/riss.html", "r": "한국교육학술정보원(KERIS) 운영. 국내 학위논문·학술지 논문 원문을 대학 계정 없이도 다수 무료 열람."}, {"n": "DBpia", "u": "/guides/dbpia.html", "r": "국내 최대 규모 학술 콘텐츠 플랫폼 중 하나. 대학 기관 구독이 있으면 원문 무료, 개인 결제도 가능."}, {"n": "KISS", "u": "/guides/kiss.html", "r": "DBpia와 함께 국내 양대 학술 DB로 꼽힘. 대학·기관 구독 기반, 개인 단건 구매도 지원."}, {"n": "KCI", "u": "/guides/kci.html", "r": "한국연구재단이 운영하는 국내 학술지 인용 색인. 등재(후보)지 여부와 피인용 지수를 확인하고 일부 원문을 무료로 받을 수 있음."}], "arts": [{"n": "졸업논문 참고문헌, 어디서부터 찾아야 할까", "u": "/articles/literature-review-guide.html"}, {"n": "졸업논문 일정 짜기: 한 학기 16주 역산 계획표", "u": "/articles/thesis-timeline.html"}, {"n": "선행연구 정리표 만드는 법: 엑셀 한 장으로 문헌고찰 끝내기", "u": "/articles/lit-matrix.html"}]}, "grad": {"label": "대학원 연구", "intro": "대학원에서는 꾸준히 따라가는 루틴이 중요합니다. 넓게 찾고, 골라 읽고, 알림으로 따라가세요.", "picks": [{"n": "Google Scholar", "u": "/guides/google-scholar.html", "r": "가장 널리 쓰이는 학술 검색 엔진. 피인용 수, 관련 문헌, 무료 PDF 링크까지 한 화면에서 확인."}, {"n": "Semantic Scholar", "u": "/guides/semantic-scholar.html", "r": "AI 기반 학술 검색 엔진. 논문 간 인용 관계를 시각화하고 핵심 요약을 자동 제공."}, {"n": "Web of Science", "u": "/guides/web-of-science.html", "r": "클래리베이트 운영. 학술지 영향력 지수(IF) 산정 기준으로도 쓰이는 권위 있는 인용 색인 DB."}, {"n": "Scopus", "u": "/guides/scopus.html", "r": "Elsevier의 초록·인용 데이터베이스. 품질 심사를 거친 학술지를 폭넓게 색인하고 CiteScore 지표 제공."}], "arts": [{"n": "대학원 첫 학기 문헌 검색 루틴 만들기", "u": "/articles/graduate-first-semester.html"}, {"n": "새 논문 알림 받기: Google Scholar·PubMed·학술지 알림 설정", "u": "/articles/citation-alerts.html"}, {"n": "논문 빠르게 읽는 법: 세 번에 나눠 읽기", "u": "/articles/reading-papers.html"}]}, "work": {"label": "실무 조사", "intro": "실무 보고서는 짧은 시간에 믿을 만한 근거를 확보하는 것이 목표입니다. 보고서·통계·무료 원문부터 보세요.", "picks": [{"n": "ScienceON", "u": "/guides/scienceon.html", "r": "KISTI 운영. 논문뿐 아니라 특허, 연구보고서, 동향 자료까지 통합 검색되는 이공계 중심 플랫폼."}, {"n": "국회전자도서관", "u": "/guides/assembly-library.html", "r": "국회도서관이 제공하는 학술 데이터베이스. 국내 학술지, 학위논문, 세미나 자료를 폭넓게 무료 제공."}, {"n": "Google Scholar", "u": "/guides/google-scholar.html", "r": "가장 널리 쓰이는 학술 검색 엔진. 피인용 수, 관련 문헌, 무료 PDF 링크까지 한 화면에서 확인."}, {"n": "AccessON", "u": "/guides/accesson.html", "r": "KISTI가 운영하는 국가 오픈액세스 플랫폼. 국내외 무료 공개 학술 논문을 모아 검색."}], "arts": [{"n": "실무자를 위한 자료 조사: 논문·연구보고서·통계 찾는 법", "u": "/articles/work-research.html"}, {"n": "논문 원문이 유료로 막혔을 때, 무료로 보는 5가지 방법", "u": "/articles/free-access-methods.html"}, {"n": "AND·OR·NOT과 따옴표로 검색식 만드는 법", "u": "/articles/boolean-search.html"}]}, "paywall": {"label": "원문이 막혔을 때", "intro": "결제하기 전에 학교 도서관 경유, 저자 공개본, 국내 무료 원문을 차례로 확인하세요.", "picks": [{"n": "Unpaywall", "u": "/guides/unpaywall.html", "r": "논문 페이지에서 합법적인 무료 버전(저자 공개본·OA)이 있는지 자동으로 알려주는 브라우저 확장."}, {"n": "CORE", "u": "/guides/core.html", "r": "세계 각국 대학·기관 리포지터리의 오픈액세스 논문 전문을 모은 검색 엔진."}, {"n": "KCI", "u": "/guides/kci.html", "r": "한국연구재단이 운영하는 국내 학술지 인용 색인. 등재(후보)지 여부와 피인용 지수를 확인하고 일부 원문을 무료로 받을 수 있음."}, {"n": "KoreaScience", "u": "/guides/koreascience.html", "r": "KISTI가 운영하는 국내 과학기술 학술지 원문 서비스. 수록 논문을 가입 없이 무료로 열람."}], "arts": [{"n": "논문 원문이 유료로 막혔을 때, 무료로 보는 5가지 방법", "u": "/articles/free-access-methods.html"}, {"n": "학교 도서관 원격접속 쓰는 법: 집에서 DBpia·해외 DB 무료로", "u": "/articles/library-remote-access.html"}, {"n": "DOI란? 논문 주소로 원문 찾고 인용하는 법", "u": "/articles/doi-guide.html"}]}};
+var res=document.getElementById('matchResult');
+function e(s){return s.replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function show(d,extra){res.innerHTML='<p class="match-intro">'+e(d.intro)+'</p><div class="match-list">'+d.picks.map(function(p,i){return '<div class="match-item"><span class="match-rank">'+String(i+1).padStart(2,'0')+'</span><b><a href="'+p.u+'">'+e(p.n)+'</a></b><p>'+e(p.r)+'</p></div>';}).join('')+'</div>'+extra;}
+function press(grid,btn){document.querySelectorAll('#majorGrid .chip,#sitGrid .chip').forEach(function(b){b.setAttribute('aria-pressed','false');});btn.setAttribute('aria-pressed','true');}
+document.getElementById('majorGrid').addEventListener('click',function(ev){var b=ev.target.closest('.chip');if(!b)return;press('m',b);var d=M[b.dataset.major];show(d,'<p class="match-more"><a href="'+d.hub+'">'+e(d.label)+' 검색 전략 자세히 보기 →</a></p>');});
+document.getElementById('sitGrid').addEventListener('click',function(ev){var b=ev.target.closest('.chip');if(!b)return;press('s',b);var d=T[b.dataset.sit];show(d,'<p class="match-more">함께 읽기: '+d.arts.map(function(a){return '<a href="'+a.u+'">'+e(a.n)+'</a>';}).join(' · ')+'</p>');});
+var tM=document.getElementById('tabMajor'),tS=document.getElementById('tabSit'),pM=document.getElementById('paneMajor'),pS=document.getElementById('paneSit');
+function tab(w){var m=w==='major';tM.setAttribute('aria-selected',m);tS.setAttribute('aria-selected',!m);pM.hidden=!m;pS.hidden=m;res.innerHTML='';}
+tM.addEventListener('click',function(){tab('major');});tS.addEventListener('click',function(){tab('sit');});
+document.querySelectorAll('[data-open]').forEach(function(a){a.addEventListener('click',function(){tab(a.dataset.open);});});
+var cards=document.querySelectorAll('#grid .card'),rows=document.querySelectorAll('#ledger tbody tr'),cnt=document.getElementById('resultCount'),more=document.getElementById('moreBtn'),expanded=false,cur='all';
+function match(el,f){return f==='all'||(f==='special'?el.dataset.special==='1':el.dataset.cat===f);}
+function apply(){var n=0,shown=0,hiddenMore=0;cards.forEach(function(c){var ok=match(c,cur);if(ok)n++;var collapse=cur==='all'&&!expanded&&c.dataset.more;c.hidden=!ok||!!collapse;if(ok&&collapse)hiddenMore++;if(!c.hidden)shown++;});
+rows.forEach(function(r){r.hidden=!match(r,cur);});cnt.textContent='31곳 중 '+n+'곳'+(hiddenMore?' (그중 '+shown+'곳 표시)':' 표시');more.parentNode.hidden=!hiddenMore;}
+document.getElementById('filters').addEventListener('click',function(ev){var b=ev.target.closest('.chip');if(!b)return;document.querySelectorAll('#filters .chip').forEach(function(x){x.setAttribute('aria-pressed','false');});b.setAttribute('aria-pressed','true');cur=b.dataset.filter;apply();});
+more.addEventListener('click',function(){expanded=true;more.setAttribute('aria-expanded','true');apply();});
+apply();
+})();
 </script>
+<footer class="site-footer mono">
+  <div class="foot-grid">
+    <div><b>PAPER SITE CATALOG</b><p>국내·해외 학술 데이터베이스 색인과 이용 가이드. 특정 사이트로부터 대가를 받지 않습니다.</p></div>
+    <div><b>둘러보기</b><a href="/">전체 카탈로그</a><a href="/fields/">전공별 검색 전략</a><a href="/articles/">실전 가이드</a><a href="/compare/korean-db.html">비교 글</a></div>
+    <div><b>도구</b><a href="/tools/citation.html">APA·MLA 인용 생성기</a><a href="/checklist.html">문헌검색 체크리스트</a><a href="/glossary.html">용어 사전</a><a href="/search.html">사이트 검색</a></div>
+    <div><b>운영</b><a href="/about.html">사이트 소개</a><a href="/contact.html">문의·정정 요청</a><a href="/terms.html">이용약관·면책</a><a href="/privacy.html">개인정보처리방침</a></div>
+  </div>
+  <div class="foot-bottom"><span>© 2026 논문 사이트 카탈로그</span><span>문의 yjw2172@naver.com</span></div>
+</footer>
+<button class="totop" id="totop" type="button" aria-label="맨 위로">↑</button>
+<script src="/assets/site.js" defer></script>
 </body>
 </html>

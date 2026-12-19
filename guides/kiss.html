@@ -3,231 +3,120 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>KISS(한국학술정보) 활용 가이드 | 논문 사이트 카탈로그</title>
-<meta name="description" content="DBpia와 함께 국내 양대 학술 DB로 꼽히는 KISS 이용법과 검색 팁을 정리했습니다.">
+<title>KISS 사용법과 이용 팁 — 무료 범위·검색 예시 정리 | 논문 사이트 카탈로그</title>
+<meta name="description" content="KISS(한국학술정보) 이용 가이드. DBpia와 함께 국내 양대 학술 DB로 꼽힘. 대학·기관 구독 기반, 개인 단건 구매도 지원. 무료 범위, 회원가입, 실제 검색 예시와 자주 하는 실수를 정리했습니다.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://paper-site-catalog.vercel.app/guides/kiss.html">
 <meta property="og:type" content="article">
-<meta property="og:site_name" content="논문 사이트 카탈로그">
-<meta property="og:locale" content="ko_KR">
-<meta property="og:title" content="KISS(한국학술정보) 활용 가이드">
-<meta property="og:description" content="DBpia와 함께 국내 양대 학술 DB로 꼽히는 KISS 이용법과 검색 팁을 정리했습니다.">
+<meta property="og:title" content="KISS 사용법과 이용 팁 — 무료 범위·검색 예시 정리 | 논문 사이트 카탈로그">
+<meta property="og:description" content="KISS(한국학술정보) 이용 가이드. DBpia와 함께 국내 양대 학술 DB로 꼽힘. 대학·기관 구독 기반, 개인 단건 구매도 지원. 무료 범위, 회원가입, 실제 검색 예시와 자주 하는 실수를 정리했습니다.">
 <meta property="og:url" content="https://paper-site-catalog.vercel.app/guides/kiss.html">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="논문 사이트 카탈로그">
 <meta property="og:image" content="https://paper-site-catalog.vercel.app/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="KISS(한국학술정보) 활용 가이드">
-<meta name="twitter:description" content="DBpia와 함께 국내 양대 학술 DB로 꼽히는 KISS 이용법과 검색 팁을 정리했습니다.">
+<meta name="twitter:title" content="KISS 사용법과 이용 팁 — 무료 범위·검색 예시 정리 | 논문 사이트 카탈로그">
+<meta name="twitter:description" content="KISS(한국학술정보) 이용 가이드. DBpia와 함께 국내 양대 학술 DB로 꼽힘. 대학·기관 구독 기반, 개인 단건 구매도 지원. 무료 범위, 회원가입, 실제 검색 예시와 자주 하는 실수를 정리했습니다.">
 <meta name="twitter:image" content="https://paper-site-catalog.vercel.app/og-image.png">
+<meta name="theme-color" content="#221f1a">
+<script>(function(){try{var t=localStorage.getItem('psTheme');if(!t){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600;700;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
-<style>
-  :root{
-    --paper:#e9e3d3; --card:#f7f3e6; --ink:#221f1a; --ink-soft:#5c5646;
-    --stamp:#a4382b; --teal:#2c5a4d; --line:#c5bb9e; --gold:#a9822f;
-  }
-  *{box-sizing:border-box; margin:0; padding:0;}
-  body{
-    background:var(--paper);
-    background-image:repeating-linear-gradient(0deg, rgba(0,0,0,0.015) 0px, rgba(0,0,0,0.015) 1px, transparent 1px, transparent 3px);
-    color:var(--ink); font-family:'Pretendard', sans-serif; line-height:1.75;
-    -webkit-font-smoothing:antialiased;
-  }
-  .mono{font-family:'IBM Plex Mono', monospace; letter-spacing:0.02em;}
-  .serif{font-family:'Noto Serif KR', serif;}
-  .sitenav{background:var(--ink); color:var(--paper);}
-  .sitenav-inner{max-width:1040px; margin:0 auto; padding:14px 28px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; font-size:12px;}
-  .sitenav-inner .brand{color:var(--paper); text-decoration:none; letter-spacing:0.06em; font-weight:600;}
-  .sitenav-links{display:flex; gap:18px;}
-  .sitenav-links a{color:#cfc7ac; text-decoration:none; transition:color .12s ease;}
-  .sitenav-links a:hover{color:var(--paper);}
-
-  .page{max-width:720px; margin:0 auto; padding:56px 28px 80px;}
-  .drawer-tab{display:inline-flex; align-items:center; gap:10px; background:var(--ink); color:var(--paper); padding:7px 16px 7px 14px; font-size:12.5px; letter-spacing:0.14em; border-radius:2px 2px 0 0;}
-  .drawer-tab .dot{width:6px;height:6px;border-radius:50%;background:var(--stamp);}
-  .tags{margin:14px 0 0; display:flex; gap:6px; flex-wrap:wrap;}
-  .tag{font-family:'IBM Plex Mono', monospace; font-size:10.5px; padding:2px 7px; border-radius:2px; border:1px solid currentColor;}
-  .tag.free{color:var(--teal);}
-  .tag.paid{color:var(--stamp);}
-  .tag.region{color:var(--ink-soft); border-color:var(--line);}
-  h1{
-    font-family:'Noto Serif KR', serif; font-size:clamp(28px,5vw,42px); font-weight:900;
-    margin-top:16px; border-top:3px solid var(--ink); border-bottom:1px solid var(--ink); padding:18px 0 20px;
-  }
-  h2{font-family:'Noto Serif KR', serif; font-size:19px; font-weight:700; margin:34px 0 12px;}
-  p{color:var(--ink-soft); font-size:14.5px; margin-bottom:14px;}
-  ol, ul{margin:0 0 16px 20px;}
-  li{color:var(--ink-soft); font-size:14.5px; margin-bottom:8px;}
-  li b{color:var(--ink);}
-  .callout{background:var(--card); border:1px solid var(--line); border-left:3px solid var(--gold); padding:14px 18px; font-size:13.5px; color:var(--ink-soft); margin:18px 0;}
-  .callout b{color:var(--ink);}
-  .backlink{
-    display:inline-block; margin-top:36px; font-family:'IBM Plex Mono', monospace; font-size:12px;
-    color:var(--ink-soft); text-decoration:none; border-bottom:1px solid var(--line); padding-bottom:2px;
-  }
-  .backlink:hover{color:var(--stamp); border-color:var(--stamp);}
-  a.inline{color:var(--stamp); text-decoration:none; border-bottom:1px solid currentColor;}
-  footer{max-width:1040px; margin:20px auto 0; padding:20px 28px 60px; border-top:1px solid var(--line); font-family:'IBM Plex Mono', monospace; font-size:11.5px; color:var(--ink-soft); display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px;}
-  footer a{color:inherit;}
-  @media (max-width:560px){ .page{padding:44px 18px 60px;} }
-
-  .extra{margin-top:8px;}
-  .extra h2{font-family:'Noto Serif KR', serif; font-size:19px; font-weight:700; margin:34px 0 12px; color:var(--ink);}
-  .extra p, .extra li{font-size:14.5px; color:var(--ink-soft); line-height:1.8;}
-  .extra ol, .extra ul{margin:0 0 16px 20px;}
-  .extra li{margin-bottom:10px;}
-  .extra li b{color:var(--ink);}
-  .extra table{width:100%; border-collapse:collapse; margin:14px 0 18px; font-size:13.5px;}
-  .extra th{text-align:left; font-family:'IBM Plex Mono', monospace; font-size:11px; letter-spacing:0.05em; color:var(--ink-soft); padding:8px 10px; border-bottom:1px solid var(--line);}
-  .extra td{padding:10px; border-bottom:1px solid var(--line); color:var(--ink-soft); vertical-align:top;}
-  .extra td a, .extra li a{color:var(--stamp); text-decoration:none; border-bottom:1px solid currentColor;}
-  @media (max-width:560px){ .extra table{font-size:12.5px;} }
-
-  .crumbs{font-family:'IBM Plex Mono', monospace; font-size:11.5px; color:var(--ink-soft); margin-bottom:16px;}
-  .crumbs a{color:var(--ink-soft); text-decoration:none; border-bottom:1px solid var(--line);}
-  .crumbs a:hover{color:var(--stamp); border-color:var(--stamp);}
-  .answer-box{background:var(--card); border:1px solid var(--line); border-left:3px solid var(--teal); padding:16px 18px; margin:22px 0 18px;}
-  .answer-q{font-family:'Noto Serif KR', serif; font-weight:700; font-size:15.5px; color:var(--ink); margin-bottom:8px;}
-  .answer-a{font-size:14.5px; color:var(--ink); line-height:1.8; margin:0;}
-  .answer-meta{margin-top:12px; padding-top:10px; border-top:1px dashed var(--line); font-family:'IBM Plex Mono', monospace; font-size:11px; color:var(--ink-soft); line-height:1.7;}
-  .answer-meta a{color:inherit;}
-  .answer-wrap{max-width:1040px; margin:0 auto 28px; padding:0 28px;}
-  @media (max-width:560px){ .answer-wrap{padding:0 18px;} }
-</style>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2557338953436433" crossorigin="anonymous"></script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Article",
-      "headline": "KISS(한국학술정보) 활용 가이드",
-      "description": "DBpia와 함께 국내 양대 학술 DB로 꼽히는 KISS 이용법과 검색 팁을 정리했습니다.",
-      "inLanguage": "ko",
-      "datePublished": "2026-07-23",
-      "dateModified": "2026-10-24",
-      "mainEntityOfPage": "https://paper-site-catalog.vercel.app/guides/kiss.html",
-      "author": {
-        "@type": "Organization",
-        "name": "논문 사이트 카탈로그",
-        "url": "https://paper-site-catalog.vercel.app/"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "논문 사이트 카탈로그",
-        "url": "https://paper-site-catalog.vercel.app/"
-      }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "홈",
-          "item": "https://paper-site-catalog.vercel.app/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "KISS 가이드",
-          "item": "https://paper-site-catalog.vercel.app/guides/kiss.html"
-        }
-      ]
-    }
-  ]
-}
-</script>
+<link rel="stylesheet" href="/assets/site.css">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2557338953436433" crossorigin="anonymous"></script>
+<meta name="naver-site-verification" content="5bc42d00440c7d9f6a1455c8e5e72f6d15322397" />
+<meta name="naver-site-verification" content="3a4fc406ed6d85d32c9e0fa7ed8bb852d6d746f3" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "KISS 가이드", "description": "KISS(한국학술정보) 이용 가이드. DBpia와 함께 국내 양대 학술 DB로 꼽힘. 대학·기관 구독 기반, 개인 단건 구매도 지원. 무료 범위, 회원가입, 실제 검색 예시와 자주 하는 실수를 정리했습니다.", "inLanguage": "ko", "datePublished": "2026-10-24", "dateModified": "2026-12-19", "articleSection": "사이트 가이드", "mainEntityOfPage": "https://paper-site-catalog.vercel.app/guides/kiss.html", "image": "https://paper-site-catalog.vercel.app/og-image.png", "author": {"@type": "Organization", "name": "논문 사이트 카탈로그 편집", "url": "https://paper-site-catalog.vercel.app/about.html"}, "publisher": {"@type": "Organization", "name": "논문 사이트 카탈로그", "url": "https://paper-site-catalog.vercel.app/", "logo": {"@type": "ImageObject", "url": "https://paper-site-catalog.vercel.app/apple-touch-icon.png"}}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://paper-site-catalog.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "사이트 가이드", "item": "https://paper-site-catalog.vercel.app/#catalog"}, {"@type": "ListItem", "position": 3, "name": "KISS 가이드", "item": "https://paper-site-catalog.vercel.app/guides/kiss.html"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "DBpia와 KISS 중 하나만 쓰면 안 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "학회마다 계약한 플랫폼이 달라서 한 곳만 보면 논문을 놓칠 수 있습니다. 차이는 RISS·DBpia·KISS 비교에 자세히 정리했습니다."}}, {"@type": "Question", "name": "KISS 논문을 개인이 살 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "개인 회원 단건 구매를 지원합니다. 다만 결제 전에 소속 학교나 가까운 공공도서관의 구독 여부를 먼저 확인하는 것이 좋습니다."}}]}</script>
+
 </head>
 <body>
-
-  <nav class="sitenav mono">
-    <div class="sitenav-inner">
-      <a href="/" class="brand">논문 사이트 카탈로그</a>
-      <div class="sitenav-links">
-        <a href="/">홈</a>
-        <a href="../about.html">사이트 소개</a>
-        <a href="../privacy.html">개인정보처리방침</a>
-      </div>
+<a class="skip" href="#main">본문 바로가기</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<nav class="sitenav mono" aria-label="주 메뉴">
+  <div class="sitenav-inner">
+    <a href="/" class="brand">논문 사이트 카탈로그</a>
+    <div class="sitenav-links"><a href="/">홈</a><a href="/fields/">전공별</a><a href="/articles/">실전 가이드</a><a href="/glossary.html">용어 사전</a><a href="/tools/citation.html">인용 생성기</a><a href="/about.html">사이트 소개</a></div>
+    <div class="nav-tools">
+      <form class="nav-search" action="/search.html" role="search"><label class="sr" for="navq">사이트 검색</label><input id="navq" name="q" type="search" placeholder="사이트·가이드 검색"><button type="submit" aria-label="검색">⌕</button></form>
+      <button class="theme-btn" id="themeBtn" type="button" aria-label="다크모드 전환"><span class="t-light">☾</span><span class="t-dark">☀</span></button>
     </div>
-  </nav>
-
-  <div class="page">
-    <nav class="crumbs" aria-label="breadcrumb"><a href="/">홈</a> › KISS 가이드</nav>
-    <div class="drawer-tab mono"><span class="dot"></span>GUIDE · KR·PAID-02</div>
-    <div class="tags"><span class="tag region">국내</span><span class="tag paid">구독형</span><span class="tag region">전분야</span></div>
-    <h1>KISS(한국학술정보) 활용 가이드</h1>
-    <div class="answer-box">
-      <div class="answer-q">Q. KISS와 DBpia는 무엇이 다른가요?</div>
-      <p class="answer-a">둘 다 국내 학술지 논문 플랫폼이지만 수록 학술지가 완전히 겹치지 않아서, 한쪽에서 못 찾은 논문이 다른 쪽에 있을 수 있습니다. 같은 키워드로 두 곳을 모두 검색하는 것이 누락을 줄이는 방법입니다.</p>
-      <div class="answer-meta">최종 수정 <time datetime="2026-10-24">2026-10-24</time> · 논문 사이트 카탈로그 운영 · 정보가 다르면 <a href="mailto:yjw2172@naver.com">yjw2172@naver.com</a>로 알려주세요.</div>
-    </div>
-
-    <p>KISS(한국학술정보, Korean studies Information Service System)는 DBpia와 함께 국내를 대표하는 학술 콘텐츠 플랫폼입니다. 대학·기관 구독을 기반으로 운영되며, 개인 단건 구매도 지원합니다.</p>
-
-    <h2>DBpia와 무엇이 다른가</h2>
-    <p>두 사이트는 성격이 비슷하지만 <b>수록된 학술지 목록이 완전히 겹치지는 않습니다.</b> 어떤 학술지는 DBpia에만, 어떤 학술지는 KISS에만 등록되어 있는 경우가 있어, 원하는 논문을 한쪽에서 못 찾았다면 반드시 다른 쪽에서도 검색해보는 것이 좋습니다. 실무적으로는 두 사이트를 <b>서로 보완재</b>로 생각하고 함께 활용하는 것이 자료 누락을 줄이는 방법입니다.</p>
-
-    <h2>무료로 이용하는 방법</h2>
-    <ol>
-      <li><b>소속 대학 도서관을 거쳐 접속한다.</b> DBpia와 마찬가지로, 학교가 KISS와 기관 구독 계약을 맺고 있다면 도서관 사이트의 데이터베이스 목록을 통해 들어가야 무료로 원문이 열립니다.</li>
-      <li><b>원격접속(VPN) 설정을 확인한다.</b> 학교 밖에서 접속할 때 기관 구독 혜택을 받으려면 대학의 원격접속 시스템을 거쳐야 합니다.</li>
-      <li><b>졸업생이거나 소속 기관이 없는 경우</b>는 개인 결제가 필요할 수 있으므로, 초록으로 먼저 필요성을 확인한 뒤 결제 여부를 결정하는 것이 좋습니다.</li>
-    </ol>
-
-    <h2>검색 팁</h2>
-    <p>KISS는 학술지 논문 외에도 국내 다양한 분야의 정기간행물을 폭넓게 다루고 있어, 특정 학회의 학술지를 정기적으로 확인해야 하는 경우 학회명이나 학술지명으로 직접 검색하는 것도 효율적입니다.</p>
-
-    <div class="callout"><b>참고 —</b> 같은 키워드로 DBpia와 KISS를 모두 검색해 결과를 비교하면, 놓치는 논문 없이 더 폭넓은 국내 자료를 확보할 수 있습니다.</div>
-
-    
-    <section class="extra">
-      <h2>KISS 이용 순서</h2>
-      <ol>
-      <li>학교 도서관의 전자자료 목록에서 KISS로 접속합니다. 도서관 경유 접속이 기관 구독 혜택을 받는 가장 확실한 방법입니다.</li>
-      <li>논문 제목을 모를 때는 <b>학회명이나 학술지명</b>으로 검색해 해당 학술지가 수록돼 있는지부터 확인합니다.</li>
-      <li>DBpia에서 쓴 것과 같은 키워드로 한 번 더 검색해 결과를 비교합니다.</li>
-      <li>두 사이트에서 찾은 논문의 서지정보(저자·연도·학술지·권호·쪽수)를 한 파일에 합쳐 정리합니다.</li>
-      </ol>
-
-      <h2>자주 막히는 상황과 해결</h2>
-      <ul>
-      <li><b>DBpia에서 찾던 논문이 안 나올 때</b> — 두 사이트는 수록 학술지가 완전히 겹치지 않습니다. 같은 키워드로 KISS에서 다시 검색해 보세요.</li>
-      <li><b>학교가 KISS를 구독하지 않을 때</b> — 도서관에 구독 여부를 문의하거나, RISS에서 소장처를 확인해 원문복사·상호대차를 신청하는 방법이 있습니다.</li>
-      <li><b>서지정보 정리가 번거로울 때</b> — 논문을 찾을 때마다 바로 메모하는 습관이 가장 빠릅니다. 나중에 한꺼번에 정리하려면 같은 논문을 다시 찾아야 합니다.</li>
-      </ul>
-
-      <h2>비슷한 사이트와 비교</h2>
-      <table>
-        <thead><tr><th>사이트</th><th>KISS와 다른 점</th><th>이럴 땐</th></tr></thead>
-        <tbody>
-        <tr><td><a href="dbpia.html">DBpia</a></td><td>이용자가 가장 많은 국내 학술 플랫폼입니다.</td><td>먼저 검색할 곳으로</td></tr>
-        <tr><td><a href="riss.html">RISS</a></td><td>학위논문 중심으로 무료 열람 범위가 넓습니다.</td><td>무료 원문이 필요할 때</td></tr>
-        <tr><td><a href="naver-academic.html">네이버 학술정보</a></td><td>여러 DB 결과를 한 화면에서 훑어볼 수 있습니다.</td><td>어느 DB에 있는지 모를 때</td></tr>
-        </tbody>
-      </table>
-
-      <h2>함께 읽으면 좋은 글</h2>
-      <ul>
-      <li><a href="dbpia.html">DBpia 가이드</a></li>
-      <li><a href="../articles/free-access-methods.html">논문 원문이 유료로 막혔을 때 무료로 보는 5가지 방법</a></li>
-      </ul>
-    </section>
-
-    <a class="backlink" href="/">← 전체 카탈로그로 돌아가기</a>
   </div>
-
-  <footer class="mono">
-    <span>PAPER SITE CATALOG · GUIDE</span>
-    <span><a href="/">홈으로</a> · <a href="../about.html">사이트 소개</a></span>
-  </footer>
-
+</nav>
+<main id="main" class="doc-layout">
+  <div class="doc-head">
+    <nav class="crumbs mono" aria-label="현재 위치"><a href="/">홈</a> › <a href="/#catalog">사이트 가이드</a> › <span aria-current="page">KISS 가이드</span></nav>
+    <div class="drawer-tab mono"><span class="dot"></span>GUIDE · KR·PAID</div>
+    <h1 class="doc-title serif">KISS 가이드</h1>
+    <p class="lead">KISS(한국학술정보)의 무료로 볼 수 있는 범위, 회원가입이 필요한지, 실제로 어떻게 검색하면 좋은지를 처음 쓰는 사람 기준으로 정리했습니다.</p>
+    <div class="byline mono">글·검수 <a href="/about.html#editor">논문 사이트 카탈로그 편집</a> · 처음 게시 2026-10-24 · 최종 수정 <b>2026-12-19</b> · 정보 확인 <b>2026-12-19</b> · 읽는 시간 약 5분</div>
+  </div>
+  <aside class="toc" aria-label="목차"><div class="toc-in"><div class="toc-title mono">목차</div><ol><li><a href="#s1">KISS는 어떤 곳인가요</a></li><li><a href="#s2">이럴 때 먼저 찾으세요</a></li><li><a href="#s3">이용 순서</a></li><li><a href="#s4">실제 검색 예시</a></li><li><a href="#s5">검색 효율을 높이는 방법</a></li><li><a href="#s6">자주 하는 실수</a></li><li><a href="#s7">교차 검색 기록을 남기는 법</a></li><li><a href="#s8">무료 범위와 학교 계정, 장단점 정리</a></li><li><a href="#s9">비슷한 사이트와 비교</a></li><li><a href="#s10">공식 출처와 확인 기록</a></li><li><a href="#faq">자주 묻는 질문</a></li></ol></div></aside>
+  <article class="prose">
+    <div class="factbox" style="--cat:var(--c-kr-paid)">
+<dl>
+<dt>분류</dt><dd><span class="tag region">국내</span> <span class="tag paid">구독형</span> <span class="tag region">전분야</span></dd>
+<dt>운영</dt><dd>한국학술정보(주)</dd>
+<dt>회원가입</dt><dd>원문 열람에 회원가입 필요</dd>
+<dt>무료 범위</dt><dd>서지·초록 무료, 원문은 기관 구독 또는 개인 구매</dd>
+<dt>학교 구독</dt><dd>기관 구독 시 원문 무료</dd>
+</dl>
+<div class="go"><a class="btn" href="https://kiss.kstudy.com" target="_blank" rel="noopener">KISS 바로가기 ↗</a><a class="btn ghost" href="/#catalog">전체 카탈로그</a></div>
+</div>
+    <h2 id="s1">KISS는 어떤 곳인가요</h2>
+<p>KISS(Koreanstudies Information Service System)는 한국학술정보가 운영하는 국내 학술지 원문 데이터베이스입니다. DBpia와 함께 국내 학술 논문 원문 시장을 양분하는 플랫폼으로, 인문·사회·자연·공학·의약학까지 폭넓은 분야의 학회지를 수록하고 있습니다.</p>
+<p>KISS를 따로 알아야 하는 이유는 학회마다 계약한 플랫폼이 다르기 때문입니다. 어떤 학회는 DBpia에만, 어떤 학회는 KISS에만 원문을 제공합니다. 그래서 국내 학술지 논문을 빠짐없이 모으려면 두 곳을 모두 검색해야 하고, 대학 도서관도 보통 두 플랫폼을 함께 구독합니다.</p>
+<p>한 줄로 정리하면, DBpia와 함께 국내 양대 학술 DB로 꼽힘. 대학·기관 구독 기반, 개인 단건 구매도 지원. 이용 팁을 하나만 꼽자면 이렇습니다. DBpia에 없는 학술지가 KISS에 있는 경우가 있어 교차 검색 추천.</p>
+<h2 id="s2">이럴 때 먼저 찾으세요</h2>
+<p>KISS는 모든 검색의 출발점이라기보다 목적이 분명할 때 힘을 발휘합니다. 아래 상황에 해당한다면 KISS부터 열어 보세요.</p>
+<ul><li>DBpia에서 찾지 못한 국내 학술지 논문이 있을 때</li><li>간호·보건·교육 계열 학회지를 찾을 때</li><li>RISS 상세 화면의 원문 제공처가 KISS로 나올 때</li><li>학교 구독으로 국내 학술지 원문을 폭넓게 모을 때</li></ul>
+<div class="ad-slot" data-ad="guide-mid" aria-hidden="true"></div>
+<h2 id="s3">이용 순서</h2>
+<p>처음 쓰는 사람을 기준으로 KISS에서 자료를 찾는 흐름을 5단계로 정리했습니다. 화면 구성은 사이트 개편에 따라 조금씩 달라질 수 있지만 흐름은 같습니다.</p>
+<figure class="flow"><img src="/assets/flow/kiss.svg" alt="KISS 이용 순서: 1. 도서관 전자자료에서 KISS 선택 → 2. 기관 인증 상태 확인 → 3. 키워드 또는 간행물 검색 → 4. 발행연도·분야로 좁히기 → 5. 원문 보기·다운로드" width="720" height="210" loading="lazy"><figcaption>KISS 이용 순서: 1. 도서관 전자자료에서 KISS 선택 → 2. 기관 인증 상태 확인 → 3. 키워드 또는 간행물 검색 → 4. 발행연도·분야로 좁히기 → 5. 원문 보기·다운로드</figcaption></figure>
+<ol><li>도서관 전자자료에서 KISS 선택</li><li>기관 인증 상태 확인</li><li>키워드 또는 간행물 검색</li><li>발행연도·분야로 좁히기</li><li>원문 보기·다운로드</li></ol>
+<div class="menu-path mono"><span class="ex-label">메뉴 경로</span><span>학교 도서관</span> <i>›</i> <span>전자자료</span> <i>›</i> <span>KISS</span> <i>›</i> <span>간행물 검색</span></div>
+<h2 id="s4">실제 검색 예시</h2>
+<p>검색어를 어떻게 넣느냐에 따라 결과의 질이 크게 달라집니다. 바로 따라 해 볼 수 있는 예시입니다.</p>
+<div class="example"><div class="ex-label mono">검색 예시</div><code>간호대학생 임상실습 스트레스</code><p>간호·보건 계열은 KISS에 수록된 학회지가 많은 분야 중 하나입니다. DBpia 결과와 겹치지 않는 논문이 있는지 비교해 보세요.</p></div>
+<div class="example"><div class="ex-label mono">검색 예시</div><code>간행물명: 학회지 이름</code><p>특정 학회지를 꾸준히 봐야 한다면 간행물 검색으로 들어가 권호별 목차를 훑는 것이 키워드 검색보다 빠를 때가 있습니다.</p></div>
+<h2 id="s5">검색 효율을 높이는 방법</h2>
+<ul><li>같은 키워드로 DBpia와 KISS를 연달아 검색한 뒤 겹치지 않는 결과만 따로 메모해 두면 누락을 줄일 수 있습니다.</li><li>원문 PDF가 스캔본인 오래된 논문은 글자 검색이 안 될 수 있으니 필요한 부분은 직접 표시해 두세요.</li><li>상세검색의 발행기관 지정 기능으로 특정 학회 논문만 모아 볼 수 있습니다.</li></ul>
+<h2 id="s6">자주 하는 실수</h2>
+<ul><li>화면 구성이 낯설어서 검색 결과가 적다고 느끼고 금방 닫는 경우가 많습니다. 필터를 풀고 다시 검색해 보세요.</li><li>학교 구독 범위 밖의 논문을 개인 결제하기 전에 RISS나 KCI에서 무료 원문이 있는지 먼저 확인하세요.</li></ul>
+<h2 id="s7">교차 검색 기록을 남기는 법</h2>
+<p>국내 학술지 논문을 체계적으로 모아야 한다면, 검색한 날짜와 검색어, DBpia·KISS 각각의 결과 수를 표로 남겨 두세요. 졸업논문 심사에서 &quot;자료를 어떻게 찾았느냐&quot;는 질문을 받을 때 그대로 답할 수 있고, 나중에 같은 검색을 반복할 때도 편합니다. 이런 기록 방법은 <a href="/articles/lit-matrix.html">선행연구 정리표 만드는 법</a>에서 더 자세히 다룹니다.</p>
+<h2 id="s8">무료 범위와 학교 계정, 장단점 정리</h2>
+<p>KISS의 회원가입 조건은 &#x27;원문 열람에 회원가입 필요&#x27;입니다. 무료로 볼 수 있는 범위는 &#x27;서지·초록 무료, 원문은 기관 구독 또는 개인 구매&#x27;이고, 학교 구독과의 관계는 &#x27;기관 구독 시 원문 무료&#x27;로 정리할 수 있습니다. 결제가 필요한 자료라면 결제 전에 학교 도서관이나 공공도서관 구독 여부, 같은 논문의 무료 공개본이 있는지를 먼저 확인하는 것이 순서입니다.</p>
+<p>장단점을 한 줄씩 꼽으면 장점은 &#x27;DBpia 보완용으로 유용&#x27;, 아쉬운 점은 &#x27;UI가 비교적 예전 스타일&#x27;입니다. 그래서 KISS 하나만 쓰기보다 아래 비교표의 사이트와 조합해 쓰는 것을 권합니다.</p>
+<h2 id="s9">비슷한 사이트와 비교</h2>
+<p>KISS 하나로 모든 자료를 찾기는 어렵습니다. 함께 쓰면 좋은 사이트와 차이를 정리했습니다.</p>
+<div class="table-wrap"><table class="rtable"><thead><tr><th scope="col">사이트</th><th scope="col">차이와 쓰임</th></tr></thead><tbody><tr><td data-label="사이트"><a href="/guides/dbpia.html">DBpia</a></td><td data-label="차이와 쓰임">국내 양대 플랫폼의 다른 한 축. 두 곳을 함께 검색하는 것이 기본입니다.</td></tr><tr><td data-label="사이트"><a href="/guides/riss.html">RISS</a></td><td data-label="차이와 쓰임">어느 플랫폼에 원문이 있는지 알려 주는 출발점입니다.</td></tr><tr><td data-label="사이트"><a href="/guides/kci.html">KCI</a></td><td data-label="차이와 쓰임">학회가 원문을 직접 제공한 경우 무료로 받을 수 있습니다.</td></tr></tbody></table></div>
+<p>전공별로 어떤 순서로 사이트를 조합하면 좋은지는 <a href="/fields/">전공별 검색 전략</a>에서 볼 수 있습니다.</p>
+<h2 id="s10">공식 출처와 확인 기록</h2>
+<ul><li><a href="https://kiss.kstudy.com">KISS 공식 사이트</a></li></ul>
+<p>이 가이드는 2026-12-19 기준으로 각 사이트의 공식 안내를 바탕으로 검토했습니다. 이용 조건과 화면은 예고 없이 바뀔 수 있으니 결제나 신청 전에는 공식 사이트에서 한 번 더 확인해 주세요. 달라진 점을 발견하면 <a href="/contact.html">문의·정정 요청</a>으로 알려 주세요.</p>
+    <section class="faq" id="faq"><h2>자주 묻는 질문</h2><details class="faq-item"><summary>DBpia와 KISS 중 하나만 쓰면 안 되나요?</summary><p>학회마다 계약한 플랫폼이 달라서 한 곳만 보면 논문을 놓칠 수 있습니다. 차이는 <a href="/compare/korean-db.html">RISS·DBpia·KISS 비교</a>에 자세히 정리했습니다.</p></details><details class="faq-item"><summary>KISS 논문을 개인이 살 수 있나요?</summary><p>개인 회원 단건 구매를 지원합니다. 다만 결제 전에 소속 학교나 가까운 공공도서관의 구독 여부를 먼저 확인하는 것이 좋습니다.</p></details></section>
+    <section><h2>함께 읽으면 좋은 글</h2><div class="related"><a href="/articles/free-access-methods.html"><small>PAYWALL</small>논문이 유료로 막혔을 때 무료로 보는 5가지 방법</a><a href="/articles/boolean-search.html"><small>SEARCH</small>AND·OR·따옴표로 검색식 만드는 법</a><a href="/articles/library-remote-access.html"><small>ACCESS</small>학교 도서관 원격접속 쓰는 법</a><a href="/guides/dbpia.html"><small>GUIDE</small>DBpia 가이드</a></div><p><a href="/#catalog">← 전체 카탈로그로 돌아가기</a></p></section>
+  </article>
+</main>
+<footer class="site-footer mono">
+  <div class="foot-grid">
+    <div><b>PAPER SITE CATALOG</b><p>국내·해외 학술 데이터베이스 색인과 이용 가이드. 특정 사이트로부터 대가를 받지 않습니다.</p></div>
+    <div><b>둘러보기</b><a href="/">전체 카탈로그</a><a href="/fields/">전공별 검색 전략</a><a href="/articles/">실전 가이드</a><a href="/compare/korean-db.html">비교 글</a></div>
+    <div><b>도구</b><a href="/tools/citation.html">APA·MLA 인용 생성기</a><a href="/checklist.html">문헌검색 체크리스트</a><a href="/glossary.html">용어 사전</a><a href="/search.html">사이트 검색</a></div>
+    <div><b>운영</b><a href="/about.html">사이트 소개</a><a href="/contact.html">문의·정정 요청</a><a href="/terms.html">이용약관·면책</a><a href="/privacy.html">개인정보처리방침</a></div>
+  </div>
+  <div class="foot-bottom"><span>© 2026 논문 사이트 카탈로그</span><span>문의 yjw2172@naver.com</span></div>
+</footer>
+<button class="totop" id="totop" type="button" aria-label="맨 위로">↑</button>
+<script src="/assets/site.js" defer></script>
 </body>
 </html>
