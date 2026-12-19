@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="논문 빠르게 읽는 법: 세 번에 나눠 읽기 썸네일">
+<rect width="640" height="360" fill="#f7f3e6"/><rect x="0" y="0" width="640" height="8" fill="#2f4c74"/>
+<rect x="36" y="44" width="119" height="30" fill="#221f1a"/><text x="50" y="65" font-family="IBM Plex Mono, monospace" font-size="15" letter-spacing="2" fill="#e9e3d3">READING</text>
+<text x="36" y="150" font-family="Noto Serif KR, serif" font-size="30" font-weight="700" fill="#221f1a">논문 빠르게 읽는 법:</text><text x="36" y="190" font-family="Noto Serif KR, serif" font-size="30" font-weight="700" fill="#221f1a">세 번에 나눠 읽기</text>
+<g opacity=".9"><path d="M470 110 c-40 -20 -80 -20 -110 -5 v150 c30 -15 70 -15 110 5 c40 -20 80 -20 110 -5 v-150 c-30 -15 -70 -15 -110 5 z" fill="none" stroke="#2f4c74" stroke-width="6"/><path d="M470 110 v150" stroke="#2f4c74" stroke-width="5"/></g>
+<text x="36" y="332" font-family="IBM Plex Mono, monospace" font-size="13" letter-spacing="2" fill="#57513f">PAPER SITE CATALOG · HOW-TO</text>
+</svg>

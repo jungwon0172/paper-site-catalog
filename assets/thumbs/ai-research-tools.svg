@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="AI 논문 도구 쓸 때 주의할 점: 가짜 인용과 요약 오류 피하기 썸네일">
+<rect width="640" height="360" fill="#f7f3e6"/><rect x="0" y="0" width="640" height="8" fill="#2c5a4d"/>
+<rect x="36" y="44" width="54" height="30" fill="#221f1a"/><text x="50" y="65" font-family="IBM Plex Mono, monospace" font-size="15" letter-spacing="2" fill="#e9e3d3">AI</text>
+<text x="36" y="150" font-family="Noto Serif KR, serif" font-size="30" font-weight="700" fill="#221f1a">AI 논문 도구 쓸 때</text><text x="36" y="190" font-family="Noto Serif KR, serif" font-size="30" font-weight="700" fill="#221f1a">주의할 점: 가짜 인용과</text><text x="36" y="230" font-family="Noto Serif KR, serif" font-size="30" font-weight="700" fill="#221f1a">요약 오류 피하기</text>
+<g opacity=".9"><rect x="390" y="100" width="160" height="160" rx="12" fill="none" stroke="#2c5a4d" stroke-width="6"/><circle cx="440" cy="165" r="12" fill="#2c5a4d"/><circle cx="500" cy="165" r="12" fill="#2c5a4d"/><path d="M435 215 h70" stroke="#2c5a4d" stroke-width="6"/></g>
+<text x="36" y="332" font-family="IBM Plex Mono, monospace" font-size="13" letter-spacing="2" fill="#57513f">PAPER SITE CATALOG · HOW-TO</text>
+</svg>

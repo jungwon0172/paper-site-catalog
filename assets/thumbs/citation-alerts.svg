@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="새 논문 알림 받기: Google Scholar·PubMed·학술지 알림 설정 썸네일">
+<rect width="640" height="360" fill="#f7f3e6"/><rect x="0" y="0" width="640" height="8" fill="#6a4a78"/>
+<rect x="36" y="44" width="106" height="30" fill="#221f1a"/><text x="50" y="65" font-family="IBM Plex Mono, monospace" font-size="15" letter-spacing="2" fill="#e9e3d3">ALERTS</text>
+<text x="36" y="150" font-family="Noto Serif KR, serif" font-size="30" font-weight="700" fill="#221f1a">새 논문 알림 받기:</text><text x="36" y="190" font-family="Noto Serif KR, serif" font-size="30" font-weight="700" fill="#221f1a">Google</text><text x="36" y="230" font-family="Noto Serif KR, serif" font-size="30" font-weight="700" fill="#221f1a">Scholar·PubMed·학술지</text><text x="36" y="270" font-family="Noto Serif KR, serif" font-size="30" font-weight="700" fill="#221f1a">알림 설정</text>
+<g opacity=".9"><path d="M470 90 c-45 0 -70 35 -70 75 v45 l-25 30 h190 l-25 -30 v-45 c0 -40 -25 -75 -70 -75 z" fill="none" stroke="#6a4a78" stroke-width="7"/><circle cx="470" cy="262" r="14" fill="#6a4a78"/></g>
+<text x="36" y="332" font-family="IBM Plex Mono, monospace" font-size="13" letter-spacing="2" fill="#57513f">PAPER SITE CATALOG · HOW-TO</text>
+</svg>

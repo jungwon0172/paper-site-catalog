@@ -4,107 +4,81 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>사이트 소개 | 논문 사이트 카탈로그</title>
-<meta name="description" content="논문 사이트 카탈로그를 만든 이유와 운영 원칙을 소개합니다. 국내외 학술 데이터베이스 정보를 정확하고 최신 상태로 정리합니다.">
+<meta name="description" content="논문 사이트 카탈로그의 운영 목적, 콘텐츠 작성·검수 방식, 운영 원칙, 최근 수정 기록을 안내합니다.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://paper-site-catalog.vercel.app/about.html">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="논문 사이트 카탈로그">
-<meta property="og:locale" content="ko_KR">
-<meta property="og:title" content="사이트 소개">
-<meta property="og:description" content="논문 사이트 카탈로그를 만든 이유와 운영 원칙을 소개합니다. 국내외 학술 데이터베이스 정보를 정확하고 최신 상태로 정리합니다.">
+<meta property="og:title" content="사이트 소개 | 논문 사이트 카탈로그">
+<meta property="og:description" content="논문 사이트 카탈로그의 운영 목적, 콘텐츠 작성·검수 방식, 운영 원칙, 최근 수정 기록을 안내합니다.">
 <meta property="og:url" content="https://paper-site-catalog.vercel.app/about.html">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="논문 사이트 카탈로그">
 <meta property="og:image" content="https://paper-site-catalog.vercel.app/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="사이트 소개">
-<meta name="twitter:description" content="논문 사이트 카탈로그를 만든 이유와 운영 원칙을 소개합니다. 국내외 학술 데이터베이스 정보를 정확하고 최신 상태로 정리합니다.">
+<meta name="twitter:title" content="사이트 소개 | 논문 사이트 카탈로그">
+<meta name="twitter:description" content="논문 사이트 카탈로그의 운영 목적, 콘텐츠 작성·검수 방식, 운영 원칙, 최근 수정 기록을 안내합니다.">
 <meta name="twitter:image" content="https://paper-site-catalog.vercel.app/og-image.png">
+<meta name="theme-color" content="#221f1a">
+<script>(function(){try{var t=localStorage.getItem('psTheme');if(!t){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600;700;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
-<style>
-  :root{
-    --paper:#e9e3d3; --card:#f7f3e6; --ink:#221f1a; --ink-soft:#5c5646;
-    --stamp:#a4382b; --teal:#2c5a4d; --line:#c5bb9e; --gold:#a9822f;
-  }
-  *{box-sizing:border-box; margin:0; padding:0;}
-  body{
-    background:var(--paper);
-    background-image:repeating-linear-gradient(0deg, rgba(0,0,0,0.015) 0px, rgba(0,0,0,0.015) 1px, transparent 1px, transparent 3px);
-    color:var(--ink); font-family:'Pretendard', sans-serif; line-height:1.7;
-    -webkit-font-smoothing:antialiased;
-  }
-  .mono{font-family:'IBM Plex Mono', monospace; letter-spacing:0.02em;}
-  .serif{font-family:'Noto Serif KR', serif;}
-  .sitenav{background:var(--ink); color:var(--paper);}
-  .sitenav-inner{max-width:1040px; margin:0 auto; padding:14px 28px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; font-size:12px;}
-  .sitenav-inner .brand{color:var(--paper); text-decoration:none; letter-spacing:0.06em; font-weight:600;}
-  .sitenav-links{display:flex; gap:18px;}
-  .sitenav-links a{color:#cfc7ac; text-decoration:none; transition:color .12s ease;}
-  .sitenav-links a:hover{color:var(--paper);}
-
-  .page{max-width:720px; margin:0 auto; padding:64px 28px 80px;}
-  .drawer-tab{display:inline-flex; align-items:center; gap:10px; background:var(--ink); color:var(--paper); padding:7px 16px 7px 14px; font-size:12.5px; letter-spacing:0.14em; border-radius:2px 2px 0 0;}
-  .drawer-tab .dot{width:6px;height:6px;border-radius:50%;background:var(--stamp);}
-  h1{
-    font-family:'Noto Serif KR', serif; font-size:clamp(30px,5vw,44px); font-weight:900;
-    margin-top:18px; border-top:3px solid var(--ink); border-bottom:1px solid var(--ink); padding:18px 0 20px;
-  }
-  h2{font-family:'Noto Serif KR', serif; font-size:20px; font-weight:700; margin:36px 0 12px;}
-  p{color:var(--ink-soft); font-size:14.5px; margin-bottom:14px;}
-  .card{background:var(--card); border:1px solid var(--line); border-left:3px solid var(--stamp); padding:16px 18px; font-size:13.5px; color:var(--ink-soft); margin-top:20px;}
-  footer{max-width:1040px; margin:20px auto 0; padding:20px 28px 60px; border-top:1px solid var(--line); font-family:'IBM Plex Mono', monospace; font-size:11.5px; color:var(--ink-soft); display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px;}
-  footer a{color:inherit;}
-  @media (max-width:560px){ .page{padding:48px 18px 60px;} }
-</style>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2557338953436433" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="/assets/site.css">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2557338953436433" crossorigin="anonymous"></script>
+<meta name="naver-site-verification" content="5bc42d00440c7d9f6a1455c8e5e72f6d15322397" />
+<meta name="naver-site-verification" content="3a4fc406ed6d85d32c9e0fa7ed8bb852d6d746f3" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "AboutPage", "name": "사이트 소개", "url": "https://paper-site-catalog.vercel.app/about.html"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://paper-site-catalog.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "사이트 소개", "item": "https://paper-site-catalog.vercel.app/about.html"}]}</script>
+
 </head>
 <body>
-
-  <nav class="sitenav mono">
-    <div class="sitenav-inner">
-      <a href="/" class="brand">논문 사이트 카탈로그</a>
-      <div class="sitenav-links">
-        <a href="/">홈</a>
-        <a href="about.html">사이트 소개</a>
-        <a href="privacy.html">개인정보처리방침</a>
-      </div>
+<a class="skip" href="#main">본문 바로가기</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<nav class="sitenav mono" aria-label="주 메뉴">
+  <div class="sitenav-inner">
+    <a href="/" class="brand">논문 사이트 카탈로그</a>
+    <div class="sitenav-links"><a href="/">홈</a><a href="/fields/">전공별</a><a href="/articles/">실전 가이드</a><a href="/glossary.html">용어 사전</a><a href="/tools/citation.html">인용 생성기</a><a href="/about.html" aria-current="page">사이트 소개</a></div>
+    <div class="nav-tools">
+      <form class="nav-search" action="/search.html" role="search"><label class="sr" for="navq">사이트 검색</label><input id="navq" name="q" type="search" placeholder="사이트·가이드 검색"><button type="submit" aria-label="검색">⌕</button></form>
+      <button class="theme-btn" id="themeBtn" type="button" aria-label="다크모드 전환"><span class="t-light">☾</span><span class="t-dark">☀</span></button>
     </div>
-  </nav>
-
-  <div class="page">
-    <div class="drawer-tab mono"><span class="dot"></span>ABOUT THIS CATALOG</div>
-    <h1>사이트 소개</h1>
-
-    <p><strong>논문 사이트 카탈로그</strong>는 논문 검색과 자료 조사에 자주 쓰이는 국내·해외 학술 데이터베이스를 한곳에 정리한 색인 사이트입니다. 학부생, 대학원생, 실무 조사를 위해 논문을 찾는 누구나 "어디서 찾아야 할지"부터 헤매지 않도록, 무료/유료 여부와 국내/해외, 전공 분야를 기준으로 사이트를 분류해 보여줍니다.</p>
-
-    <h2>만들게 된 이유</h2>
-    <p>논문을 찾다 보면 RISS에는 있는데 DBpia에는 없고, 해외 자료는 또 다른 곳에서 찾아야 하는 경우가 많습니다. 처음 논문을 검색하는 사람은 어떤 사이트가 무료인지, 학교 계정이 있어야 하는지조차 알기 어렵습니다. 이 카탈로그는 그런 시행착오를 줄이기 위해 실제로 사용해본 경험을 바탕으로 사이트별 특징과 이용 팁을 정리했습니다.</p>
-
-    <h2>운영 원칙</h2>
-    <p>모든 정보는 각 사이트의 공식 서비스 내용을 기준으로 작성하며, 사이트 정책이 바뀌면 내용을 갱신합니다. 특정 사이트로부터 대가를 받고 소개하지 않으며, 무료/유료 여부와 접근 방법은 사실에 근거해 표기합니다.</p>
-
-        <h2>콘텐츠 작성과 수정 원칙</h2>
-    <p>각 가이드와 아티클 상단에는 최종 수정일이 표시됩니다. 사이트의 이용 조건이나 화면이 바뀐 것을 확인하면 해당 페이지를 고치고 수정일을 갱신합니다. 확인하지 못한 내용을 확인한 것처럼 적지 않으며, 수정일이 오래된 페이지는 현재 서비스와 다를 수 있으니 공식 사이트에서 한 번 더 확인해 주세요.</p>
-
-    <div class="card">
-      정보가 오래되었거나 실제와 다른 부분을 발견하셨다면 아래 연락처로 알려주세요. 확인 후 반영하겠습니다.
-    </div>
-
-    <h2>문의</h2>
-    <p>이메일: <span class="mono">yjw2172@naver.com</span></p>
   </div>
-
-  <footer class="mono">
-    <span>PAPER SITE CATALOG</span>
-    <span><a href="/">홈으로</a> · <a href="privacy.html">개인정보처리방침</a></span>
-  </footer>
-
+</nav>
+<main id="main" class="page">
+  <div class="drawer-tab mono"><span class="dot"></span>ABOUT THIS CATALOG</div>
+  <h1 class="doc-title serif">사이트 소개</h1>
+  <p><strong>논문 사이트 카탈로그</strong>는 논문 검색과 자료 조사에 자주 쓰이는 국내·해외 학술 데이터베이스를 한곳에 정리한 색인 사이트입니다. 학부생, 대학원생, 실무 조사를 위해 논문을 찾는 누구나 "어디서 찾아야 할지"부터 헤매지 않도록, 무료/유료 여부와 국내/해외, 전공 분야를 기준으로 사이트를 분류해 보여줍니다.</p>
+<h2>만들게 된 이유</h2>
+<p>논문을 찾다 보면 RISS에는 있는데 DBpia에는 없고, 해외 자료는 또 다른 곳에서 찾아야 하는 경우가 많습니다. 처음 논문을 검색하는 사람은 어떤 사이트가 무료인지, 학교 계정이 있어야 하는지조차 알기 어렵습니다. 이 카탈로그는 그런 시행착오를 줄이기 위해 사이트별 특징과 이용 팁을 정리했습니다.</p>
+<h2>무엇이 있나요</h2>
+<ul><li><a href="/#catalog">사이트 색인 31곳</a>과 사이트별 상세 가이드(무료 범위, 회원가입, 검색 예시, 자주 하는 실수, 공식 출처)</li><li><a href="/fields/">전공별 검색 전략</a> 9개</li><li><a href="/articles/">상황별 실전 가이드</a> 22편</li><li><a href="/compare/korean-db.html">비교 글</a> 3편, <a href="/glossary.html">용어 사전</a>, <a href="/tools/citation.html">인용 생성기</a>, <a href="/checklist.html">체크리스트</a></li></ul>
+<h2 id="editor">누가, 어떻게 만드나요</h2>
+<p>이 사이트의 모든 글은 논문 사이트 카탈로그 운영자가 직접 쓰고 검수합니다. 글마다 상단에 "글·검수 논문 사이트 카탈로그 편집"과 처음 게시일, 최종 수정일을 표시합니다.</p>
+<p>사이트 가이드를 쓸 때는 다음 순서를 따릅니다.</p>
+<ol><li>각 사이트의 공식 홈페이지, 도움말, FAQ에서 운영 기관, 이용 조건, 무료 범위를 확인합니다.</li><li>정책이 자주 바뀌는 항목(무료 열람 한도, 결제 방식, 서비스 종료 등)은 공식 페이지나 공신력 있는 보도와 대조하고, 대조한 내용은 가이드의 "공식 출처와 확인 기록"에 따로 적습니다.</li><li>실제 검색 예시는 처음 쓰는 사람이 그대로 따라 할 수 있는 형태로 씁니다.</li><li>확인하지 못한 내용은 확인한 것처럼 적지 않고, 바뀔 수 있는 조건은 "공식 사이트에서 한 번 더 확인하라"고 밝힙니다.</li></ol>
+<h2>운영 원칙</h2>
+<p>모든 정보는 각 사이트의 공식 서비스 내용을 기준으로 작성하며, 사이트 정책이 바뀌면 내용을 갱신합니다. 특정 사이트로부터 대가를 받고 소개하지 않으며, 무료/유료 여부와 접근 방법은 사실에 근거해 표기합니다. 사이트 운영비는 Google AdSense 광고로 충당할 수 있으며, 광고는 콘텐츠 내용에 영향을 주지 않습니다.</p>
+<h2>최근 고친 내용</h2>
+<ul><li>2026-12-19: 네이버 학술정보 종료(2025년 9월 25일) 반영, JSTOR 무료 열람 한도를 공식 안내(30일마다 최대 10편)로 수정, ACM Digital Library 오픈액세스 전환(2026년 1월) 반영, 수록 사이트 14곳 → 31곳 확대, 가이드 전면 개정.</li><li>2026-10-24: 사이트 가이드 14편과 실전 가이드 4편 첫 게시.</li></ul>
+<div class="card-box">정보가 오래되었거나 실제와 다른 부분을 발견하셨다면 <a href="/contact.html">문의·정정 요청</a>으로 알려주세요. 확인 후 반영하고 위 "최근 고친 내용"에 기록합니다.</div>
+<h2>문의</h2><p>이메일: <span class="mono">yjw2172@naver.com</span></p>
+</main>
+<footer class="site-footer mono">
+  <div class="foot-grid">
+    <div><b>PAPER SITE CATALOG</b><p>국내·해외 학술 데이터베이스 색인과 이용 가이드. 특정 사이트로부터 대가를 받지 않습니다.</p></div>
+    <div><b>둘러보기</b><a href="/">전체 카탈로그</a><a href="/fields/">전공별 검색 전략</a><a href="/articles/">실전 가이드</a><a href="/compare/korean-db.html">비교 글</a></div>
+    <div><b>도구</b><a href="/tools/citation.html">APA·MLA 인용 생성기</a><a href="/checklist.html">문헌검색 체크리스트</a><a href="/glossary.html">용어 사전</a><a href="/search.html">사이트 검색</a></div>
+    <div><b>운영</b><a href="/about.html">사이트 소개</a><a href="/contact.html">문의·정정 요청</a><a href="/terms.html">이용약관·면책</a><a href="/privacy.html">개인정보처리방침</a></div>
+  </div>
+  <div class="foot-bottom"><span>© 2026 논문 사이트 카탈로그</span><span>문의 yjw2172@naver.com</span></div>
+</footer>
+<button class="totop" id="totop" type="button" aria-label="맨 위로">↑</button>
+<script src="/assets/site.js" defer></script>
 </body>
 </html>

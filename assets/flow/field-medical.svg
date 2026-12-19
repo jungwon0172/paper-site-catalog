@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 210" width="720" height="210" role="img" aria-label="의학·간호·보건 이용 순서">
+<rect width="720" height="210" fill="#f7f3e6"/>
+<text x="18" y="30" font-family="IBM Plex Mono, monospace" font-size="12" letter-spacing="2" fill="#8f6c22">의학·간호·보건 · 추천 검색 순서</text>
+<rect x="18.0" y="48" width="122.4" height="138" rx="4" fill="#e9e3d3" stroke="#c5bb9e"/>
+<rect x="18.0" y="48" width="122.4" height="5" fill="#2c5a4d"/>
+<text x="30.0" y="80" font-family="IBM Plex Mono, monospace" font-size="18" font-weight="600" fill="#a4382b">01</text>
+<text x="30.0" y="106" font-family="Pretendard, sans-serif" font-size="13.5" fill="#221f1a">PubMed</text>
+<path d="M142.4 117 l12 0 m-5 -5 l5 5 l-5 5" stroke="#8f6c22" stroke-width="1.6" fill="none"/>
+<rect x="158.4" y="48" width="122.4" height="138" rx="4" fill="#e9e3d3" stroke="#c5bb9e"/>
+<rect x="158.4" y="48" width="122.4" height="5" fill="#2c5a4d"/>
+<text x="170.4" y="80" font-family="IBM Plex Mono, monospace" font-size="18" font-weight="600" fill="#a4382b">02</text>
+<text x="170.4" y="106" font-family="Pretendard, sans-serif" font-size="13.5" fill="#221f1a">Europe PMC</text>
+<path d="M282.8 117 l12 0 m-5 -5 l5 5 l-5 5" stroke="#8f6c22" stroke-width="1.6" fill="none"/>
+<rect x="298.8" y="48" width="122.4" height="138" rx="4" fill="#e9e3d3" stroke="#c5bb9e"/>
+<rect x="298.8" y="48" width="122.4" height="5" fill="#2c5a4d"/>
+<text x="310.8" y="80" font-family="IBM Plex Mono, monospace" font-size="18" font-weight="600" fill="#a4382b">03</text>
+<text x="310.8" y="106" font-family="Pretendard, sans-serif" font-size="13.5" fill="#221f1a">KoreaMed</text>
+<path d="M423.2 117 l12 0 m-5 -5 l5 5 l-5 5" stroke="#8f6c22" stroke-width="1.6" fill="none"/>
+<rect x="439.2" y="48" width="122.4" height="138" rx="4" fill="#e9e3d3" stroke="#c5bb9e"/>
+<rect x="439.2" y="48" width="122.4" height="5" fill="#2c5a4d"/>
+<text x="451.2" y="80" font-family="IBM Plex Mono, monospace" font-size="18" font-weight="600" fill="#a4382b">04</text>
+<text x="451.2" y="106" font-family="Pretendard, sans-serif" font-size="13.5" fill="#221f1a">RISS</text>
+<path d="M563.6 117 l12 0 m-5 -5 l5 5 l-5 5" stroke="#8f6c22" stroke-width="1.6" fill="none"/>
+<rect x="579.6" y="48" width="122.4" height="138" rx="4" fill="#e9e3d3" stroke="#c5bb9e"/>
+<rect x="579.6" y="48" width="122.4" height="5" fill="#a4382b"/>
+<text x="591.6" y="80" font-family="IBM Plex Mono, monospace" font-size="18" font-weight="600" fill="#a4382b">05</text>
+<text x="591.6" y="106" font-family="Pretendard, sans-serif" font-size="13.5" fill="#221f1a">KISS</text>
+</svg>
